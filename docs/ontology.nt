@@ -1,0 +1,1168 @@
+<http://www.owl-ontologies.com/chowlk#> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://www.owl-ontologies.com/chowlk#> <https://w3id.org/mod#createdWith> <https://chowlk.linkeddata.es/> .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# https://w3id.org/mod#createdWith
+<https://w3id.org/mod#createdWith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.owl-ontologies.com/chowlk#Manufactures
+<http://www.owl-ontologies.com/chowlk#Manufactures> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.owl-ontologies.com/chowlk#Manufactures> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.owl-ontologies.com/chowlk#Manufacturer> .
+<http://www.owl-ontologies.com/chowlk#Manufactures> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.owl-ontologies.com/chowlk#Device> .
+<http://www.owl-ontologies.com/chowlk#Manufactures> <http://www.w3.org/2000/01/rdf-schema#comment> "Manufacturer X manufactures device Y" .
+<http://www.owl-ontologies.com/chowlk#Manufactures> <http://www.w3.org/2000/01/rdf-schema#label> "manufactures" .
+# 
+# http://www.owl-ontologies.com/chowlk#hasRisk
+<http://www.owl-ontologies.com/chowlk#hasRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.owl-ontologies.com/chowlk#hasRisk> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.owl-ontologies.com/chowlk#Incident> .
+<http://www.owl-ontologies.com/chowlk#hasRisk> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.owl-ontologies.com/chowlk#Risk> .
+<http://www.owl-ontologies.com/chowlk#hasRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident X has associated risk Y" .
+<http://www.owl-ontologies.com/chowlk#hasRisk> <http://www.w3.org/2000/01/rdf-schema#label> "has risk" .
+# 
+# http://www.owl-ontologies.com/chowlk#relatedTo
+<http://www.owl-ontologies.com/chowlk#relatedTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.owl-ontologies.com/chowlk#relatedTo> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.owl-ontologies.com/chowlk#Incident> .
+<http://www.owl-ontologies.com/chowlk#relatedTo> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.owl-ontologies.com/chowlk#Device> .
+<http://www.owl-ontologies.com/chowlk#relatedTo> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident X is related to device Y" .
+<http://www.owl-ontologies.com/chowlk#relatedTo> <http://www.w3.org/2000/01/rdf-schema#label> "related to" .
+# 
+# http://www.owl-ontologies.com/chowlk#reportedBy
+<http://www.owl-ontologies.com/chowlk#reportedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.owl-ontologies.com/chowlk#reportedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.owl-ontologies.com/chowlk#Incident> .
+<http://www.owl-ontologies.com/chowlk#reportedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.owl-ontologies.com/chowlk#Manufacturer> .
+<http://www.owl-ontologies.com/chowlk#reportedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident X reported by manufacturer Y" .
+<http://www.owl-ontologies.com/chowlk#reportedBy> <http://www.w3.org/2000/01/rdf-schema#label> "reported by" .
+# 
+# http://www.owl-ontologies.com/chowlk#solves
+<http://www.owl-ontologies.com/chowlk#solves> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.owl-ontologies.com/chowlk#solves> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.owl-ontologies.com/chowlk#Corrective_action> .
+<http://www.owl-ontologies.com/chowlk#solves> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.owl-ontologies.com/chowlk#Incident> .
+<http://www.owl-ontologies.com/chowlk#solves> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action X solves incident Y" .
+<http://www.owl-ontologies.com/chowlk#solves> <http://www.w3.org/2000/01/rdf-schema#label> "solves" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.owl-ontologies.com/chowlk#Action_date
+<http://www.owl-ontologies.com/chowlk#Action_date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Action_date> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#Action_date> <http://www.w3.org/2000/01/rdf-schema#comment> "Date in which the corrective action took place" .
+<http://www.owl-ontologies.com/chowlk#Action_date> <http://www.w3.org/2000/01/rdf-schema#label> ":Action_date" .
+# 
+# http://www.owl-ontologies.com/chowlk#Action_type
+<http://www.owl-ontologies.com/chowlk#Action_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Action_type> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Action_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of corrective action" .
+<http://www.owl-ontologies.com/chowlk#Action_type> <http://www.w3.org/2000/01/rdf-schema#label> ":Action_type" .
+# 
+# http://www.owl-ontologies.com/chowlk#Authorization_number
+<http://www.owl-ontologies.com/chowlk#Authorization_number> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Authorization_number> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Authorization_number> <http://www.w3.org/2000/01/rdf-schema#comment> "Manufacturer authorization number" .
+<http://www.owl-ontologies.com/chowlk#Authorization_number> <http://www.w3.org/2000/01/rdf-schema#label> ":Authorization_number" .
+# 
+# http://www.owl-ontologies.com/chowlk#Closure_date
+<http://www.owl-ontologies.com/chowlk#Closure_date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Closure_date> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#Closure_date> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action closure date" .
+<http://www.owl-ontologies.com/chowlk#Closure_date> <http://www.w3.org/2000/01/rdf-schema#label> ":Closure_date" .
+# 
+# http://www.owl-ontologies.com/chowlk#Competent_authority
+<http://www.owl-ontologies.com/chowlk#Competent_authority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Competent_authority> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Competent_authority> <http://www.w3.org/2000/01/rdf-schema#comment> "Legal authority responsible for overseeing a manufacturer" .
+<http://www.owl-ontologies.com/chowlk#Competent_authority> <http://www.w3.org/2000/01/rdf-schema#label> ":Competent_authority" .
+# 
+# http://www.owl-ontologies.com/chowlk#Contact_email
+<http://www.owl-ontologies.com/chowlk#Contact_email> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Contact_email> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Contact_email> <http://www.w3.org/2000/01/rdf-schema#comment> "Manufacturer's contact email address" .
+<http://www.owl-ontologies.com/chowlk#Contact_email> <http://www.w3.org/2000/01/rdf-schema#label> ":Contact_email" .
+# 
+# http://www.owl-ontologies.com/chowlk#Corrective_action_taken
+<http://www.owl-ontologies.com/chowlk#Corrective_action_taken> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action_taken> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action_taken> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a corrective action was taken related to an incident" .
+<http://www.owl-ontologies.com/chowlk#Corrective_action_taken> <http://www.w3.org/2000/01/rdf-schema#label> ":Corrective_action_taken" .
+# 
+# http://www.owl-ontologies.com/chowlk#Countries_affected
+<http://www.owl-ontologies.com/chowlk#Countries_affected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Countries_affected> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Countries_affected> <http://www.w3.org/2000/01/rdf-schema#comment> "List of countries affected by the incident" .
+<http://www.owl-ontologies.com/chowlk#Countries_affected> <http://www.w3.org/2000/01/rdf-schema#label> ":Countries_affected" .
+# 
+# http://www.owl-ontologies.com/chowlk#Country
+<http://www.owl-ontologies.com/chowlk#Country> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Country> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Country> <http://www.w3.org/2000/01/rdf-schema#comment> "Manufacturer's country of origin" .
+<http://www.owl-ontologies.com/chowlk#Country> <http://www.w3.org/2000/01/rdf-schema#label> ":Country" .
+# 
+# http://www.owl-ontologies.com/chowlk#Country_reported
+<http://www.owl-ontologies.com/chowlk#Country_reported> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Country_reported> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Country_reported> <http://www.w3.org/2000/01/rdf-schema#comment> "The country where the incident was reported from" .
+<http://www.owl-ontologies.com/chowlk#Country_reported> <http://www.w3.org/2000/01/rdf-schema#label> ":Country_reported" .
+# 
+# http://www.owl-ontologies.com/chowlk#Detection_date
+<http://www.owl-ontologies.com/chowlk#Detection_date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Detection_date> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#Detection_date> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident's detection date" .
+<http://www.owl-ontologies.com/chowlk#Detection_date> <http://www.w3.org/2000/01/rdf-schema#label> ":Detection_date" .
+# 
+# http://www.owl-ontologies.com/chowlk#Device_id
+<http://www.owl-ontologies.com/chowlk#Device_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Device_id> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Device_id> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical device unique id" .
+<http://www.owl-ontologies.com/chowlk#Device_id> <http://www.w3.org/2000/01/rdf-schema#label> ":Device_id" .
+# 
+# http://www.owl-ontologies.com/chowlk#Device_name
+<http://www.owl-ontologies.com/chowlk#Device_name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Device_name> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Device_name> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical device: descriptive name" .
+<http://www.owl-ontologies.com/chowlk#Device_name> <http://www.w3.org/2000/01/rdf-schema#label> ":Device_name" .
+# 
+# http://www.owl-ontologies.com/chowlk#Device_type
+<http://www.owl-ontologies.com/chowlk#Device_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Device_type> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Device_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of medical device" .
+<http://www.owl-ontologies.com/chowlk#Device_type> <http://www.w3.org/2000/01/rdf-schema#label> ":Device_type" .
+# 
+# http://www.owl-ontologies.com/chowlk#Devices_affected
+<http://www.owl-ontologies.com/chowlk#Devices_affected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Devices_affected> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Devices_affected> <http://www.w3.org/2000/01/rdf-schema#comment> "Amount of devices affected by the incident" .
+<http://www.owl-ontologies.com/chowlk#Devices_affected> <http://www.w3.org/2000/01/rdf-schema#label> ":Devices_affected" .
+# 
+# http://www.owl-ontologies.com/chowlk#Eudamed_srn
+<http://www.owl-ontologies.com/chowlk#Eudamed_srn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Eudamed_srn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Eudamed_srn> <http://www.w3.org/2000/01/rdf-schema#comment> "Manufacturer's Single Registration Number in EUDAMED" .
+<http://www.owl-ontologies.com/chowlk#Eudamed_srn> <http://www.w3.org/2000/01/rdf-schema#label> ":Eudamed_srn" .
+# 
+# http://www.owl-ontologies.com/chowlk#Event_date
+<http://www.owl-ontologies.com/chowlk#Event_date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Event_date> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#Event_date> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident's date" .
+<http://www.owl-ontologies.com/chowlk#Event_date> <http://www.w3.org/2000/01/rdf-schema#label> ":Event_date" .
+# 
+# http://www.owl-ontologies.com/chowlk#Incident_type
+<http://www.owl-ontologies.com/chowlk#Incident_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Incident_type> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Incident_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of incident" .
+<http://www.owl-ontologies.com/chowlk#Incident_type> <http://www.w3.org/2000/01/rdf-schema#label> ":incident_type" .
+# 
+# http://www.owl-ontologies.com/chowlk#Name
+<http://www.owl-ontologies.com/chowlk#Name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Name> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Name> <http://www.w3.org/2000/01/rdf-schema#comment> "Manufacturer's commercial name" .
+<http://www.owl-ontologies.com/chowlk#Name> <http://www.w3.org/2000/01/rdf-schema#label> ":Name" .
+# 
+# http://www.owl-ontologies.com/chowlk#Outcome
+<http://www.owl-ontologies.com/chowlk#Outcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Outcome> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Outcome> <http://www.w3.org/2000/01/rdf-schema#comment> "Description for the incident's outcome" .
+<http://www.owl-ontologies.com/chowlk#Outcome> <http://www.w3.org/2000/01/rdf-schema#label> ":Outcome" .
+# 
+# http://www.owl-ontologies.com/chowlk#Patient_age
+<http://www.owl-ontologies.com/chowlk#Patient_age> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Patient_age> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.owl-ontologies.com/chowlk#Patient_age> <http://www.w3.org/2000/01/rdf-schema#comment> "Age of the patient involved in the incident" .
+<http://www.owl-ontologies.com/chowlk#Patient_age> <http://www.w3.org/2000/01/rdf-schema#label> ":Patient_age" .
+# 
+# http://www.owl-ontologies.com/chowlk#Patient_sex
+<http://www.owl-ontologies.com/chowlk#Patient_sex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Patient_sex> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Patient_sex> <http://www.w3.org/2000/01/rdf-schema#comment> "Sex of the patient involved in the incident" .
+<http://www.owl-ontologies.com/chowlk#Patient_sex> <http://www.w3.org/2000/01/rdf-schema#label> ":Patient_sex" .
+# 
+# http://www.owl-ontologies.com/chowlk#Probability
+<http://www.owl-ontologies.com/chowlk#Probability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Probability> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Probability> <http://www.w3.org/2000/01/rdf-schema#comment> "Probability for the risk actually materializing" .
+<http://www.owl-ontologies.com/chowlk#Probability> <http://www.w3.org/2000/01/rdf-schema#label> ":Probability" .
+# 
+# http://www.owl-ontologies.com/chowlk#Regulatory_framework
+<http://www.owl-ontologies.com/chowlk#Regulatory_framework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Regulatory_framework> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Regulatory_framework> <http://www.w3.org/2000/01/rdf-schema#comment> "Regulatory framework for the medical device" .
+<http://www.owl-ontologies.com/chowlk#Regulatory_framework> <http://www.w3.org/2000/01/rdf-schema#label> ":Regulatory_framework" .
+# 
+# http://www.owl-ontologies.com/chowlk#Report_date
+<http://www.owl-ontologies.com/chowlk#Report_date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Report_date> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#Report_date> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident's report date" .
+<http://www.owl-ontologies.com/chowlk#Report_date> <http://www.w3.org/2000/01/rdf-schema#label> ":Report_date" .
+# 
+# http://www.owl-ontologies.com/chowlk#Risk_class
+<http://www.owl-ontologies.com/chowlk#Risk_class> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Risk_class> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Risk_class> <http://www.w3.org/2000/01/rdf-schema#comment> "Class associated with the risk" .
+<http://www.owl-ontologies.com/chowlk#Risk_class> <http://www.w3.org/2000/01/rdf-schema#label> ":Risk_class" .
+# 
+# http://www.owl-ontologies.com/chowlk#Risk_id
+<http://www.owl-ontologies.com/chowlk#Risk_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Risk_id> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Risk_id> <http://www.w3.org/2000/01/rdf-schema#comment> "risk unique id" .
+<http://www.owl-ontologies.com/chowlk#Risk_id> <http://www.w3.org/2000/01/rdf-schema#label> ":Risk_id" .
+# 
+# http://www.owl-ontologies.com/chowlk#Scope
+<http://www.owl-ontologies.com/chowlk#Scope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Scope> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Scope> <http://www.w3.org/2000/01/rdf-schema#comment> "Scope for the corrective action taken" .
+<http://www.owl-ontologies.com/chowlk#Scope> <http://www.w3.org/2000/01/rdf-schema#label> ":Scope" .
+# 
+# http://www.owl-ontologies.com/chowlk#Severity
+<http://www.owl-ontologies.com/chowlk#Severity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Severity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#Severity> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk severity" .
+<http://www.owl-ontologies.com/chowlk#Severity> <http://www.w3.org/2000/01/rdf-schema#label> ":Severity" .
+# 
+# http://www.owl-ontologies.com/chowlk#Status
+<http://www.owl-ontologies.com/chowlk#Status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#Status> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Status> <http://www.w3.org/2000/01/rdf-schema#comment> "Open/closed status for a corrective action" .
+<http://www.owl-ontologies.com/chowlk#Status> <http://www.w3.org/2000/01/rdf-schema#label> ":Status" .
+# 
+# http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref
+<http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action reference in EUDAMED" .
+<http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref> <http://www.w3.org/2000/01/rdf-schema#label> ":eudamed_fsca_ref" .
+# 
+# http://www.owl-ontologies.com/chowlk#eudamed_incident_ref
+<http://www.owl-ontologies.com/chowlk#eudamed_incident_ref> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#eudamed_incident_ref> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#eudamed_incident_ref> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident reference in EUDAMED" .
+<http://www.owl-ontologies.com/chowlk#eudamed_incident_ref> <http://www.w3.org/2000/01/rdf-schema#label> ":eudamed_incident_ref" .
+# 
+# http://www.owl-ontologies.com/chowlk#fsca_Description
+<http://www.owl-ontologies.com/chowlk#fsca_Description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#fsca_Description> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#fsca_Description> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action description" .
+<http://www.owl-ontologies.com/chowlk#fsca_Description> <http://www.w3.org/2000/01/rdf-schema#label> ":fsca_description" .
+# 
+# http://www.owl-ontologies.com/chowlk#fsca_id
+<http://www.owl-ontologies.com/chowlk#fsca_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#fsca_id> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#fsca_id> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action unique id" .
+<http://www.owl-ontologies.com/chowlk#fsca_id> <http://www.w3.org/2000/01/rdf-schema#label> ":fsca_id" .
+# 
+# http://www.owl-ontologies.com/chowlk#imdrf_code
+<http://www.owl-ontologies.com/chowlk#imdrf_code> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#imdrf_code> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#imdrf_code> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk code in IMDRF" .
+<http://www.owl-ontologies.com/chowlk#imdrf_code> <http://www.w3.org/2000/01/rdf-schema#label> ":imdrf_code" .
+# 
+# http://www.owl-ontologies.com/chowlk#incident_Description
+<http://www.owl-ontologies.com/chowlk#incident_Description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#incident_Description> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#incident_Description> <http://www.w3.org/2000/01/rdf-schema#comment> "Descriptive text for the incident" .
+<http://www.owl-ontologies.com/chowlk#incident_Description> <http://www.w3.org/2000/01/rdf-schema#label> ":incident_description" .
+# 
+# http://www.owl-ontologies.com/chowlk#incident_id
+<http://www.owl-ontologies.com/chowlk#incident_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#incident_id> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#incident_id> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident's unique id" .
+<http://www.owl-ontologies.com/chowlk#incident_id> <http://www.w3.org/2000/01/rdf-schema#label> ":incident_id" .
+# 
+# http://www.owl-ontologies.com/chowlk#intended_purpose
+<http://www.owl-ontologies.com/chowlk#intended_purpose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#intended_purpose> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#intended_purpose> <http://www.w3.org/2000/01/rdf-schema#comment> "Intended purpose for the medical device" .
+<http://www.owl-ontologies.com/chowlk#intended_purpose> <http://www.w3.org/2000/01/rdf-schema#label> ":intended_purpose" .
+# 
+# http://www.owl-ontologies.com/chowlk#is_active
+<http://www.owl-ontologies.com/chowlk#is_active> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#is_active> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#is_active> <http://www.w3.org/2000/01/rdf-schema#comment> "Device type: is it an active device?" .
+<http://www.owl-ontologies.com/chowlk#is_active> <http://www.w3.org/2000/01/rdf-schema#label> ":is_active" .
+# 
+# http://www.owl-ontologies.com/chowlk#is_implantable
+<http://www.owl-ontologies.com/chowlk#is_implantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#is_implantable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#is_implantable> <http://www.w3.org/2000/01/rdf-schema#comment> "Device type: is it an implantable device?" .
+<http://www.owl-ontologies.com/chowlk#is_implantable> <http://www.w3.org/2000/01/rdf-schema#label> ":is_implantable" .
+# 
+# http://www.owl-ontologies.com/chowlk#is_ivd
+<http://www.owl-ontologies.com/chowlk#is_ivd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#is_ivd> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#is_ivd> <http://www.w3.org/2000/01/rdf-schema#comment> "Device type: is it an In Vitro device?" .
+<http://www.owl-ontologies.com/chowlk#is_ivd> <http://www.w3.org/2000/01/rdf-schema#label> ":is_ivd" .
+# 
+# http://www.owl-ontologies.com/chowlk#is_reusable
+<http://www.owl-ontologies.com/chowlk#is_reusable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#is_reusable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#is_reusable> <http://www.w3.org/2000/01/rdf-schema#comment> "Device type: is it a reusable device?" .
+<http://www.owl-ontologies.com/chowlk#is_reusable> <http://www.w3.org/2000/01/rdf-schema#label> ":is_reusable" .
+# 
+# http://www.owl-ontologies.com/chowlk#manufacturer_id
+<http://www.owl-ontologies.com/chowlk#manufacturer_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#manufacturer_id> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#manufacturer_id> <http://www.w3.org/2000/01/rdf-schema#comment> "Manufacturer's unique id" .
+<http://www.owl-ontologies.com/chowlk#manufacturer_id> <http://www.w3.org/2000/01/rdf-schema#label> ":manufacturer_id" .
+# 
+# http://www.owl-ontologies.com/chowlk#reporting_entity
+<http://www.owl-ontologies.com/chowlk#reporting_entity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#reporting_entity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#reporting_entity> <http://www.w3.org/2000/01/rdf-schema#comment> "Repoting entity: Manufacturer's id" .
+<http://www.owl-ontologies.com/chowlk#reporting_entity> <http://www.w3.org/2000/01/rdf-schema#label> ":reporting_entity" .
+# 
+# http://www.owl-ontologies.com/chowlk#risk_Description
+<http://www.owl-ontologies.com/chowlk#risk_Description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#risk_Description> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#risk_Description> <http://www.w3.org/2000/01/rdf-schema#comment> "Descriptive text for the risk" .
+<http://www.owl-ontologies.com/chowlk#risk_Description> <http://www.w3.org/2000/01/rdf-schema#label> ":risk_description" .
+# 
+# http://www.owl-ontologies.com/chowlk#risk_category
+<http://www.owl-ontologies.com/chowlk#risk_category> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#risk_category> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#risk_category> <http://www.w3.org/2000/01/rdf-schema#comment> "Category of the risk" .
+<http://www.owl-ontologies.com/chowlk#risk_category> <http://www.w3.org/2000/01/rdf-schema#label> ":risk_category" .
+# 
+# http://www.owl-ontologies.com/chowlk#risk_name
+<http://www.owl-ontologies.com/chowlk#risk_name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#risk_name> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#risk_name> <http://www.w3.org/2000/01/rdf-schema#comment> "Descriptive name for the risk" .
+<http://www.owl-ontologies.com/chowlk#risk_name> <http://www.w3.org/2000/01/rdf-schema#label> ":risk_name" .
+# 
+# http://www.owl-ontologies.com/chowlk#risk_type
+<http://www.owl-ontologies.com/chowlk#risk_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#risk_type> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#risk_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of risk" .
+<http://www.owl-ontologies.com/chowlk#risk_type> <http://www.w3.org/2000/01/rdf-schema#label> ":risk_type" .
+# 
+# http://www.owl-ontologies.com/chowlk#udi_di
+<http://www.owl-ontologies.com/chowlk#udi_di> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.owl-ontologies.com/chowlk#udi_di> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.owl-ontologies.com/chowlk#udi_di> <http://www.w3.org/2000/01/rdf-schema#comment> "Unique Device Id in EUDAMED" .
+<http://www.owl-ontologies.com/chowlk#udi_di> <http://www.w3.org/2000/01/rdf-schema#label> ":udi_di" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.owl-ontologies.com/chowlk#ActiveDevice
+<http://www.owl-ontologies.com/chowlk#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Device> .
+<http://www.owl-ontologies.com/chowlk#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical Device: classified as Active" .
+<http://www.owl-ontologies.com/chowlk#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Active Device" .
+# 
+# http://www.owl-ontologies.com/chowlk#ActiveImplant
+<http://www.owl-ontologies.com/chowlk#ActiveImplant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#implantable> .
+<http://www.owl-ontologies.com/chowlk#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#comment> "Implantable Medical device: classified as Active implant" .
+<http://www.owl-ontologies.com/chowlk#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#label> "Active Implant" .
+# 
+# http://www.owl-ontologies.com/chowlk#ContaminationRisk
+<http://www.owl-ontologies.com/chowlk#ContaminationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Risk> .
+<http://www.owl-ontologies.com/chowlk#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: device contamination" .
+<http://www.owl-ontologies.com/chowlk#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Contamination Risk" .
+# 
+# http://www.owl-ontologies.com/chowlk#Corrective_action
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#onClass> <http://www.owl-ontologies.com/chowlk#Incident> .
+_:genid1 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#solves> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#dateTime> .
+_:genid2 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Action_date> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
+_:genid3 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid3 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Action_type> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid4 .
+_:genid4 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid4 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Countries_affected> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid5 .
+_:genid5 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid5 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Devices_affected> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid6 .
+_:genid6 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid6 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid6 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Scope> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid7 .
+_:genid7 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid7 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid7 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Status> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid8 .
+_:genid8 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid8 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid8 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid9 .
+_:genid9 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid9 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid9 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#fsca_Description> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid10 .
+_:genid10 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid10 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid10 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#fsca_id> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid11 .
+_:genid11 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid11 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid11 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#incident_id> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid12 .
+_:genid12 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#dateTime> .
+_:genid12 <http://www.w3.org/2002/07/owl#maxQualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid12 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Closure_date> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action taken" .
+<http://www.owl-ontologies.com/chowlk#Corrective_action> <http://www.w3.org/2000/01/rdf-schema#label> "Corrective_action" .
+# 
+# http://www.owl-ontologies.com/chowlk#CybersecurityRisk
+<http://www.owl-ontologies.com/chowlk#CybersecurityRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Risk> .
+<http://www.owl-ontologies.com/chowlk#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: software vulnerability allowing unauthorized operation" .
+<http://www.owl-ontologies.com/chowlk#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Cybersecurity Risk" .
+# 
+# http://www.owl-ontologies.com/chowlk#Device
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid13 .
+_:genid13 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid13 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid13 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Device_id> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid14 .
+_:genid14 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid14 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid14 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Device_name> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid15 .
+_:genid15 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid15 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid15 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Device_type> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid16 .
+_:genid16 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid16 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid16 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Regulatory_framework> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid17 .
+_:genid17 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid17 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid17 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Risk_class> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid18 .
+_:genid18 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid18 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid18 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#intended_purpose> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid19 .
+_:genid19 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid19 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid19 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#is_active> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid20 .
+_:genid20 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid20 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid20 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#is_implantable> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid21 .
+_:genid21 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid21 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid21 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#is_ivd> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid22 .
+_:genid22 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid22 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid22 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#is_reusable> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid23 .
+_:genid23 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid23 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid23 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#manufacturer_id> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid24 .
+_:genid24 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid24 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid24 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#udi_di> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical device" .
+<http://www.owl-ontologies.com/chowlk#Device> <http://www.w3.org/2000/01/rdf-schema#label> "Device" .
+# 
+# http://www.owl-ontologies.com/chowlk#DiagnosticRisk
+<http://www.owl-ontologies.com/chowlk#DiagnosticRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Risk> .
+<http://www.owl-ontologies.com/chowlk#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: misdiagnose (false positive / false negative)" .
+<http://www.owl-ontologies.com/chowlk#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Diagnostic Risk" .
+# 
+# http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice
+<http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#implantable> .
+<http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Implantable medical device: classified as Implantable active device" .
+<http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Implantable Active Device" .
+# 
+# http://www.owl-ontologies.com/chowlk#ImplantableDevice
+<http://www.owl-ontologies.com/chowlk#ImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#implantable> .
+<http://www.owl-ontologies.com/chowlk#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Implantable device: classified as Implantable device" .
+<http://www.owl-ontologies.com/chowlk#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Implantable Device" .
+# 
+# http://www.owl-ontologies.com/chowlk#InSituCorrection
+<http://www.owl-ontologies.com/chowlk#InSituCorrection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Corrective_action> .
+<http://www.owl-ontologies.com/chowlk#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action taken on-site" .
+<http://www.owl-ontologies.com/chowlk#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#label> "In Situ Correction" .
+# 
+# http://www.owl-ontologies.com/chowlk#InVitroDiagnosticDevice
+<http://www.owl-ontologies.com/chowlk#InVitroDiagnosticDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#ivd> .
+<http://www.owl-ontologies.com/chowlk#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "In Vitro medical device: classified as In Vitro Diagnostic Device" .
+<http://www.owl-ontologies.com/chowlk#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#label> "In Vitro Diagnostic Device" .
+# 
+# http://www.owl-ontologies.com/chowlk#Incident
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid25 .
+_:genid25 <http://www.w3.org/2002/07/owl#onClass> <http://www.owl-ontologies.com/chowlk#Risk> .
+_:genid25 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid25 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#hasRisk> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid26 .
+_:genid26 <http://www.w3.org/2002/07/owl#onClass> <http://www.owl-ontologies.com/chowlk#Device> .
+_:genid26 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid26 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#relatedTo> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid27 .
+_:genid27 <http://www.w3.org/2002/07/owl#onClass> <http://www.owl-ontologies.com/chowlk#Manufacturer> .
+_:genid27 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid27 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#reportedBy> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid28 .
+_:genid28 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid28 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid28 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Corrective_action_taken> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid29 .
+_:genid29 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid29 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid29 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Country_reported> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid30 .
+_:genid30 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#dateTime> .
+_:genid30 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid30 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Detection_date> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid31 .
+_:genid31 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid31 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid31 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Device_id> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid32 .
+_:genid32 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#dateTime> .
+_:genid32 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid32 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Event_date> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid33 .
+_:genid33 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid33 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid33 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Incident_type> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid34 .
+_:genid34 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid34 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid34 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Outcome> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid35 .
+_:genid35 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#dateTime> .
+_:genid35 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid35 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Report_date> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid36 .
+_:genid36 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid36 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid36 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Risk_id> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid37 .
+_:genid37 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid37 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid37 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#eudamed_incident_ref> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid38 .
+_:genid38 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid38 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid38 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#incident_Description> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid39 .
+_:genid39 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid39 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid39 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#incident_id> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid40 .
+_:genid40 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid40 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid40 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#reporting_entity> .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid41 .
+_:genid41 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#integer> .
+_:genid41 <http://www.w3.org/2002/07/owl#maxQualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid41 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Patient_age> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid42 .
+_:genid42 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#integer> .
+_:genid42 <http://www.w3.org/2002/07/owl#maxQualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid42 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Patient_sex> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident related to a medical device" .
+<http://www.owl-ontologies.com/chowlk#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident" .
+# 
+# http://www.owl-ontologies.com/chowlk#InfectionRisk
+<http://www.owl-ontologies.com/chowlk#InfectionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Risk> .
+<http://www.owl-ontologies.com/chowlk#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: patient infection due to the device" .
+<http://www.owl-ontologies.com/chowlk#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Infection Risk" .
+# 
+# http://www.owl-ontologies.com/chowlk#InjuryRisk
+<http://www.owl-ontologies.com/chowlk#InjuryRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Risk> .
+<http://www.owl-ontologies.com/chowlk#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: patient injury due to the device" .
+<http://www.owl-ontologies.com/chowlk#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Injury Risk" .
+# 
+# http://www.owl-ontologies.com/chowlk#InterferenceRisk
+<http://www.owl-ontologies.com/chowlk#InterferenceRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Risk> .
+<http://www.owl-ontologies.com/chowlk#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: interference between devices and/or other implants" .
+<http://www.owl-ontologies.com/chowlk#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Interference Risk" .
+# 
+# http://www.owl-ontologies.com/chowlk#MalfunctionRisk
+<http://www.owl-ontologies.com/chowlk#MalfunctionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Risk> .
+<http://www.owl-ontologies.com/chowlk#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: device malfunction" .
+<http://www.owl-ontologies.com/chowlk#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Malfunction Risk" .
+# 
+# http://www.owl-ontologies.com/chowlk#Manufacturer
+<http://www.owl-ontologies.com/chowlk#Manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid43 .
+_:genid43 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.owl-ontologies.com/chowlk#Device> .
+_:genid43 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Manufactures> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid44 .
+_:genid44 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid44 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid44 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Authorization_number> .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid45 .
+_:genid45 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid45 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid45 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Competent_authority> .
+_:genid45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid46 .
+_:genid46 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid46 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid46 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Contact_email> .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid47 .
+_:genid47 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid47 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid47 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Country> .
+_:genid47 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid48 .
+_:genid48 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid48 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid48 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Eudamed_srn> .
+_:genid48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid49 .
+_:genid49 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid49 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid49 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Name> .
+_:genid49 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid50 .
+_:genid50 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid50 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid50 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#manufacturer_id> .
+_:genid50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical Devices manufacturer" .
+<http://www.owl-ontologies.com/chowlk#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer" .
+# 
+# http://www.owl-ontologies.com/chowlk#MaterialRisk
+<http://www.owl-ontologies.com/chowlk#MaterialRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Risk> .
+<http://www.owl-ontologies.com/chowlk#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: device material causing an incident" .
+<http://www.owl-ontologies.com/chowlk#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Material Risk" .
+# 
+# http://www.owl-ontologies.com/chowlk#NearMissIncident
+<http://www.owl-ontologies.com/chowlk#NearMissIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Incident> .
+<http://www.owl-ontologies.com/chowlk#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident: classified as Near Miss" .
+<http://www.owl-ontologies.com/chowlk#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Near Miss Incident" .
+# 
+# http://www.owl-ontologies.com/chowlk#RadiationRisk
+<http://www.owl-ontologies.com/chowlk#RadiationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Risk> .
+<http://www.owl-ontologies.com/chowlk#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: patient exposure to radiation" .
+<http://www.owl-ontologies.com/chowlk#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Radiation Risk" .
+# 
+# http://www.owl-ontologies.com/chowlk#Recall
+<http://www.owl-ontologies.com/chowlk#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Corrective_action> .
+<http://www.owl-ontologies.com/chowlk#Recall> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action: product recall" .
+<http://www.owl-ontologies.com/chowlk#Recall> <http://www.w3.org/2000/01/rdf-schema#label> "Recall" .
+# 
+# http://www.owl-ontologies.com/chowlk#Risk
+<http://www.owl-ontologies.com/chowlk#Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid51 .
+_:genid51 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid51 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid51 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Probability> .
+_:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid52 .
+_:genid52 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid52 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid52 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Risk_id> .
+_:genid52 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid53 .
+_:genid53 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid53 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid53 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#Severity> .
+_:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid54 .
+_:genid54 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid54 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid54 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#imdrf_code> .
+_:genid54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid55 .
+_:genid55 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid55 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid55 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#risk_Description> .
+_:genid55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid56 .
+_:genid56 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid56 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid56 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#risk_category> .
+_:genid56 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid57 .
+_:genid57 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid57 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid57 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#risk_name> .
+_:genid57 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid58 .
+_:genid58 <http://www.w3.org/2002/07/owl#onDataRange> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid58 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid58 <http://www.w3.org/2002/07/owl#onProperty> <http://www.owl-ontologies.com/chowlk#risk_type> .
+_:genid58 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.owl-ontologies.com/chowlk#Risk> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical device operational risk" .
+<http://www.owl-ontologies.com/chowlk#Risk> <http://www.w3.org/2000/01/rdf-schema#label> "Risk" .
+# 
+# http://www.owl-ontologies.com/chowlk#SafetyAlert
+<http://www.owl-ontologies.com/chowlk#SafetyAlert> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Corrective_action> .
+<http://www.owl-ontologies.com/chowlk#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action: issued safety alert" .
+<http://www.owl-ontologies.com/chowlk#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#label> "Safety Alert" .
+# 
+# http://www.owl-ontologies.com/chowlk#SelfTestDevice
+<http://www.owl-ontologies.com/chowlk#SelfTestDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#ivd> .
+<http://www.owl-ontologies.com/chowlk#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "In Vitro medical device: classified as Self Test device" .
+<http://www.owl-ontologies.com/chowlk#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Self Test Device" .
+# 
+# http://www.owl-ontologies.com/chowlk#SeriousIncident
+<http://www.owl-ontologies.com/chowlk#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Incident> .
+<http://www.owl-ontologies.com/chowlk#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident: classified as Serious" .
+<http://www.owl-ontologies.com/chowlk#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Serious Incident" .
+# 
+# http://www.owl-ontologies.com/chowlk#SingleUseDevice
+<http://www.owl-ontologies.com/chowlk#SingleUseDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Device> .
+<http://www.owl-ontologies.com/chowlk#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical device: classified as Single Use device" .
+<http://www.owl-ontologies.com/chowlk#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Single Use Device" .
+# 
+# http://www.owl-ontologies.com/chowlk#SoftwareRisk
+<http://www.owl-ontologies.com/chowlk#SoftwareRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Risk> .
+<http://www.owl-ontologies.com/chowlk#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: software bugs causing an incident" .
+<http://www.owl-ontologies.com/chowlk#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Software Risk" .
+# 
+# http://www.owl-ontologies.com/chowlk#UserNotice
+<http://www.owl-ontologies.com/chowlk#UserNotice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#UserNotice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Corrective_action> .
+<http://www.owl-ontologies.com/chowlk#UserNotice> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action: issued notice to the users" .
+<http://www.owl-ontologies.com/chowlk#UserNotice> <http://www.w3.org/2000/01/rdf-schema#label> "User Notice" .
+# 
+# http://www.owl-ontologies.com/chowlk#implantable
+<http://www.owl-ontologies.com/chowlk#implantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#implantable> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Device> .
+<http://www.owl-ontologies.com/chowlk#implantable> <http://www.w3.org/2000/01/rdf-schema#comment> "Medical device: classified as Implantable" .
+<http://www.owl-ontologies.com/chowlk#implantable> <http://www.w3.org/2000/01/rdf-schema#label> "implantable" .
+# 
+# http://www.owl-ontologies.com/chowlk#ivd
+<http://www.owl-ontologies.com/chowlk#ivd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.owl-ontologies.com/chowlk#ivd> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.owl-ontologies.com/chowlk#Device> .
+<http://www.owl-ontologies.com/chowlk#ivd> <http://www.w3.org/2000/01/rdf-schema#comment> "In Vitro medical device" .
+<http://www.owl-ontologies.com/chowlk#ivd> <http://www.w3.org/2000/01/rdf-schema#label> "ivd" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#Manufacturer> .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.owl-ontologies.com/chowlk#Manufactures> <http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.owl-ontologies.com/chowlk#Manufactures> <http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.owl-ontologies.com/chowlk#Manufactures> <http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.owl-ontologies.com/chowlk#Authorization_number> "DE/2017/005678" .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.owl-ontologies.com/chowlk#Competent_authority> "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)" .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.owl-ontologies.com/chowlk#Contact_email> "regulatory@abbott.com" .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.owl-ontologies.com/chowlk#Country> "Germany" .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.owl-ontologies.com/chowlk#Eudamed_srn> "SRN-DE-MED-0002" .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.owl-ontologies.com/chowlk#Name> "Abbott Medical Devices" .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.owl-ontologies.com/chowlk#manufacturer_id> "MAN-002" .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.w3.org/2000/01/rdf-schema#comment> "Manufacturer: Abbot Medical Devices" .
+<http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> <http://www.w3.org/2000/01/rdf-schema#label> ":Abbot_Medical_Devices" .
+# 
+# http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation
+<http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#Manufacturer> .
+<http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation> <http://www.owl-ontologies.com/chowlk#Manufactures> <http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> .
+<http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation> <http://www.owl-ontologies.com/chowlk#Authorization_number> "IE/2017/002345" .
+<http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation> <http://www.owl-ontologies.com/chowlk#Competent_authority> "Health Products Regulatory Authority (HPRA)" .
+<http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation> <http://www.owl-ontologies.com/chowlk#Contact_email> "regulatory@bsci.com" .
+<http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation> <http://www.owl-ontologies.com/chowlk#Country> "Ireland" .
+<http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation> <http://www.owl-ontologies.com/chowlk#Eudamed_srn> "SRN-IE-MED-0006" .
+<http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation> <http://www.owl-ontologies.com/chowlk#Name> "Boston Scientific Corporation" .
+<http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation> <http://www.owl-ontologies.com/chowlk#manufacturer_id> "MAN-006" .
+<http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation> <http://www.w3.org/2000/01/rdf-schema#comment> "Manufacturer: Boston Scientific Corporation" .
+<http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation> <http://www.w3.org/2000/01/rdf-schema#label> ":Boston_Scientific_Corporation" .
+# 
+# http://www.owl-ontologies.com/chowlk#Device_migration_-_implant
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#MalfunctionRisk> .
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.owl-ontologies.com/chowlk#Device_type> "ImplantableDevice" .
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.owl-ontologies.com/chowlk#Probability> "Low" .
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.owl-ontologies.com/chowlk#Risk_id> "RSK-005" .
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.owl-ontologies.com/chowlk#Severity> "Serious" .
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.owl-ontologies.com/chowlk#imdrf_code> "A0301" .
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.owl-ontologies.com/chowlk#risk_Description> "Unintended displacement of implant from intended anatomical position" .
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.owl-ontologies.com/chowlk#risk_category> "Device Performance" .
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.owl-ontologies.com/chowlk#risk_name> "Device migration - implant" .
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.owl-ontologies.com/chowlk#risk_type> "MalfunctionRisk" .
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: Device migration - implant" .
+<http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> <http://www.w3.org/2000/01/rdf-schema#label> ":Device_migration_-_implant" .
+# 
+# http://www.owl-ontologies.com/chowlk#FSCA-001
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#SafetyAlert> .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.owl-ontologies.com/chowlk#solves> <http://www.owl-ontologies.com/chowlk#INC-001> .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.owl-ontologies.com/chowlk#Action_date> "2024-02-01T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.owl-ontologies.com/chowlk#Action_type> "SafetyAlert" .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.owl-ontologies.com/chowlk#Countries_affected> "EU-wide" .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.owl-ontologies.com/chowlk#Devices_affected> "850" .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.owl-ontologies.com/chowlk#Scope> "All HeartMate 3 LVAD units implanted since 2020" .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.owl-ontologies.com/chowlk#Status> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref> "EU-FSCA-2024-000001" .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.owl-ontologies.com/chowlk#fsca_Description> "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0." .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.owl-ontologies.com/chowlk#fsca_id> "FSCA-001" .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.owl-ontologies.com/chowlk#incident_id> "INC-001" .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action: FSCA-001" .
+<http://www.owl-ontologies.com/chowlk#FSCA-001> <http://www.w3.org/2000/01/rdf-schema#label> ":FSCA-001" .
+# 
+# http://www.owl-ontologies.com/chowlk#FSCA-012
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#Recall> .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.owl-ontologies.com/chowlk#solves> <http://www.owl-ontologies.com/chowlk#INC-015> .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.owl-ontologies.com/chowlk#Action_date> "2024-08-20T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.owl-ontologies.com/chowlk#Action_type> "Recall" .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.owl-ontologies.com/chowlk#Closure_date> "2024-10-31T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.owl-ontologies.com/chowlk#Countries_affected> "EU-wide + UK + Norway" .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.owl-ontologies.com/chowlk#Devices_affected> "2870" .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.owl-ontologies.com/chowlk#Scope> "Plum 360 infusion pumps with drug library version 4.2.1" .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.owl-ontologies.com/chowlk#Status> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref> "EU-FSCA-2024-000012" .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.owl-ontologies.com/chowlk#fsca_Description> "Urgent recall and remote software update. Drug library version 4.3.0 deployed correcting decimal point error. All units verified by biomedical engineering before return to clinical use." .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.owl-ontologies.com/chowlk#fsca_id> "FSCA-012" .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.owl-ontologies.com/chowlk#incident_id> "INC-015" .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.w3.org/2000/01/rdf-schema#comment> "Corrective action: FSCA-012" .
+<http://www.owl-ontologies.com/chowlk#FSCA-012> <http://www.w3.org/2000/01/rdf-schema#label> ":FSCA-012" .
+# 
+# http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#InVitroDiagnosticDevice> .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.owl-ontologies.com/chowlk#Device_id> "DEV-020" .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.owl-ontologies.com/chowlk#Device_name> "Harmony Prenatal Test" .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.owl-ontologies.com/chowlk#Device_type> "InVitroDiagnosticDevice" .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.owl-ontologies.com/chowlk#Regulatory_framework> "IVDR" .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.owl-ontologies.com/chowlk#Risk_class> "ClassD" .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.owl-ontologies.com/chowlk#intended_purpose> "Non-invasive prenatal testing (NIPT) for aneuploidies" .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.owl-ontologies.com/chowlk#is_active> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.owl-ontologies.com/chowlk#is_implantable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.owl-ontologies.com/chowlk#is_ivd> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.owl-ontologies.com/chowlk#is_reusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.owl-ontologies.com/chowlk#manufacturer_id> "MAN-002" .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.owl-ontologies.com/chowlk#udi_di> "(01)00800002001020" .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.w3.org/2000/01/rdf-schema#comment> "Device: Harmony Prenatal Test" .
+<http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test> <http://www.w3.org/2000/01/rdf-schema#label> ":Harmony_Prenatal_Test" .
+# 
+# http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice> .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.owl-ontologies.com/chowlk#Device_id> "DEV-001" .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.owl-ontologies.com/chowlk#Device_name> "HeartMate 3 LVAD" .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.owl-ontologies.com/chowlk#Device_type> "ImplantableActiveDevice" .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.owl-ontologies.com/chowlk#Regulatory_framework> "MDR" .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.owl-ontologies.com/chowlk#Risk_class> "ClassIII" .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.owl-ontologies.com/chowlk#intended_purpose> "Ventricular assist device for end-stage heart failure" .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.owl-ontologies.com/chowlk#is_active> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.owl-ontologies.com/chowlk#is_implantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.owl-ontologies.com/chowlk#is_ivd> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.owl-ontologies.com/chowlk#is_reusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.owl-ontologies.com/chowlk#manufacturer_id> "MAN-001" .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.owl-ontologies.com/chowlk#udi_di> "(01)00380740009095" .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.w3.org/2000/01/rdf-schema#comment> "Device: HeartMate 3 LVAD" .
+<http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> <http://www.w3.org/2000/01/rdf-schema#label> ":HeartMate_3_LVAD" .
+# 
+# http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#InjuryRisk> .
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.owl-ontologies.com/chowlk#Device_type> "ActiveImplant" .
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.owl-ontologies.com/chowlk#Probability> "Low" .
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.owl-ontologies.com/chowlk#Risk_id> "RSK-004" .
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.owl-ontologies.com/chowlk#Severity> "Serious" .
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.owl-ontologies.com/chowlk#imdrf_code> "A0202" .
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.owl-ontologies.com/chowlk#risk_Description> "Mechanical destruction of red blood cells by pump mechanism" .
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.owl-ontologies.com/chowlk#risk_category> "Patient Harm" .
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.owl-ontologies.com/chowlk#risk_name> "Hemolysis - pump-induced" .
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.owl-ontologies.com/chowlk#risk_type> "InjuryRisk" .
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: Hemolysis - pump-induced" .
+<http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> <http://www.w3.org/2000/01/rdf-schema#label> ":Hemolysis_-_pump-induced" .
+# 
+# http://www.owl-ontologies.com/chowlk#INC-001
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#SeriousIncident> .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#hasRisk> <http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#relatedTo> <http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#reportedBy> <http://www.owl-ontologies.com/chowlk#Medtronic_plc> .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#Corrective_action_taken> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#Country_reported> "Germany" .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#Detection_date> "2024-01-10T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#Device_id> "DEV-001" .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#Event_date> "2024-01-08T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#Incident_type> "SeriousIncident" .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#Outcome> "Serious patient injury - embolic stroke" .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#Patient_age> "58"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#Patient_sex> "Male" .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#Report_date> "2024-01-15T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#Risk_id> "RSK-003" .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#eudamed_incident_ref> "EU-INC-2024-000001" .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#incident_Description> "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography." .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#incident_id> "INC-001" .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.owl-ontologies.com/chowlk#reporting_entity> "MAN-001" .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident: INC-001" .
+<http://www.owl-ontologies.com/chowlk#INC-001> <http://www.w3.org/2000/01/rdf-schema#label> ":INC-001" .
+# 
+# http://www.owl-ontologies.com/chowlk#INC-003
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#SeriousIncident> .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#hasRisk> <http://www.owl-ontologies.com/chowlk#Device_migration_-_implant> .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#relatedTo> <http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#reportedBy> <http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#Corrective_action_taken> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#Country_reported> "Italy" .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#Detection_date> "2024-02-18T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#Device_id> "DEV-003" .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#Event_date> "2024-02-15T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#Incident_type> "SeriousIncident" .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#Outcome> "Surgical intervention required - valve re-anchoring" .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#Patient_age> "67"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#Patient_sex> "Male" .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#Report_date> "2024-02-20T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#Risk_id> "RSK-005" .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#eudamed_incident_ref> "EU-INC-2024-000003" .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#incident_Description> "Portico valve showed paravalvular leak grade III due to partial migration 2 weeks post-TAVI procedure." .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#incident_id> "INC-003" .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.owl-ontologies.com/chowlk#reporting_entity> "MAN-002" .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident: INC-003" .
+<http://www.owl-ontologies.com/chowlk#INC-003> <http://www.w3.org/2000/01/rdf-schema#label> ":INC-003" .
+# 
+# http://www.owl-ontologies.com/chowlk#INC-015
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#SeriousIncident> .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#hasRisk> <http://www.owl-ontologies.com/chowlk#Software_malfunction> .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#relatedTo> <http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#reportedBy> <http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices> .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#Corrective_action_taken> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#Country_reported> "Italy" .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#Detection_date> "2024-08-04T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#Device_id> "DEV-024" .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#Event_date> "2024-08-04T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#Incident_type> "SeriousIncident" .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#Outcome> "Patient harm - drug overdose" .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#Patient_age> "81"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#Patient_sex> "Female" .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#Report_date> "2024-08-05T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#Risk_id> "RSK-010" .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#eudamed_incident_ref> "EU-INC-2024-000015" .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#incident_Description> "Plum 360 infusion pump delivered 10x heparin dose due to software decimal point error in drug library version 4.2.1." .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#incident_id> "INC-015" .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.owl-ontologies.com/chowlk#reporting_entity> "MAN-002" .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident: INC-015" .
+<http://www.owl-ontologies.com/chowlk#INC-015> <http://www.w3.org/2000/01/rdf-schema#label> ":INC-015" .
+# 
+# http://www.owl-ontologies.com/chowlk#INC-016
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#SeriousIncident> .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#hasRisk> <http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced> .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#relatedTo> <http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#reportedBy> <http://www.owl-ontologies.com/chowlk#Medtronic_plc> .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#Corrective_action_taken> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#Country_reported> "United Kingdom" .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#Detection_date> "2024-08-18T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#Device_id> "DEV-001" .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#Event_date> "2024-08-15T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#Incident_type> "SeriousIncident" .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#Outcome> "Patient harm - haemolytic anaemia" .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#Patient_age> "52"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#Patient_sex> "Male" .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#Report_date> "2024-08-20T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#Risk_id> "RSK-004" .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#eudamed_incident_ref> "EU-INC-2024-000016" .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#incident_Description> "HeartMate 3 patient developed severe haemolysis (LDH >2000 U/L) associated with outflow graft kinking confirmed by CT." .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#incident_id> "INC-016" .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.owl-ontologies.com/chowlk#manufacturer_id> "MAN-001" .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.w3.org/2000/01/rdf-schema#comment> "Incident: INC-016" .
+<http://www.owl-ontologies.com/chowlk#INC-016> <http://www.w3.org/2000/01/rdf-schema#label> ":INC-016" .
+# 
+# http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#ActiveDevice> .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.owl-ontologies.com/chowlk#Device_id> "DEV-024" .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.owl-ontologies.com/chowlk#Device_name> "Infusion Pump Plum 360" .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.owl-ontologies.com/chowlk#Device_type> "ActiveDevice" .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.owl-ontologies.com/chowlk#Regulatory_framework> "MDR" .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.owl-ontologies.com/chowlk#Risk_class> "ClassIIb" .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.owl-ontologies.com/chowlk#intended_purpose> "Large volume infusion pump with drug library" .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.owl-ontologies.com/chowlk#is_active> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.owl-ontologies.com/chowlk#is_implantable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.owl-ontologies.com/chowlk#is_ivd> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.owl-ontologies.com/chowlk#is_reusable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.owl-ontologies.com/chowlk#manufacturer_id> "MAN-002" .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.owl-ontologies.com/chowlk#udi_di> "(01)00800002001024" .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.w3.org/2000/01/rdf-schema#comment> "Device: Infusion Pump Plum 360" .
+<http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360> <http://www.w3.org/2000/01/rdf-schema#label> ":Infusion_Pump_Plum_360" .
+# 
+# http://www.owl-ontologies.com/chowlk#Medtronic_plc
+<http://www.owl-ontologies.com/chowlk#Medtronic_plc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#Medtronic_plc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#Manufacturer> .
+<http://www.owl-ontologies.com/chowlk#Medtronic_plc> <http://www.owl-ontologies.com/chowlk#Manufactures> <http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD> .
+<http://www.owl-ontologies.com/chowlk#Medtronic_plc> <http://www.owl-ontologies.com/chowlk#Authorization_number> "IE/2017/001234" .
+<http://www.owl-ontologies.com/chowlk#Medtronic_plc> <http://www.owl-ontologies.com/chowlk#Competent_authority> "Health Products Regulatory Authority (HPRA)" .
+<http://www.owl-ontologies.com/chowlk#Medtronic_plc> <http://www.owl-ontologies.com/chowlk#Contact_email> "regulatory@medtronic.com" .
+<http://www.owl-ontologies.com/chowlk#Medtronic_plc> <http://www.owl-ontologies.com/chowlk#Country> "Ireland" .
+<http://www.owl-ontologies.com/chowlk#Medtronic_plc> <http://www.owl-ontologies.com/chowlk#Eudamed_srn> "SRN-IE-MED-0001" .
+<http://www.owl-ontologies.com/chowlk#Medtronic_plc> <http://www.owl-ontologies.com/chowlk#Name> "Medtronic plc" .
+<http://www.owl-ontologies.com/chowlk#Medtronic_plc> <http://www.owl-ontologies.com/chowlk#manufacturer_id> "MAN-001" .
+# 
+# http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#ImplantableDevice> .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.owl-ontologies.com/chowlk#Device_id> "DEV-003" .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.owl-ontologies.com/chowlk#Device_name> "Portico Transcatheter Heart Valve" .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.owl-ontologies.com/chowlk#Device_type> "ImplantableDevice" .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.owl-ontologies.com/chowlk#Regulatory_framework> "MDR" .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.owl-ontologies.com/chowlk#Risk_class> "ClassIII" .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.owl-ontologies.com/chowlk#intended_purpose> "Transcatheter aortic valve replacement (TAVI)" .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.owl-ontologies.com/chowlk#is_active> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.owl-ontologies.com/chowlk#is_implantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.owl-ontologies.com/chowlk#is_ivd> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.owl-ontologies.com/chowlk#is_reusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.owl-ontologies.com/chowlk#manufacturer_id> "MAN-002" .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.owl-ontologies.com/chowlk#udi_di> "(01)00800002222291" .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.w3.org/2000/01/rdf-schema#comment> "Device: Portico Transcatheter Heart Valve" .
+<http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve> <http://www.w3.org/2000/01/rdf-schema#label> ":Portico_Transcatheter_Heart_Valve" .
+# 
+# http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice> .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.owl-ontologies.com/chowlk#Device_id> "DEV-004" .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.owl-ontologies.com/chowlk#Device_name> "SYNERGY Stent System" .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.owl-ontologies.com/chowlk#Device_type> "ImplantableActiveDevice" .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.owl-ontologies.com/chowlk#Regulatory_framework> "MDR" .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.owl-ontologies.com/chowlk#Risk_class> "ClassIIb" .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.owl-ontologies.com/chowlk#intended_purpose> "Drug-eluting coronary stent" .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.owl-ontologies.com/chowlk#is_active> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.owl-ontologies.com/chowlk#is_implantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.owl-ontologies.com/chowlk#is_ivd> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.owl-ontologies.com/chowlk#is_reusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.owl-ontologies.com/chowlk#manufacturer_id> "MAN-006" .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.owl-ontologies.com/chowlk#udi_di> "(01)08714729002817" .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.w3.org/2000/01/rdf-schema#comment> "Device: SYNERGY Stent System" .
+<http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System> <http://www.w3.org/2000/01/rdf-schema#label> ":SYNERGY_Stent_System" .
+# 
+# http://www.owl-ontologies.com/chowlk#Software_malfunction
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#SoftwareRisk> .
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.owl-ontologies.com/chowlk#Device_type> "ActiveDevice" .
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.owl-ontologies.com/chowlk#Probability> "Low" .
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.owl-ontologies.com/chowlk#Risk_id> "RSK-010" .
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.owl-ontologies.com/chowlk#Severity> "Critical" .
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.owl-ontologies.com/chowlk#imdrf_code> "A0502" .
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.owl-ontologies.com/chowlk#risk_Description> "Software bug causing incorrect dosing, alarming, or therapy delivery" .
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.owl-ontologies.com/chowlk#risk_category> "Device Failure" .
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.owl-ontologies.com/chowlk#risk_name> "Software malfunction" .
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.owl-ontologies.com/chowlk#risk_type> "SoftwareRisk" .
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.w3.org/2000/01/rdf-schema#comment> "Software malfunction" .
+<http://www.owl-ontologies.com/chowlk#Software_malfunction> <http://www.w3.org/2000/01/rdf-schema#label> ":Software_malfunction" .
+# 
+# http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.owl-ontologies.com/chowlk#InjuryRisk> .
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.owl-ontologies.com/chowlk#Device_type> "ImplantableActiveDevice" .
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.owl-ontologies.com/chowlk#Probability> "Low" .
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.owl-ontologies.com/chowlk#Risk_id> "RSK-003" .
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.owl-ontologies.com/chowlk#Severity> "Critical" .
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.owl-ontologies.com/chowlk#imdrf_code> "A0201" .
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.owl-ontologies.com/chowlk#risk_Description> "Thrombus formation on device surface causing embolic events" .
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.owl-ontologies.com/chowlk#risk_category> "Patient Harm" .
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.owl-ontologies.com/chowlk#risk_name> "Thrombosis - device-related" .
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.owl-ontologies.com/chowlk#risk_type> "InjuryRisk" .
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.w3.org/2000/01/rdf-schema#comment> "Risk: Thrombosis - device-related" .
+<http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related> <http://www.w3.org/2000/01/rdf-schema#label> ":Thrombosis_-_device-related" .
+# 
+_:genid59 <http://www.owl-ontologies.com/chowlk#Device_name> "" .
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
