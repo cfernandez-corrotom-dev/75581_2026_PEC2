@@ -13,6 +13,14 @@
 #    Annotation properties
 #################################################################
 
+###  http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled
+<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#sameAs
+rdfs:sameAs rdf:type owl:AnnotationProperty .
+
+
 ###  https://w3id.org/mod#createdWith
 <https://w3id.org/mod#createdWith> rdf:type owl:AnnotationProperty .
 
@@ -23,40 +31,30 @@
 
 ###  http://www.owl-ontologies.com/chowlk#Manufactures
 :Manufactures rdf:type owl:ObjectProperty ;
-              rdfs:domain :Manufacturer ;
-              rdfs:range :Device ;
               rdfs:comment "Manufacturer X manufactures device Y" ;
               rdfs:label "manufactures" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#hasRisk
 :hasRisk rdf:type owl:ObjectProperty ;
-         rdfs:domain :Incident ;
-         rdfs:range :Risk ;
          rdfs:comment "Incident X has associated risk Y" ;
          rdfs:label "has risk" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#relatedTo
 :relatedTo rdf:type owl:ObjectProperty ;
-           rdfs:domain :Incident ;
-           rdfs:range :Device ;
            rdfs:comment "Incident X is related to device Y" ;
            rdfs:label "related to" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#reportedBy
 :reportedBy rdf:type owl:ObjectProperty ;
-            rdfs:domain :Incident ;
-            rdfs:range :Manufacturer ;
             rdfs:comment "Incident X reported by manufacturer Y" ;
             rdfs:label "reported by" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#solves
 :solves rdf:type owl:ObjectProperty ;
-        rdfs:domain :Corrective_action ;
-        rdfs:range :Incident ;
         rdfs:comment "Corrective action X solves incident Y" ;
         rdfs:label "solves" .
 
@@ -125,7 +123,8 @@
 :Country rdf:type owl:DatatypeProperty ;
          rdfs:range xsd:string ;
          rdfs:comment "Manufacturer's country of origin" ;
-         rdfs:label ":Country" .
+         rdfs:label ":Country" ;
+         rdfs:sameAs "http://dbpedia.org/ontology/Country" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#Country_reported
@@ -184,11 +183,18 @@
             rdfs:label ":Event_date" .
 
 
+###  http://www.owl-ontologies.com/chowlk#HasOpenFSCA
+:HasOpenFSCA rdf:type owl:DatatypeProperty ;
+             rdfs:range xsd:boolean ;
+             rdfs:comment "Indicates that a device has open corrective actions associated to it" ;
+             rdfs:label ":HasOpenFSCA" .
+
+
 ###  http://www.owl-ontologies.com/chowlk#Incident_type
 :Incident_type rdf:type owl:DatatypeProperty ;
                rdfs:range xsd:string ;
                rdfs:comment "Type of incident" ;
-               rdfs:label ":incident_type" .
+               rdfs:label ":Incident_type" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#Name
@@ -279,133 +285,133 @@
 :eudamed_fsca_ref rdf:type owl:DatatypeProperty ;
                   rdfs:range xsd:string ;
                   rdfs:comment "Corrective action reference in EUDAMED" ;
-                  rdfs:label ":eudamed_fsca_ref" .
+                  rdfs:label ":Eudamed_fsca_ref" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#eudamed_incident_ref
 :eudamed_incident_ref rdf:type owl:DatatypeProperty ;
                       rdfs:range xsd:string ;
                       rdfs:comment "Incident reference in EUDAMED" ;
-                      rdfs:label ":eudamed_incident_ref" .
+                      rdfs:label ":Eudamed_incident_ref" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#fsca_Description
 :fsca_Description rdf:type owl:DatatypeProperty ;
                   rdfs:range xsd:string ;
                   rdfs:comment "Corrective action description" ;
-                  rdfs:label ":fsca_description" .
+                  rdfs:label ":Fsca_description" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#fsca_id
 :fsca_id rdf:type owl:DatatypeProperty ;
          rdfs:range xsd:string ;
          rdfs:comment "Corrective action unique id" ;
-         rdfs:label ":fsca_id" .
+         rdfs:label ":Fsca_id" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#imdrf_code
 :imdrf_code rdf:type owl:DatatypeProperty ;
             rdfs:range xsd:string ;
             rdfs:comment "Risk code in IMDRF" ;
-            rdfs:label ":imdrf_code" .
+            rdfs:label ":Imdrf_code" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#incident_Description
 :incident_Description rdf:type owl:DatatypeProperty ;
                       rdfs:range xsd:string ;
                       rdfs:comment "Descriptive text for the incident" ;
-                      rdfs:label ":incident_description" .
+                      rdfs:label ":Incident_description" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#incident_id
 :incident_id rdf:type owl:DatatypeProperty ;
              rdfs:range xsd:string ;
              rdfs:comment "Incident's unique id" ;
-             rdfs:label ":incident_id" .
+             rdfs:label ":Incident_id" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#intended_purpose
 :intended_purpose rdf:type owl:DatatypeProperty ;
                   rdfs:range xsd:string ;
                   rdfs:comment "Intended purpose for the medical device" ;
-                  rdfs:label ":intended_purpose" .
+                  rdfs:label ":Intended_purpose" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#is_active
 :is_active rdf:type owl:DatatypeProperty ;
            rdfs:range xsd:boolean ;
            rdfs:comment "Device type: is it an active device?" ;
-           rdfs:label ":is_active" .
+           rdfs:label ":Is_active" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#is_implantable
 :is_implantable rdf:type owl:DatatypeProperty ;
                 rdfs:range xsd:boolean ;
                 rdfs:comment "Device type: is it an implantable device?" ;
-                rdfs:label ":is_implantable" .
+                rdfs:label ":Is_implantable" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#is_ivd
 :is_ivd rdf:type owl:DatatypeProperty ;
         rdfs:range xsd:boolean ;
         rdfs:comment "Device type: is it an In Vitro device?" ;
-        rdfs:label ":is_ivd" .
+        rdfs:label ":Is_ivd" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#is_reusable
 :is_reusable rdf:type owl:DatatypeProperty ;
              rdfs:range xsd:boolean ;
              rdfs:comment "Device type: is it a reusable device?" ;
-             rdfs:label ":is_reusable" .
+             rdfs:label ":Is_reusable" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#manufacturer_id
 :manufacturer_id rdf:type owl:DatatypeProperty ;
                  rdfs:range xsd:string ;
                  rdfs:comment "Manufacturer's unique id" ;
-                 rdfs:label ":manufacturer_id" .
+                 rdfs:label ":Manufacturer_id" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#reporting_entity
 :reporting_entity rdf:type owl:DatatypeProperty ;
                   rdfs:range xsd:string ;
                   rdfs:comment "Repoting entity: Manufacturer's id" ;
-                  rdfs:label ":reporting_entity" .
+                  rdfs:label ":Reporting_entity" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#risk_Description
 :risk_Description rdf:type owl:DatatypeProperty ;
                   rdfs:range xsd:string ;
                   rdfs:comment "Descriptive text for the risk" ;
-                  rdfs:label ":risk_description" .
+                  rdfs:label ":Risk_description" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#risk_category
 :risk_category rdf:type owl:DatatypeProperty ;
                rdfs:range xsd:string ;
                rdfs:comment "Category of the risk" ;
-               rdfs:label ":risk_category" .
+               rdfs:label ":Risk_category" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#risk_name
 :risk_name rdf:type owl:DatatypeProperty ;
            rdfs:range xsd:string ;
            rdfs:comment "Descriptive name for the risk" ;
-           rdfs:label ":risk_name" .
+           rdfs:label ":Risk_name" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#risk_type
 :risk_type rdf:type owl:DatatypeProperty ;
            rdfs:range xsd:string ;
            rdfs:comment "Type of risk" ;
-           rdfs:label ":risk_type" .
+           rdfs:label ":Risk_type" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#udi_di
 :udi_di rdf:type owl:DatatypeProperty ;
         rdfs:range xsd:string ;
         rdfs:comment "Unique Device Id in EUDAMED" ;
-        rdfs:label ":udi_di" .
+        rdfs:label ":Udi_di" .
 
 
 #################################################################
@@ -414,21 +420,182 @@
 
 ###  http://www.owl-ontologies.com/chowlk#ActiveDevice
 :ActiveDevice rdf:type owl:Class ;
-              rdfs:subClassOf :Device ;
+              rdfs:subClassOf :Device ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :Device_id ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :Device_name ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :Device_type ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :Regulatory_framework ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :Risk_class ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :intended_purpose ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :is_active ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:boolean
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :is_implantable ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:boolean
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :is_ivd ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:boolean
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :is_reusable ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:boolean
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :manufacturer_id ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :udi_di ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ;
               rdfs:comment "Medical Device: classified as Active" ;
               rdfs:label "Active Device" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#ActiveImplant
 :ActiveImplant rdf:type owl:Class ;
-               rdfs:subClassOf :implantable ;
+               rdfs:subClassOf :Device ,
+                               :implantable ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Device_id ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Device_name ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Device_type ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Regulatory_framework ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Risk_class ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :intended_purpose ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :is_active ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:boolean
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :is_implantable ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:boolean
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :is_ivd ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:boolean
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :is_reusable ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:boolean
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :manufacturer_id ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :udi_di ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ;
                rdfs:comment "Implantable Medical device: classified as Active implant" ;
                rdfs:label "Active Implant" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#ContaminationRisk
 :ContaminationRisk rdf:type owl:Class ;
-                   rdfs:subClassOf :Risk ;
+                   rdfs:subClassOf :Risk ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Probability ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Risk_id ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Severity ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :imdrf_code ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :risk_Description ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :risk_category ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :risk_name ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :risk_type ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ;
                    rdfs:comment "Risk: device contamination" ;
                    rdfs:label "Contamination Risk" .
 
@@ -496,12 +663,52 @@
                                      owl:onDataRange xsd:dateTime
                                    ] ;
                    rdfs:comment "Corrective action taken" ;
-                   rdfs:label "Corrective_action" .
+                   rdfs:label "Corrective Action" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#CybersecurityRisk
 :CybersecurityRisk rdf:type owl:Class ;
-                   rdfs:subClassOf :Risk ;
+                   rdfs:subClassOf :Risk ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Probability ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Risk_id ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Severity ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :imdrf_code ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :risk_Description ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :risk_category ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :risk_name ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :risk_type ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ;
                    rdfs:comment "Risk: software vulnerability allowing unauthorized operation" ;
                    rdfs:label "Cybersecurity Risk" .
 
@@ -574,35 +781,318 @@
 
 ###  http://www.owl-ontologies.com/chowlk#DiagnosticRisk
 :DiagnosticRisk rdf:type owl:Class ;
-                rdfs:subClassOf :Risk ;
+                rdfs:subClassOf :Risk ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Probability ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Risk_id ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Severity ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :imdrf_code ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :risk_Description ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :risk_category ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :risk_name ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :risk_type ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ;
                 rdfs:comment "Risk: misdiagnose (false positive / false negative)" ;
                 rdfs:label "Diagnostic Risk" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice
 :ImplantableActiveDevice rdf:type owl:Class ;
-                         rdfs:subClassOf :implantable ;
+                         rdfs:subClassOf :Device ,
+                                         :implantable ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :Device_id ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :Device_name ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :Device_type ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :Regulatory_framework ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :Risk_class ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :intended_purpose ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :is_active ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:boolean
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :is_implantable ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:boolean
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :is_ivd ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:boolean
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :is_reusable ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:boolean
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :manufacturer_id ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :udi_di ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ;
                          rdfs:comment "Implantable medical device: classified as Implantable active device" ;
                          rdfs:label "Implantable Active Device" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#ImplantableDevice
 :ImplantableDevice rdf:type owl:Class ;
-                   rdfs:subClassOf :implantable ;
+                   rdfs:subClassOf :Device ,
+                                   :implantable ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Device_id ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Device_name ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Device_type ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Regulatory_framework ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Risk_class ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :intended_purpose ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :is_active ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:boolean
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :is_implantable ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:boolean
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :is_ivd ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:boolean
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :is_reusable ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:boolean
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :manufacturer_id ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :udi_di ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ;
                    rdfs:comment "Implantable device: classified as Implantable device" ;
                    rdfs:label "Implantable Device" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#InSituCorrection
 :InSituCorrection rdf:type owl:Class ;
-                  rdfs:subClassOf :Corrective_action ;
+                  rdfs:subClassOf :Corrective_action ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :solves ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :Incident
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Action_date ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:dateTime
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Action_type ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Countries_affected ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Devices_affected ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Scope ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Status ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:boolean
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :eudamed_fsca_ref ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :fsca_Description ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :fsca_id ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :incident_id ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Closure_date ;
+                                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:dateTime
+                                  ] ;
                   rdfs:comment "Corrective action taken on-site" ;
                   rdfs:label "In Situ Correction" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#InVitroDiagnosticDevice
 :InVitroDiagnosticDevice rdf:type owl:Class ;
-                         rdfs:subClassOf :ivd ;
+                         rdfs:subClassOf :Device ,
+                                         :ivd ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :Device_id ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :Device_name ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :Device_type ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :Regulatory_framework ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :Risk_class ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :intended_purpose ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :is_active ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:boolean
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :is_implantable ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:boolean
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :is_ivd ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:boolean
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :is_reusable ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:boolean
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :manufacturer_id ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ,
+                                         [ rdf:type owl:Restriction ;
+                                           owl:onProperty :udi_di ;
+                                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                           owl:onDataRange xsd:string
+                                         ] ;
                          rdfs:comment "In Vitro medical device: classified as In Vitro Diagnostic Device" ;
                          rdfs:label "In Vitro Diagnostic Device" .
 
@@ -705,28 +1195,188 @@
 
 ###  http://www.owl-ontologies.com/chowlk#InfectionRisk
 :InfectionRisk rdf:type owl:Class ;
-               rdfs:subClassOf :Risk ;
+               rdfs:subClassOf :Risk ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Probability ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Risk_id ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Severity ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :imdrf_code ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :risk_Description ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :risk_category ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :risk_name ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :risk_type ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ;
                rdfs:comment "Risk: patient infection due to the device" ;
                rdfs:label "Infection Risk" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#InjuryRisk
 :InjuryRisk rdf:type owl:Class ;
-            rdfs:subClassOf :Risk ;
+            rdfs:subClassOf :Risk ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :Probability ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :Risk_id ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :Severity ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :imdrf_code ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :risk_Description ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :risk_category ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :risk_name ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :risk_type ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ;
             rdfs:comment "Risk: patient injury due to the device" ;
             rdfs:label "Injury Risk" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#InterferenceRisk
 :InterferenceRisk rdf:type owl:Class ;
-                  rdfs:subClassOf :Risk ;
+                  rdfs:subClassOf :Risk ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Probability ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Risk_id ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Severity ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :imdrf_code ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :risk_Description ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :risk_category ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :risk_name ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :risk_type ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ;
                   rdfs:comment "Risk: interference between devices and/or other implants" ;
                   rdfs:label "Interference Risk" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#MalfunctionRisk
 :MalfunctionRisk rdf:type owl:Class ;
-                 rdfs:subClassOf :Risk ;
+                 rdfs:subClassOf :Risk ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Probability ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Risk_id ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Severity ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :imdrf_code ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :risk_Description ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :risk_category ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :risk_name ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :risk_type ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ;
                  rdfs:comment "Risk: device malfunction" ;
                  rdfs:label "Malfunction Risk" .
 
@@ -778,28 +1428,258 @@
 
 ###  http://www.owl-ontologies.com/chowlk#MaterialRisk
 :MaterialRisk rdf:type owl:Class ;
-              rdfs:subClassOf :Risk ;
+              rdfs:subClassOf :Risk ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :Probability ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :Risk_id ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :Severity ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :imdrf_code ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :risk_Description ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :risk_category ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :risk_name ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :risk_type ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ;
               rdfs:comment "Risk: device material causing an incident" ;
               rdfs:label "Material Risk" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#NearMissIncident
 :NearMissIncident rdf:type owl:Class ;
-                  rdfs:subClassOf :Incident ;
+                  rdfs:subClassOf :Incident ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :hasRisk ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :Risk
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :relatedTo ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :Device
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :reportedBy ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :Manufacturer
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Corrective_action_taken ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:boolean
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Country_reported ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Detection_date ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:dateTime
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Device_id ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Event_date ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:dateTime
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Incident_type ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Outcome ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Report_date ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:dateTime
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Risk_id ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :eudamed_incident_ref ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :incident_Description ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :incident_id ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :reporting_entity ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:string
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Patient_age ;
+                                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:integer
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :Patient_sex ;
+                                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:integer
+                                  ] ;
                   rdfs:comment "Incident: classified as Near Miss" ;
                   rdfs:label "Near Miss Incident" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#RadiationRisk
 :RadiationRisk rdf:type owl:Class ;
-               rdfs:subClassOf :Risk ;
+               rdfs:subClassOf :Risk ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Probability ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Risk_id ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Severity ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :imdrf_code ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :risk_Description ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :risk_category ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :risk_name ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :risk_type ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ;
                rdfs:comment "Risk: patient exposure to radiation" ;
                rdfs:label "Radiation Risk" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#Recall
 :Recall rdf:type owl:Class ;
-        rdfs:subClassOf :Corrective_action ;
+        rdfs:subClassOf :Corrective_action ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :solves ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onClass :Incident
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Action_date ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:dateTime
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Action_type ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Countries_affected ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Devices_affected ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Scope ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Status ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:boolean
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :eudamed_fsca_ref ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :fsca_Description ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :fsca_id ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :incident_id ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Closure_date ;
+                          owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:dateTime
+                        ] ;
         rdfs:comment "Corrective action: product recall" ;
         rdfs:label "Recall" .
 
@@ -852,58 +1732,549 @@
 
 ###  http://www.owl-ontologies.com/chowlk#SafetyAlert
 :SafetyAlert rdf:type owl:Class ;
-             rdfs:subClassOf :Corrective_action ;
+             rdfs:subClassOf :Corrective_action ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :solves ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onClass :Incident
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :Action_date ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:dateTime
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :Action_type ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :Countries_affected ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :Devices_affected ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :Scope ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :Status ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:boolean
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :eudamed_fsca_ref ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :fsca_Description ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :fsca_id ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :incident_id ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :Closure_date ;
+                               owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:dateTime
+                             ] ;
              rdfs:comment "Corrective action: issued safety alert" ;
              rdfs:label "Safety Alert" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#SelfTestDevice
 :SelfTestDevice rdf:type owl:Class ;
-                rdfs:subClassOf :ivd ;
+                rdfs:subClassOf :Device ,
+                                :ivd ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Device_id ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Device_name ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Device_type ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Regulatory_framework ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Risk_class ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :intended_purpose ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :is_active ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:boolean
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :is_implantable ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:boolean
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :is_ivd ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:boolean
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :is_reusable ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:boolean
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :manufacturer_id ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :udi_di ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ;
                 rdfs:comment "In Vitro medical device: classified as Self Test device" ;
                 rdfs:label "Self Test Device" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#SeriousIncident
 :SeriousIncident rdf:type owl:Class ;
-                 rdfs:subClassOf :Incident ;
+                 rdfs:subClassOf :Incident ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :hasRisk ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onClass :Risk
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :relatedTo ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onClass :Device
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :reportedBy ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onClass :Manufacturer
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Corrective_action_taken ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:boolean
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Country_reported ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Detection_date ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:dateTime
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Device_id ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Event_date ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:dateTime
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Incident_type ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Outcome ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Report_date ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:dateTime
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Risk_id ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :eudamed_incident_ref ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :incident_Description ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :incident_id ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :reporting_entity ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Patient_age ;
+                                   owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:integer
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Patient_sex ;
+                                   owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:integer
+                                 ] ;
                  rdfs:comment "Incident: classified as Serious" ;
                  rdfs:label "Serious Incident" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#SingleUseDevice
 :SingleUseDevice rdf:type owl:Class ;
-                 rdfs:subClassOf :Device ;
+                 rdfs:subClassOf :Device ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Device_id ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Device_name ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Device_type ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Regulatory_framework ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Risk_class ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :intended_purpose ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :is_active ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:boolean
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :is_implantable ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:boolean
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :is_ivd ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:boolean
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :is_reusable ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:boolean
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :manufacturer_id ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :udi_di ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ;
                  rdfs:comment "Medical device: classified as Single Use device" ;
                  rdfs:label "Single Use Device" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#SoftwareRisk
 :SoftwareRisk rdf:type owl:Class ;
-              rdfs:subClassOf :Risk ;
+              rdfs:subClassOf :Risk ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :Probability ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :Risk_id ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :Severity ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :imdrf_code ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :risk_Description ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :risk_category ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :risk_name ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :risk_type ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange xsd:string
+                              ] ;
               rdfs:comment "Risk: software bugs causing an incident" ;
               rdfs:label "Software Risk" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#UserNotice
 :UserNotice rdf:type owl:Class ;
-            rdfs:subClassOf :Corrective_action ;
+            rdfs:subClassOf :Corrective_action ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :solves ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onClass :Incident
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :Action_date ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:dateTime
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :Action_type ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :Countries_affected ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :Devices_affected ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :Scope ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :Status ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:boolean
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :eudamed_fsca_ref ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :fsca_Description ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :fsca_id ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :incident_id ;
+                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:string
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :Closure_date ;
+                              owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                              owl:onDataRange xsd:dateTime
+                            ] ;
             rdfs:comment "Corrective action: issued notice to the users" ;
             rdfs:label "User Notice" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#implantable
 :implantable rdf:type owl:Class ;
-             rdfs:subClassOf :Device ;
+             rdfs:subClassOf :Device ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :Device_id ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :Device_name ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :Device_type ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :Regulatory_framework ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :Risk_class ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :intended_purpose ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :is_active ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:boolean
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :is_implantable ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:boolean
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :is_ivd ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:boolean
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :is_reusable ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:boolean
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :manufacturer_id ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :udi_di ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onDataRange xsd:string
+                             ] ;
              rdfs:comment "Medical device: classified as Implantable" ;
-             rdfs:label "implantable" .
+             rdfs:label "Implantable" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#ivd
 :ivd rdf:type owl:Class ;
-     rdfs:subClassOf :Device ;
+     rdfs:subClassOf :Device ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :Device_id ;
+                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onDataRange xsd:string
+                     ] ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :Device_name ;
+                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onDataRange xsd:string
+                     ] ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :Device_type ;
+                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onDataRange xsd:string
+                     ] ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :Regulatory_framework ;
+                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onDataRange xsd:string
+                     ] ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :Risk_class ;
+                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onDataRange xsd:string
+                     ] ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :intended_purpose ;
+                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onDataRange xsd:string
+                     ] ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :is_active ;
+                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onDataRange xsd:boolean
+                     ] ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :is_implantable ;
+                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onDataRange xsd:boolean
+                     ] ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :is_ivd ;
+                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onDataRange xsd:boolean
+                     ] ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :is_reusable ;
+                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onDataRange xsd:boolean
+                     ] ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :manufacturer_id ;
+                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onDataRange xsd:string
+                     ] ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :udi_di ;
+                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onDataRange xsd:string
+                     ] ;
      rdfs:comment "In Vitro medical device" ;
-     rdfs:label "ivd" .
+     rdfs:label "Ivd" .
 
 
 #################################################################
@@ -912,7 +2283,46 @@
 
 ###  http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices
 :Abbot_Medical_Devices rdf:type owl:NamedIndividual ,
-                                :Manufacturer ;
+                                :Manufacturer ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Manufactures ;
+                                  owl:someValuesFrom :Device
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Authorization_number ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Competent_authority ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Contact_email ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Country ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Eudamed_srn ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Name ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :manufacturer_id ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ;
                        :Manufactures :Harmony_Prenatal_Test ,
                                      :Infusion_Pump_Plum_360 ,
                                      :Portico_Transcatheter_Heart_Valve ;
@@ -929,7 +2339,46 @@
 
 ###  http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation
 :Boston_Scientific_Corporation rdf:type owl:NamedIndividual ,
-                                        :Manufacturer ;
+                                        :Manufacturer ,
+                                        [ rdf:type owl:Restriction ;
+                                          owl:onProperty :Manufactures ;
+                                          owl:someValuesFrom :Device
+                                        ] ,
+                                        [ rdf:type owl:Restriction ;
+                                          owl:onProperty :Authorization_number ;
+                                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                          owl:onDataRange xsd:string
+                                        ] ,
+                                        [ rdf:type owl:Restriction ;
+                                          owl:onProperty :Competent_authority ;
+                                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                          owl:onDataRange xsd:string
+                                        ] ,
+                                        [ rdf:type owl:Restriction ;
+                                          owl:onProperty :Contact_email ;
+                                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                          owl:onDataRange xsd:string
+                                        ] ,
+                                        [ rdf:type owl:Restriction ;
+                                          owl:onProperty :Country ;
+                                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                          owl:onDataRange xsd:string
+                                        ] ,
+                                        [ rdf:type owl:Restriction ;
+                                          owl:onProperty :Eudamed_srn ;
+                                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                          owl:onDataRange xsd:string
+                                        ] ,
+                                        [ rdf:type owl:Restriction ;
+                                          owl:onProperty :Name ;
+                                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                          owl:onDataRange xsd:string
+                                        ] ,
+                                        [ rdf:type owl:Restriction ;
+                                          owl:onProperty :manufacturer_id ;
+                                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                          owl:onDataRange xsd:string
+                                        ] ;
                                :Manufactures :SYNERGY_Stent_System ;
                                :Authorization_number "IE/2017/002345" ;
                                :Competent_authority "Health Products Regulatory Authority (HPRA)" ;
@@ -944,7 +2393,48 @@
 
 ###  http://www.owl-ontologies.com/chowlk#Device_migration_-_implant
 :Device_migration_-_implant rdf:type owl:NamedIndividual ,
-                                     :MalfunctionRisk ;
+                                     :MalfunctionRisk ,
+                                     :Risk ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :Probability ;
+                                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                       owl:onDataRange xsd:string
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :Risk_id ;
+                                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                       owl:onDataRange xsd:string
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :Severity ;
+                                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                       owl:onDataRange xsd:string
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :imdrf_code ;
+                                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                       owl:onDataRange xsd:string
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :risk_Description ;
+                                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                       owl:onDataRange xsd:string
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :risk_category ;
+                                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                       owl:onDataRange xsd:string
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :risk_name ;
+                                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                       owl:onDataRange xsd:string
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty :risk_type ;
+                                       owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                       owl:onDataRange xsd:string
+                                     ] ;
                             :Device_type "ImplantableDevice" ;
                             :Probability "Low" ;
                             :Risk_id "RSK-005" ;
@@ -960,7 +2450,68 @@
 
 ###  http://www.owl-ontologies.com/chowlk#FSCA-001
 :FSCA-001 rdf:type owl:NamedIndividual ,
-                   :SafetyAlert ;
+                   :Corrective_action ,
+                   :SafetyAlert ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :solves ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onClass :Incident
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Action_date ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:dateTime
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Action_type ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Countries_affected ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Devices_affected ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Scope ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Status ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:boolean
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :eudamed_fsca_ref ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :fsca_Description ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :fsca_id ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :incident_id ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Closure_date ;
+                     owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:dateTime
+                   ] ;
           :solves :INC-001 ;
           :Action_date "2024-02-01T00:00:00"^^xsd:dateTime ;
           :Action_type "SafetyAlert" ;
@@ -978,7 +2529,68 @@
 
 ###  http://www.owl-ontologies.com/chowlk#FSCA-012
 :FSCA-012 rdf:type owl:NamedIndividual ,
-                   :Recall ;
+                   :Corrective_action ,
+                   :Recall ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :solves ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onClass :Incident
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Action_date ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:dateTime
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Action_type ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Countries_affected ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Devices_affected ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Scope ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Status ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:boolean
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :eudamed_fsca_ref ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :fsca_Description ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :fsca_id ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :incident_id ;
+                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:string
+                   ] ,
+                   [ rdf:type owl:Restriction ;
+                     owl:onProperty :Closure_date ;
+                     owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                     owl:onDataRange xsd:dateTime
+                   ] ;
           :solves :INC-015 ;
           :Action_date "2024-08-20T00:00:00"^^xsd:dateTime ;
           :Action_type "Recall" ;
@@ -997,7 +2609,69 @@
 
 ###  http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test
 :Harmony_Prenatal_Test rdf:type owl:NamedIndividual ,
-                                :InVitroDiagnosticDevice ;
+                                :Device ,
+                                :InVitroDiagnosticDevice ,
+                                :ivd ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Device_id ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Device_name ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Device_type ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Regulatory_framework ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :Risk_class ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :intended_purpose ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :is_active ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:boolean
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :is_implantable ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:boolean
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :is_ivd ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:boolean
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :is_reusable ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:boolean
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :manufacturer_id ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :udi_di ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:string
+                                ] ;
                        :Device_id "DEV-020" ;
                        :Device_name "Harmony Prenatal Test" ;
                        :Device_type "InVitroDiagnosticDevice" ;
@@ -1016,10 +2690,73 @@
 
 ###  http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD
 :HeartMate_3_LVAD rdf:type owl:NamedIndividual ,
-                           :ImplantableActiveDevice ;
+                           :Device ,
+                           :ImplantableActiveDevice ,
+                           :implantable ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :Device_id ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:string
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :Device_name ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:string
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :Device_type ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:string
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :Regulatory_framework ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:string
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :Risk_class ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:string
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :intended_purpose ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:string
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :is_active ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:boolean
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :is_implantable ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:boolean
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :is_ivd ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:boolean
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :is_reusable ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:boolean
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :manufacturer_id ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:string
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :udi_di ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:string
+                           ] ;
                   :Device_id "DEV-001" ;
                   :Device_name "HeartMate 3 LVAD" ;
                   :Device_type "ImplantableActiveDevice" ;
+                  :HasOpenFSCA "true"^^xsd:boolean ;
                   :Regulatory_framework "MDR" ;
                   :Risk_class "ClassIII" ;
                   :intended_purpose "Ventricular assist device for end-stage heart failure" ;
@@ -1035,7 +2772,48 @@
 
 ###  http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced
 :Hemolysis_-_pump-induced rdf:type owl:NamedIndividual ,
-                                   :InjuryRisk ;
+                                   :InjuryRisk ,
+                                   :Risk ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Probability ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Risk_id ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :Severity ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :imdrf_code ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :risk_Description ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :risk_category ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :risk_name ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :risk_type ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onDataRange xsd:string
+                                   ] ;
                           :Device_type "ActiveImplant" ;
                           :Probability "Low" ;
                           :Risk_id "RSK-004" ;
@@ -1046,12 +2824,104 @@
                           :risk_name "Hemolysis - pump-induced" ;
                           :risk_type "InjuryRisk" ;
                           rdfs:comment "Risk: Hemolysis - pump-induced" ;
-                          rdfs:label ":Hemolysis_-_pump-induced" .
+                          rdfs:label ":Hemolysis_-_pump-induced" ;
+                          rdfs:sameAs "http://dbpedia.org/resource/Mechanical_hemolytic_anemia" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#INC-001
 :INC-001 rdf:type owl:NamedIndividual ,
-                  :SeriousIncident ;
+                  :Incident ,
+                  :SeriousIncident ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :hasRisk ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Risk
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :relatedTo ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Device
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :reportedBy ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Manufacturer
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Corrective_action_taken ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:boolean
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Country_reported ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Detection_date ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:dateTime
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Device_id ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Event_date ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:dateTime
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Incident_type ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Outcome ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Report_date ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:dateTime
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Risk_id ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :eudamed_incident_ref ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :incident_Description ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :incident_id ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :reporting_entity ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Patient_age ;
+                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:integer
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Patient_sex ;
+                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:integer
+                  ] ;
          :hasRisk :Thrombosis_-_device-related ;
          :relatedTo :HeartMate_3_LVAD ;
          :reportedBy :Medtronic_plc ;
@@ -1076,7 +2946,98 @@
 
 ###  http://www.owl-ontologies.com/chowlk#INC-003
 :INC-003 rdf:type owl:NamedIndividual ,
-                  :SeriousIncident ;
+                  :Incident ,
+                  :SeriousIncident ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :hasRisk ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Risk
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :relatedTo ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Device
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :reportedBy ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Manufacturer
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Corrective_action_taken ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:boolean
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Country_reported ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Detection_date ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:dateTime
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Device_id ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Event_date ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:dateTime
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Incident_type ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Outcome ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Report_date ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:dateTime
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Risk_id ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :eudamed_incident_ref ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :incident_Description ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :incident_id ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :reporting_entity ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Patient_age ;
+                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:integer
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Patient_sex ;
+                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:integer
+                  ] ;
          :hasRisk :Device_migration_-_implant ;
          :relatedTo :Portico_Transcatheter_Heart_Valve ;
          :reportedBy :Abbot_Medical_Devices ;
@@ -1101,7 +3062,98 @@
 
 ###  http://www.owl-ontologies.com/chowlk#INC-015
 :INC-015 rdf:type owl:NamedIndividual ,
-                  :SeriousIncident ;
+                  :Incident ,
+                  :SeriousIncident ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :hasRisk ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Risk
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :relatedTo ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Device
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :reportedBy ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Manufacturer
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Corrective_action_taken ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:boolean
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Country_reported ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Detection_date ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:dateTime
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Device_id ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Event_date ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:dateTime
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Incident_type ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Outcome ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Report_date ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:dateTime
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Risk_id ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :eudamed_incident_ref ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :incident_Description ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :incident_id ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :reporting_entity ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Patient_age ;
+                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:integer
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Patient_sex ;
+                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:integer
+                  ] ;
          :hasRisk :Software_malfunction ;
          :relatedTo :Infusion_Pump_Plum_360 ;
          :reportedBy :Abbot_Medical_Devices ;
@@ -1126,7 +3178,98 @@
 
 ###  http://www.owl-ontologies.com/chowlk#INC-016
 :INC-016 rdf:type owl:NamedIndividual ,
-                  :SeriousIncident ;
+                  :Incident ,
+                  :SeriousIncident ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :hasRisk ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Risk
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :relatedTo ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Device
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :reportedBy ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Manufacturer
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Corrective_action_taken ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:boolean
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Country_reported ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Detection_date ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:dateTime
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Device_id ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Event_date ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:dateTime
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Incident_type ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Outcome ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Report_date ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:dateTime
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Risk_id ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :eudamed_incident_ref ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :incident_Description ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :incident_id ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :reporting_entity ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:string
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Patient_age ;
+                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:integer
+                  ] ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :Patient_sex ;
+                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:integer
+                  ] ;
          :hasRisk :Hemolysis_-_pump-induced ;
          :relatedTo :HeartMate_3_LVAD ;
          :reportedBy :Medtronic_plc ;
@@ -1151,7 +3294,68 @@
 
 ###  http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360
 :Infusion_Pump_Plum_360 rdf:type owl:NamedIndividual ,
-                                 :ActiveDevice ;
+                                 :ActiveDevice ,
+                                 :Device ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Device_id ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Device_name ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Device_type ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Regulatory_framework ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :Risk_class ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :intended_purpose ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :is_active ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:boolean
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :is_implantable ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:boolean
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :is_ivd ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:boolean
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :is_reusable ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:boolean
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :manufacturer_id ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :udi_di ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:string
+                                 ] ;
                         :Device_id "DEV-024" ;
                         :Device_name "Infusion Pump Plum 360" ;
                         :Device_type "ActiveDevice" ;
@@ -1170,7 +3374,46 @@
 
 ###  http://www.owl-ontologies.com/chowlk#Medtronic_plc
 :Medtronic_plc rdf:type owl:NamedIndividual ,
-                        :Manufacturer ;
+                        :Manufacturer ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Manufactures ;
+                          owl:someValuesFrom :Device
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Authorization_number ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Competent_authority ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Contact_email ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Country ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Eudamed_srn ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :Name ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :manufacturer_id ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:string
+                        ] ;
                :Manufactures :HeartMate_3_LVAD ;
                :Authorization_number "IE/2017/001234" ;
                :Competent_authority "Health Products Regulatory Authority (HPRA)" ;
@@ -1178,12 +3421,77 @@
                :Country "Ireland" ;
                :Eudamed_srn "SRN-IE-MED-0001" ;
                :Name "Medtronic plc" ;
-               :manufacturer_id "MAN-001" .
+               :manufacturer_id "MAN-001" ;
+               rdfs:comment "Manufacturer: Medtronic plc" ;
+               rdfs:label ":Medtronic_plc" ;
+               rdfs:sameAs "http://dbpedia.org/resource/Medtronic" .
 
 
 ###  http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve
 :Portico_Transcatheter_Heart_Valve rdf:type owl:NamedIndividual ,
-                                            :ImplantableDevice ;
+                                            :Device ,
+                                            :ImplantableDevice ,
+                                            :implantable ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :Device_id ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onDataRange xsd:string
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :Device_name ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onDataRange xsd:string
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :Device_type ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onDataRange xsd:string
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :Regulatory_framework ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onDataRange xsd:string
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :Risk_class ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onDataRange xsd:string
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :intended_purpose ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onDataRange xsd:string
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :is_active ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onDataRange xsd:boolean
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :is_implantable ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onDataRange xsd:boolean
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :is_ivd ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onDataRange xsd:boolean
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :is_reusable ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onDataRange xsd:boolean
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :manufacturer_id ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onDataRange xsd:string
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :udi_di ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onDataRange xsd:string
+                                            ] ;
                                    :Device_id "DEV-003" ;
                                    :Device_name "Portico Transcatheter Heart Valve" ;
                                    :Device_type "ImplantableDevice" ;
@@ -1202,7 +3510,69 @@
 
 ###  http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System
 :SYNERGY_Stent_System rdf:type owl:NamedIndividual ,
-                               :ImplantableActiveDevice ;
+                               :Device ,
+                               :ImplantableActiveDevice ,
+                               :implantable ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Device_id ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Device_name ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Device_type ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Regulatory_framework ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Risk_class ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :intended_purpose ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :is_active ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:boolean
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :is_implantable ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:boolean
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :is_ivd ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:boolean
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :is_reusable ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:boolean
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :manufacturer_id ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :udi_di ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ;
                       :Device_id "DEV-004" ;
                       :Device_name "SYNERGY Stent System" ;
                       :Device_type "ImplantableActiveDevice" ;
@@ -1221,7 +3591,48 @@
 
 ###  http://www.owl-ontologies.com/chowlk#Software_malfunction
 :Software_malfunction rdf:type owl:NamedIndividual ,
-                               :SoftwareRisk ;
+                               :Risk ,
+                               :SoftwareRisk ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Probability ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Risk_id ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :Severity ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :imdrf_code ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :risk_Description ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :risk_category ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :risk_name ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :risk_type ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:string
+                               ] ;
                       :Device_type "ActiveDevice" ;
                       :Probability "Low" ;
                       :Risk_id "RSK-010" ;
@@ -1237,7 +3648,48 @@
 
 ###  http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related
 :Thrombosis_-_device-related rdf:type owl:NamedIndividual ,
-                                      :InjuryRisk ;
+                                      :InjuryRisk ,
+                                      :Risk ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :Probability ;
+                                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                        owl:onDataRange xsd:string
+                                      ] ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :Risk_id ;
+                                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                        owl:onDataRange xsd:string
+                                      ] ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :Severity ;
+                                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                        owl:onDataRange xsd:string
+                                      ] ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :imdrf_code ;
+                                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                        owl:onDataRange xsd:string
+                                      ] ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :risk_Description ;
+                                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                        owl:onDataRange xsd:string
+                                      ] ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :risk_category ;
+                                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                        owl:onDataRange xsd:string
+                                      ] ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :risk_name ;
+                                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                        owl:onDataRange xsd:string
+                                      ] ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :risk_type ;
+                                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                        owl:onDataRange xsd:string
+                                      ] ;
                              :Device_type "ImplantableActiveDevice" ;
                              :Probability "Low" ;
                              :Risk_id "RSK-003" ;
@@ -1253,5 +3705,113 @@
 
 [ :Device_name ""
 ] .
+
+#################################################################
+#    Rules
+#################################################################
+
+:ca rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+:in rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+:dev rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "Amount of corrective actions still pending closure" ;
+   rdfs:label "S1" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Corrective_action ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :ca
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :Status ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :ca ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> "true"^^xsd:boolean
+                                                                ] ;
+                                                      rdf:rest rdf:nil
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#builtin> <http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#count> ;
+                                                       <http://www.w3.org/2003/11/swrl#arguments> ( :ca
+                                                                                                  )
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "Checks open corrective actions and sets HasOpenFSCA to true on the related device" ;
+   rdfs:label "S3" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Corrective_action ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :ca
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :Status ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :ca ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> "true"^^xsd:boolean
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> :solves ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> :ca ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> :in
+                                                                           ] ;
+                                                                 rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                            rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                                        <http://www.w3.org/2003/11/swrl#propertyPredicate> :relatedTo ;
+                                                                                        <http://www.w3.org/2003/11/swrl#argument1> :in ;
+                                                                                        <http://www.w3.org/2003/11/swrl#argument2> :dev
+                                                                                      ] ;
+                                                                            rdf:rest rdf:nil
+                                                                          ]
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :HasOpenFSCA ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :dev ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> "true"^^xsd:boolean
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "List of devices with registered incidents" ;
+   rdfs:label "S2" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Incident ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :in
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :relatedTo ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :in ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> :dev
+                                                                ] ;
+                                                      rdf:rest rdf:nil
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#builtin> <http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select> ;
+                                                       <http://www.w3.org/2003/11/swrl#arguments> ( :dev
+                                                                                                  )
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
 
 ###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

@@ -30,7 +30,7 @@
     "id" : "8",
     "type" : "owl:Class"
   }, {
-    "id" : "15",
+    "id" : "14",
     "type" : "owl:Class"
   }, {
     "id" : "16",
@@ -39,22 +39,22 @@
     "id" : "17",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "5",
-    "type" : "rdfs:Datatype"
-  }, {
     "id" : "18",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "19",
-    "type" : "owl:Class"
-  }, {
-    "id" : "24",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "27",
+    "id" : "20",
     "type" : "owl:Class"
   }, {
-    "id" : "29",
+    "id" : "25",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "28",
+    "type" : "owl:Class"
+  }, {
+    "id" : "5",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "30",
@@ -75,7 +75,7 @@
     "id" : "46",
     "type" : "owl:Class"
   }, {
-    "id" : "21",
+    "id" : "22",
     "type" : "owl:Class"
   }, {
     "id" : "49",
@@ -84,13 +84,10 @@
     "id" : "48",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "51",
+    "id" : "52",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "40",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "52",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "53",
@@ -103,12 +100,18 @@
     "type" : "rdfs:Datatype"
   }, {
     "id" : "56",
-    "type" : "owl:Class"
-  }, {
-    "id" : "57",
     "type" : "rdfs:Datatype"
   }, {
+    "id" : "57",
+    "type" : "owl:Class"
+  }, {
     "id" : "58",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "59",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "60",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "4",
@@ -117,14 +120,11 @@
     "id" : "1",
     "type" : "owl:Class"
   }, {
-    "id" : "67",
+    "id" : "68",
     "type" : "owl:Class"
   }, {
-    "id" : "28",
+    "id" : "29",
     "type" : "owl:Class"
-  }, {
-    "id" : "73",
-    "type" : "rdfs:Datatype"
   }, {
     "id" : "74",
     "type" : "rdfs:Datatype"
@@ -147,16 +147,19 @@
     "id" : "79",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "81",
+    "id" : "80",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "82",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "20",
+    "id" : "83",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "21",
     "type" : "owl:Class"
   }, {
-    "id" : "86",
+    "id" : "27",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "87",
@@ -165,17 +168,8 @@
     "id" : "88",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "26",
-    "type" : "rdfs:Datatype"
-  }, {
     "id" : "89",
     "type" : "rdfs:Datatype"
-  }, {
-    "id" : "70",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "14",
-    "type" : "owl:Class"
   }, {
     "id" : "90",
     "type" : "rdfs:Datatype"
@@ -183,16 +177,25 @@
     "id" : "91",
     "type" : "rdfs:Datatype"
   }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "51",
+    "type" : "rdfs:Datatype"
+  }, {
     "id" : "44",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "61",
+    "id" : "71",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "62",
     "type" : "owl:Class"
   }, {
-    "id" : "22",
+    "id" : "23",
     "type" : "owl:Class"
   }, {
-    "id" : "113",
+    "id" : "112",
     "type" : "owl:Class"
   }, {
     "id" : "12",
@@ -201,43 +204,43 @@
     "id" : "9",
     "type" : "owl:Class"
   }, {
-    "id" : "72",
+    "id" : "73",
     "type" : "owl:Class"
   }, {
-    "id" : "64",
-    "type" : "owl:Class"
-  }, {
-    "id" : "62",
+    "id" : "65",
     "type" : "owl:Class"
   }, {
     "id" : "63",
     "type" : "owl:Class"
   }, {
-    "id" : "126",
+    "id" : "64",
+    "type" : "owl:Class"
+  }, {
+    "id" : "125",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "139",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "122",
+    "type" : "owl:Class"
+  }, {
+    "id" : "100",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "140",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "97",
-    "type" : "owl:Class"
-  }, {
-    "id" : "101",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "141",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "108",
+    "id" : "107",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "93",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "65",
+    "id" : "66",
     "type" : "owl:Class"
   }, {
-    "id" : "137",
+    "id" : "136",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "42",
@@ -249,7 +252,7 @@
     "id" : "11",
     "type" : "owl:Class"
   }, {
-    "id" : "23",
+    "id" : "24",
     "type" : "owl:Class"
   }, {
     "id" : "10",
@@ -269,11 +272,11 @@
     "id" : "0",
     "superClasses" : [ "1" ]
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "2",
     "label" : {
-      "IRI-based" : "boolean"
+      "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#SoftwareRisk",
@@ -318,8 +321,39 @@
     "instances" : 0,
     "label" : {
       "IRI-based" : "implantable",
-      "undefined" : "implantable"
+      "undefined" : "Implantable"
     },
+    "individuals" : [ {
+      "iri" : "http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Device: Portico Transcatheter Heart Valve"
+      },
+      "labels" : {
+        "IRI-based" : "Portico_Transcatheter_Heart_Valve",
+        "undefined" : ":Portico_Transcatheter_Heart_Valve"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Device: HeartMate 3 LVAD"
+      },
+      "labels" : {
+        "IRI-based" : "HeartMate_3_LVAD",
+        "undefined" : ":HeartMate_3_LVAD"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Device: SYNERGY Stent System"
+      },
+      "labels" : {
+        "IRI-based" : "SYNERGY_Stent_System",
+        "undefined" : ":SYNERGY_Stent_System"
+      }
+    } ],
     "subClasses" : [ "10", "11", "12" ],
     "comment" : {
       "undefined" : "Medical device: classified as Implantable"
@@ -378,8 +412,8 @@
     "comment" : {
       "undefined" : "Incident: classified as Serious"
     },
-    "id" : "15",
-    "superClasses" : [ "14" ]
+    "id" : "14",
+    "superClasses" : [ "15" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
@@ -395,16 +429,16 @@
       "IRI-based" : "string"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "5",
+    "id" : "18",
     "label" : {
-      "IRI-based" : "dateTime"
+      "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "18",
+    "id" : "19",
     "label" : {
       "IRI-based" : "string"
     }
@@ -414,17 +448,38 @@
     "instances" : 0,
     "label" : {
       "IRI-based" : "Corrective_action",
-      "undefined" : "Corrective_action"
+      "undefined" : "Corrective Action"
     },
-    "subClasses" : [ "20", "21", "22", "23" ],
+    "individuals" : [ {
+      "iri" : "http://www.owl-ontologies.com/chowlk#FSCA-001",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Corrective action: FSCA-001"
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-001",
+        "undefined" : ":FSCA-001"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#FSCA-012",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Corrective action: FSCA-012"
+      },
+      "labels" : {
+        "IRI-based" : "FSCA-012",
+        "undefined" : ":FSCA-012"
+      }
+    } ],
+    "subClasses" : [ "21", "22", "23", "24" ],
     "comment" : {
       "undefined" : "Corrective action taken"
     },
-    "id" : "19"
+    "id" : "20"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "24",
+    "id" : "25",
     "label" : {
       "IRI-based" : "string"
     }
@@ -439,21 +494,21 @@
     "comment" : {
       "undefined" : "In Vitro medical device: classified as Self Test device"
     },
-    "id" : "27",
-    "superClasses" : [ "28" ]
+    "id" : "28",
+    "superClasses" : [ "9", "29" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "5",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "29",
-    "label" : {
-      "IRI-based" : "string"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "30",
     "label" : {
-      "IRI-based" : "integer"
+      "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
@@ -470,11 +525,11 @@
       "IRI-based" : "string"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "34",
     "label" : {
-      "IRI-based" : "string"
+      "IRI-based" : "integer"
     }
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#InjuryRisk",
@@ -487,6 +542,14 @@
     "individuals" : [ {
       "iri" : "http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced",
       "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "undefined",
+          "value" : "http://dbpedia.org/resource/Mechanical_hemolytic_anemia",
+          "type" : "label"
+        } ]
+      },
       "comment" : {
         "undefined" : "Risk: Hemolysis - pump-induced"
       },
@@ -545,14 +608,14 @@
     "comment" : {
       "undefined" : "Corrective action: issued safety alert"
     },
-    "id" : "21",
-    "superClasses" : [ "19" ]
+    "id" : "22",
+    "superClasses" : [ "20" ]
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "49",
     "label" : {
-      "IRI-based" : "string"
+      "IRI-based" : "boolean"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
@@ -564,7 +627,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "51",
+    "id" : "52",
     "label" : {
       "IRI-based" : "string"
     }
@@ -572,13 +635,6 @@
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "40",
-    "label" : {
-      "IRI-based" : "string"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "52",
     "label" : {
       "IRI-based" : "string"
     }
@@ -604,6 +660,13 @@
       "IRI-based" : "string"
     }
   }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "56",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#NearMissIncident",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
     "instances" : 0,
@@ -614,21 +677,28 @@
     "comment" : {
       "undefined" : "Incident: classified as Near Miss"
     },
-    "id" : "56",
-    "superClasses" : [ "14" ]
+    "id" : "57",
+    "superClasses" : [ "15" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "57",
+    "id" : "58",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "58",
+    "id" : "59",
     "label" : {
       "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "60",
+    "label" : {
+      "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
@@ -645,7 +715,56 @@
       "IRI-based" : "Risk",
       "undefined" : "Risk"
     },
-    "subClasses" : [ "46", "61", "0", "62", "63", "6", "7", "64", "65", "45" ],
+    "individuals" : [ {
+      "iri" : "http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "undefined",
+          "value" : "http://dbpedia.org/resource/Mechanical_hemolytic_anemia",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "undefined" : "Risk: Hemolysis - pump-induced"
+      },
+      "labels" : {
+        "IRI-based" : "Hemolysis_-_pump-induced",
+        "undefined" : ":Hemolysis_-_pump-induced"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Risk: Thrombosis - device-related"
+      },
+      "labels" : {
+        "IRI-based" : "Thrombosis_-_device-related",
+        "undefined" : ":Thrombosis_-_device-related"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#Device_migration_-_implant",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Risk: Device migration - implant"
+      },
+      "labels" : {
+        "IRI-based" : "Device_migration_-_implant",
+        "undefined" : ":Device_migration_-_implant"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#Software_malfunction",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Software malfunction"
+      },
+      "labels" : {
+        "IRI-based" : "Software_malfunction",
+        "undefined" : ":Software_malfunction"
+      }
+    } ],
+    "subClasses" : [ "46", "62", "0", "63", "64", "6", "7", "65", "66", "45" ],
     "comment" : {
       "undefined" : "Medical device operational risk"
     },
@@ -661,7 +780,7 @@
     "comment" : {
       "undefined" : "Medical device: classified as Single Use device"
     },
-    "id" : "67",
+    "id" : "68",
     "superClasses" : [ "9" ]
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#ivd",
@@ -669,21 +788,25 @@
     "instances" : 0,
     "label" : {
       "IRI-based" : "ivd",
-      "undefined" : "ivd"
+      "undefined" : "Ivd"
     },
-    "subClasses" : [ "72", "27" ],
+    "individuals" : [ {
+      "iri" : "http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Device: Harmony Prenatal Test"
+      },
+      "labels" : {
+        "IRI-based" : "Harmony_Prenatal_Test",
+        "undefined" : ":Harmony_Prenatal_Test"
+      }
+    } ],
+    "subClasses" : [ "73", "28" ],
     "comment" : {
       "undefined" : "In Vitro medical device"
     },
-    "id" : "28",
+    "id" : "29",
     "superClasses" : [ "9" ]
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "73",
-    "label" : {
-      "IRI-based" : "string"
-    }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
@@ -720,11 +843,11 @@
       "IRI-based" : "boolean"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "78",
     "label" : {
-      "IRI-based" : "string"
+      "IRI-based" : "boolean"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
@@ -734,16 +857,23 @@
       "IRI-based" : "string"
     }
   }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "80",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "81",
+    "id" : "82",
     "label" : {
       "IRI-based" : "boolean"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "82",
+    "id" : "83",
     "label" : {
       "IRI-based" : "boolean"
     }
@@ -758,14 +888,14 @@
     "comment" : {
       "undefined" : "Corrective action taken on-site"
     },
-    "id" : "20",
-    "superClasses" : [ "19" ]
+    "id" : "21",
+    "superClasses" : [ "20" ]
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "86",
+    "id" : "27",
     "label" : {
-      "IRI-based" : "boolean"
+      "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
@@ -784,37 +914,10 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "26",
-    "label" : {
-      "IRI-based" : "string"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "89",
     "label" : {
       "IRI-based" : "string"
     }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "70",
-    "label" : {
-      "IRI-based" : "string"
-    }
-  }, {
-    "iri" : "http://www.owl-ontologies.com/chowlk#Incident",
-    "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Incident",
-      "undefined" : "Incident"
-    },
-    "subClasses" : [ "15", "56" ],
-    "comment" : {
-      "undefined" : "Incident related to a medical device"
-    },
-    "id" : "14"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
@@ -830,9 +933,77 @@
       "IRI-based" : "string"
     }
   }, {
+    "iri" : "http://www.owl-ontologies.com/chowlk#Incident",
+    "baseIri" : "http://www.owl-ontologies.com/chowlk",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident",
+      "undefined" : "Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://www.owl-ontologies.com/chowlk#INC-003",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Incident: INC-003"
+      },
+      "labels" : {
+        "IRI-based" : "INC-003",
+        "undefined" : ":INC-003"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#INC-015",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Incident: INC-015"
+      },
+      "labels" : {
+        "IRI-based" : "INC-015",
+        "undefined" : ":INC-015"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#INC-001",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Incident: INC-001"
+      },
+      "labels" : {
+        "IRI-based" : "INC-001",
+        "undefined" : ":INC-001"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#INC-016",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Incident: INC-016"
+      },
+      "labels" : {
+        "IRI-based" : "INC-016",
+        "undefined" : ":INC-016"
+      }
+    } ],
+    "subClasses" : [ "14", "57" ],
+    "comment" : {
+      "undefined" : "Incident related to a medical device"
+    },
+    "id" : "15"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "51",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "44",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "71",
     "label" : {
       "IRI-based" : "string"
     }
@@ -847,7 +1018,7 @@
     "comment" : {
       "undefined" : "Risk: software vulnerability allowing unauthorized operation"
     },
-    "id" : "61",
+    "id" : "62",
     "superClasses" : [ "1" ]
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Recall",
@@ -871,8 +1042,8 @@
     "comment" : {
       "undefined" : "Corrective action: product recall"
     },
-    "id" : "22",
-    "superClasses" : [ "19" ]
+    "id" : "23",
+    "superClasses" : [ "20" ]
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Manufacturer",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
@@ -882,16 +1053,6 @@
       "undefined" : "Manufacturer"
     },
     "individuals" : [ {
-      "iri" : "http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation",
-      "baseIri" : "http://www.owl-ontologies.com/chowlk",
-      "comment" : {
-        "undefined" : "Manufacturer: Boston Scientific Corporation"
-      },
-      "labels" : {
-        "IRI-based" : "Boston_Scientific_Corporation",
-        "undefined" : ":Boston_Scientific_Corporation"
-      }
-    }, {
       "iri" : "http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices",
       "baseIri" : "http://www.owl-ontologies.com/chowlk",
       "comment" : {
@@ -902,16 +1063,38 @@
         "undefined" : ":Abbot_Medical_Devices"
       }
     }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Manufacturer: Boston Scientific Corporation"
+      },
+      "labels" : {
+        "IRI-based" : "Boston_Scientific_Corporation",
+        "undefined" : ":Boston_Scientific_Corporation"
+      }
+    }, {
       "iri" : "http://www.owl-ontologies.com/chowlk#Medtronic_plc",
       "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "undefined",
+          "value" : "http://dbpedia.org/resource/Medtronic",
+          "type" : "label"
+        } ]
+      },
+      "comment" : {
+        "undefined" : "Manufacturer: Medtronic plc"
+      },
       "labels" : {
-        "IRI-based" : "Medtronic_plc"
+        "IRI-based" : "Medtronic_plc",
+        "undefined" : ":Medtronic_plc"
       }
     } ],
     "comment" : {
       "undefined" : "Medical Devices manufacturer"
     },
-    "id" : "113"
+    "id" : "112"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#ActiveImplant",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
@@ -924,7 +1107,7 @@
       "undefined" : "Implantable Medical device: classified as Active implant"
     },
     "id" : "12",
-    "superClasses" : [ "8" ]
+    "superClasses" : [ "8", "9" ]
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Device",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
@@ -933,7 +1116,58 @@
       "IRI-based" : "Device",
       "undefined" : "Device"
     },
-    "subClasses" : [ "8", "28", "97", "67" ],
+    "individuals" : [ {
+      "iri" : "http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Device: Harmony Prenatal Test"
+      },
+      "labels" : {
+        "IRI-based" : "Harmony_Prenatal_Test",
+        "undefined" : ":Harmony_Prenatal_Test"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Device: Portico Transcatheter Heart Valve"
+      },
+      "labels" : {
+        "IRI-based" : "Portico_Transcatheter_Heart_Valve",
+        "undefined" : ":Portico_Transcatheter_Heart_Valve"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Device: HeartMate 3 LVAD"
+      },
+      "labels" : {
+        "IRI-based" : "HeartMate_3_LVAD",
+        "undefined" : ":HeartMate_3_LVAD"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Device: SYNERGY Stent System"
+      },
+      "labels" : {
+        "IRI-based" : "SYNERGY_Stent_System",
+        "undefined" : ":SYNERGY_Stent_System"
+      }
+    }, {
+      "iri" : "http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360",
+      "baseIri" : "http://www.owl-ontologies.com/chowlk",
+      "comment" : {
+        "undefined" : "Device: Infusion Pump Plum 360"
+      },
+      "labels" : {
+        "IRI-based" : "Infusion_Pump_Plum_360",
+        "undefined" : ":Infusion_Pump_Plum_360"
+      }
+    } ],
+    "subClasses" : [ "8", "10", "11", "29", "73", "122", "28", "68", "12" ],
     "comment" : {
       "undefined" : "Medical device"
     },
@@ -960,8 +1194,8 @@
     "comment" : {
       "undefined" : "In Vitro medical device: classified as In Vitro Diagnostic Device"
     },
-    "id" : "72",
-    "superClasses" : [ "28" ]
+    "id" : "73",
+    "superClasses" : [ "9", "29" ]
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#InterferenceRisk",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
@@ -973,7 +1207,7 @@
     "comment" : {
       "undefined" : "Risk: interference between devices and/or other implants"
     },
-    "id" : "64",
+    "id" : "65",
     "superClasses" : [ "1" ]
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#InfectionRisk",
@@ -986,7 +1220,7 @@
     "comment" : {
       "undefined" : "Risk: patient infection due to the device"
     },
-    "id" : "62",
+    "id" : "63",
     "superClasses" : [ "1" ]
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#MalfunctionRisk",
@@ -1010,19 +1244,19 @@
     "comment" : {
       "undefined" : "Risk: device malfunction"
     },
-    "id" : "63",
+    "id" : "64",
     "superClasses" : [ "1" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "126",
+    "id" : "125",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "140",
+    "id" : "139",
     "label" : {
       "IRI-based" : "string"
     }
@@ -1048,26 +1282,26 @@
     "comment" : {
       "undefined" : "Medical Device: classified as Active"
     },
-    "id" : "97",
+    "id" : "122",
     "superClasses" : [ "9" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "101",
+    "id" : "100",
     "label" : {
       "IRI-based" : "dateTime"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "141",
+    "id" : "140",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "108",
+    "id" : "107",
     "label" : {
       "IRI-based" : "string"
     }
@@ -1089,12 +1323,12 @@
     "comment" : {
       "undefined" : "Risk: misdiagnose (false positive / false negative)"
     },
-    "id" : "65",
+    "id" : "66",
     "superClasses" : [ "1" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "137",
+    "id" : "136",
     "label" : {
       "IRI-based" : "string"
     }
@@ -1135,7 +1369,7 @@
       "undefined" : "Implantable device: classified as Implantable device"
     },
     "id" : "11",
-    "superClasses" : [ "8" ]
+    "superClasses" : [ "8", "9" ]
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#UserNotice",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
@@ -1147,8 +1381,8 @@
     "comment" : {
       "undefined" : "Corrective action: issued notice to the users"
     },
-    "id" : "23",
-    "superClasses" : [ "19" ]
+    "id" : "24",
+    "superClasses" : [ "20" ]
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
@@ -1182,7 +1416,7 @@
       "undefined" : "Implantable medical device: classified as Implantable active device"
     },
     "id" : "10",
-    "superClasses" : [ "8" ]
+    "superClasses" : [ "8", "9" ]
   } ],
   "property" : [ {
     "id" : "3",
@@ -1191,7 +1425,7 @@
     "id" : "13",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "25",
+    "id" : "26",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "33",
@@ -1218,34 +1452,31 @@
     "id" : "50",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "59",
+    "id" : "61",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "60",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "66",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "68",
+    "id" : "67",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "69",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "71",
+    "id" : "70",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "80",
+    "id" : "72",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "83",
+    "id" : "81",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "84",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "85",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "86",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "92",
@@ -1260,17 +1491,20 @@
     "id" : "96",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "98",
+    "id" : "97",
     "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "98",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "99",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "100",
-    "type" : "owl:datatypeProperty"
+    "id" : "101",
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "102",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "103",
     "type" : "owl:datatypeProperty"
@@ -1284,32 +1518,32 @@
     "id" : "106",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "107",
-    "type" : "owl:datatypeProperty"
+    "id" : "108",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "109",
-    "type" : "owl:objectProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "110",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "111",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "112",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "113",
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "114",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "115",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "116",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "117",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "118",
     "type" : "rdfs:SubClassOf"
@@ -1323,29 +1557,26 @@
     "id" : "121",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "122",
-    "type" : "rdfs:SubClassOf"
-  }, {
     "id" : "123",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "124",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "125",
+    "id" : "124",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "126",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "127",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "128",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "129",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "130",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "131",
     "type" : "rdfs:SubClassOf"
@@ -1360,15 +1591,15 @@
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "135",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:datatypeProperty"
   }, {
-    "id" : "136",
+    "id" : "137",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "138",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "139",
+    "id" : "141",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "142",
@@ -1390,10 +1621,10 @@
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "148",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:someValuesFrom"
   }, {
     "id" : "149",
-    "type" : "owl:someValuesFrom"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "150",
     "type" : "owl:datatypeProperty"
@@ -1411,10 +1642,10 @@
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "155",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "156",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "157",
     "type" : "owl:datatypeProperty"
@@ -1423,6 +1654,24 @@
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "159",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "160",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "161",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "162",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "163",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "164",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "165",
     "type" : "rdfs:SubClassOf"
   } ],
   "propertyAttribute" : [ {
@@ -1443,12 +1692,12 @@
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#hasRisk",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "1",
+    "range" : "4",
     "label" : {
       "IRI-based" : "hasRisk",
       "undefined" : "has risk"
     },
-    "domain" : "14",
+    "domain" : "4",
     "comment" : {
       "undefined" : "Incident X has associated risk Y"
     },
@@ -1457,10 +1706,10 @@
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#intended_purpose",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "26",
+    "range" : "27",
     "label" : {
       "IRI-based" : "intended_purpose",
-      "undefined" : ":intended_purpose"
+      "undefined" : ":Intended_purpose"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -1468,11 +1717,11 @@
       "undefined" : "Intended purpose for the medical device"
     },
     "attributes" : [ "datatype" ],
-    "id" : "25"
+    "id" : "26"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Risk_id",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "24",
+    "range" : "17",
     "label" : {
       "IRI-based" : "Risk_id",
       "undefined" : ":Risk_id"
@@ -1505,7 +1754,7 @@
     "range" : "38",
     "label" : {
       "IRI-based" : "is_reusable",
-      "undefined" : ":is_reusable"
+      "undefined" : ":Is_reusable"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -1533,6 +1782,14 @@
     "iri" : "http://www.owl-ontologies.com/chowlk#Country",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
     "range" : "42",
+    "annotations" : {
+      "sameAs" : [ {
+        "identifier" : "sameAs",
+        "language" : "undefined",
+        "value" : "http://dbpedia.org/ontology/Country",
+        "type" : "label"
+      } ]
+    },
     "label" : {
       "IRI-based" : "Country",
       "undefined" : ":Country"
@@ -1550,7 +1807,7 @@
     "range" : "44",
     "label" : {
       "IRI-based" : "fsca_Description",
-      "undefined" : ":fsca_description"
+      "undefined" : ":Fsca_description"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -1577,7 +1834,7 @@
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Status",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "2",
+    "range" : "51",
     "label" : {
       "IRI-based" : "Status",
       "undefined" : ":Status"
@@ -1591,18 +1848,13 @@
     "id" : "50"
   }, {
     "range" : "8",
-    "domain" : "11",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "59"
-  }, {
-    "range" : "8",
     "domain" : "10",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "60"
+    "id" : "61"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Devices_affected",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "54",
+    "range" : "55",
     "label" : {
       "IRI-based" : "Devices_affected",
       "undefined" : ":Devices_affected"
@@ -1613,11 +1865,11 @@
       "undefined" : "Amount of devices affected by the incident"
     },
     "attributes" : [ "datatype" ],
-    "id" : "66"
+    "id" : "67"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Patient_sex",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "34",
+    "range" : "32",
     "label" : {
       "IRI-based" : "Patient_sex",
       "undefined" : ":Patient_sex"
@@ -1628,14 +1880,14 @@
       "undefined" : "Sex of the patient involved in the incident"
     },
     "attributes" : [ "datatype" ],
-    "id" : "68"
+    "id" : "69"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#eudamed_incident_ref",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "70",
+    "range" : "71",
     "label" : {
       "IRI-based" : "eudamed_incident_ref",
-      "undefined" : ":eudamed_incident_ref"
+      "undefined" : ":Eudamed_incident_ref"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -1643,11 +1895,11 @@
       "undefined" : "Incident reference in EUDAMED"
     },
     "attributes" : [ "datatype" ],
-    "id" : "69"
+    "id" : "70"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Device_name",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "52",
+    "range" : "53",
     "label" : {
       "IRI-based" : "Device_name",
       "undefined" : ":Device_name"
@@ -1658,11 +1910,11 @@
       "undefined" : "Medical device: descriptive name"
     },
     "attributes" : [ "datatype" ],
-    "id" : "71"
+    "id" : "72"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Risk_class",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "29",
+    "range" : "25",
     "label" : {
       "IRI-based" : "Risk_class",
       "undefined" : ":Risk_class"
@@ -1673,11 +1925,11 @@
       "undefined" : "Class associated with the risk"
     },
     "attributes" : [ "datatype" ],
-    "id" : "80"
+    "id" : "81"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Scope",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "17",
+    "range" : "16",
     "label" : {
       "IRI-based" : "Scope",
       "undefined" : ":Scope"
@@ -1688,11 +1940,11 @@
       "undefined" : "Scope for the corrective action taken"
     },
     "attributes" : [ "datatype" ],
-    "id" : "83"
+    "id" : "84"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Severity",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "16",
+    "range" : "2",
     "label" : {
       "IRI-based" : "Severity",
       "undefined" : ":Severity"
@@ -1703,14 +1955,14 @@
       "undefined" : "Risk severity"
     },
     "attributes" : [ "datatype" ],
-    "id" : "84"
+    "id" : "85"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#risk_type",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
     "range" : "76",
     "label" : {
       "IRI-based" : "risk_type",
-      "undefined" : ":risk_type"
+      "undefined" : ":Risk_type"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -1718,7 +1970,7 @@
       "undefined" : "Type of risk"
     },
     "attributes" : [ "datatype" ],
-    "id" : "85"
+    "id" : "86"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Corrective_action_taken",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
@@ -1735,29 +1987,29 @@
     "attributes" : [ "datatype" ],
     "id" : "92"
   }, {
-    "range" : "9",
-    "domain" : "8",
+    "range" : "15",
+    "domain" : "57",
     "attributes" : [ "object", "anonymous" ],
     "id" : "94"
   }, {
-    "range" : "14",
-    "domain" : "56",
+    "range" : "15",
+    "domain" : "14",
     "attributes" : [ "object", "anonymous" ],
     "id" : "95"
   }, {
     "range" : "9",
-    "domain" : "97",
+    "domain" : "10",
     "attributes" : [ "object", "anonymous" ],
     "id" : "96"
   }, {
     "range" : "9",
-    "domain" : "28",
+    "domain" : "8",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "98"
+    "id" : "97"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Device_id",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "57",
+    "range" : "58",
     "label" : {
       "IRI-based" : "Device_id",
       "undefined" : ":Device_id"
@@ -1768,11 +2020,11 @@
       "undefined" : "Medical device unique id"
     },
     "attributes" : [ "datatype" ],
-    "id" : "99"
+    "id" : "98"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Closure_date",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "101",
+    "range" : "100",
     "label" : {
       "IRI-based" : "Closure_date",
       "undefined" : ":Closure_date"
@@ -1783,16 +2035,16 @@
       "undefined" : "Corrective action closure date"
     },
     "attributes" : [ "datatype" ],
-    "id" : "100"
+    "id" : "99"
   }, {
-    "range" : "14",
-    "domain" : "15",
+    "range" : "29",
+    "domain" : "28",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "102"
+    "id" : "101"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Name",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "51",
+    "range" : "31",
     "label" : {
       "IRI-based" : "Name",
       "undefined" : ":Name"
@@ -1803,14 +2055,29 @@
       "undefined" : "Manufacturer's commercial name"
     },
     "attributes" : [ "datatype" ],
+    "id" : "102"
+  }, {
+    "iri" : "http://www.owl-ontologies.com/chowlk#risk_Description",
+    "baseIri" : "http://www.owl-ontologies.com/chowlk",
+    "range" : "75",
+    "label" : {
+      "IRI-based" : "risk_Description",
+      "undefined" : ":Risk_description"
+    },
+    "cardinality" : "1",
+    "domain" : "4",
+    "comment" : {
+      "undefined" : "Descriptive text for the risk"
+    },
+    "attributes" : [ "datatype" ],
     "id" : "103"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#is_ivd",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "81",
+    "range" : "78",
     "label" : {
       "IRI-based" : "is_ivd",
-      "undefined" : ":is_ivd"
+      "undefined" : ":Is_ivd"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -1820,24 +2087,9 @@
     "attributes" : [ "datatype" ],
     "id" : "104"
   }, {
-    "iri" : "http://www.owl-ontologies.com/chowlk#risk_Description",
-    "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "78",
-    "label" : {
-      "IRI-based" : "risk_Description",
-      "undefined" : ":risk_description"
-    },
-    "cardinality" : "1",
-    "domain" : "4",
-    "comment" : {
-      "undefined" : "Descriptive text for the risk"
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "105"
-  }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Probability",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "32",
+    "range" : "19",
     "label" : {
       "IRI-based" : "Probability",
       "undefined" : ":Probability"
@@ -1848,11 +2100,11 @@
       "undefined" : "Probability for the risk actually materializing"
     },
     "attributes" : [ "datatype" ],
-    "id" : "106"
+    "id" : "105"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Contact_email",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "108",
+    "range" : "107",
     "label" : {
       "IRI-based" : "Contact_email",
       "undefined" : ":Contact_email"
@@ -1863,76 +2115,62 @@
       "undefined" : "Manufacturer's contact email address"
     },
     "attributes" : [ "datatype" ],
-    "id" : "107"
+    "id" : "106"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#relatedTo",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "9",
+    "range" : "4",
     "label" : {
       "IRI-based" : "relatedTo",
       "undefined" : "related to"
     },
-    "domain" : "14",
+    "domain" : "4",
     "comment" : {
       "undefined" : "Incident X is related to device Y"
     },
     "attributes" : [ "object" ],
+    "id" : "108"
+  }, {
+    "range" : "29",
+    "domain" : "73",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "109"
   }, {
-    "range" : "28",
-    "domain" : "27",
+    "range" : "1",
+    "domain" : "45",
     "attributes" : [ "object", "anonymous" ],
     "id" : "110"
   }, {
-    "range" : "28",
-    "domain" : "72",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "111"
-  }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#solves",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "14",
+    "range" : "4",
     "label" : {
       "IRI-based" : "solves",
       "undefined" : "solves"
     },
-    "domain" : "19",
+    "domain" : "4",
     "comment" : {
       "undefined" : "Corrective action X solves incident Y"
     },
     "attributes" : [ "object" ],
-    "id" : "112"
-  }, {
-    "range" : "1",
-    "domain" : "64",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "114"
-  }, {
-    "iri" : "http://www.owl-ontologies.com/chowlk#Manufactures",
-    "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "9",
-    "label" : {
-      "IRI-based" : "Manufactures",
-      "undefined" : "manufactures"
-    },
-    "domain" : "113",
-    "comment" : {
-      "undefined" : "Manufacturer X manufactures device Y"
-    },
-    "attributes" : [ "object" ],
-    "id" : "115"
+    "id" : "111"
   }, {
     "range" : "1",
     "domain" : "7",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "116"
+    "id" : "113"
+  }, {
+    "range" : "1",
+    "domain" : "6",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "114"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#incident_Description",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "87",
+    "range" : "90",
     "label" : {
       "IRI-based" : "incident_Description",
-      "undefined" : ":incident_description"
+      "undefined" : ":Incident_description"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -1940,55 +2178,55 @@
       "undefined" : "Descriptive text for the incident"
     },
     "attributes" : [ "datatype" ],
-    "id" : "117"
+    "id" : "115"
   }, {
     "range" : "1",
-    "domain" : "45",
+    "domain" : "66",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "118"
+    "id" : "116"
   }, {
     "range" : "1",
     "domain" : "65",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "119"
-  }, {
-    "range" : "1",
-    "domain" : "62",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "120"
+    "id" : "117"
   }, {
     "range" : "1",
     "domain" : "0",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "121"
+    "id" : "118"
   }, {
     "range" : "1",
-    "domain" : "6",
+    "domain" : "62",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "122"
+    "id" : "119"
+  }, {
+    "range" : "1",
+    "domain" : "64",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "120"
   }, {
     "range" : "1",
     "domain" : "63",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "123"
+    "id" : "121"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#reportedBy",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "113",
+    "range" : "4",
     "label" : {
       "IRI-based" : "reportedBy",
       "undefined" : "reported by"
     },
-    "domain" : "14",
+    "domain" : "4",
     "comment" : {
       "undefined" : "Incident X reported by manufacturer Y"
     },
     "attributes" : [ "object" ],
-    "id" : "124"
+    "id" : "123"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Action_type",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "126",
+    "range" : "125",
     "label" : {
       "IRI-based" : "Action_type",
       "undefined" : ":Action_type"
@@ -1999,14 +2237,14 @@
       "undefined" : "Type of corrective action"
     },
     "attributes" : [ "datatype" ],
-    "id" : "125"
+    "id" : "124"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#manufacturer_id",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "77",
+    "range" : "80",
     "label" : {
       "IRI-based" : "manufacturer_id",
-      "undefined" : ":manufacturer_id"
+      "undefined" : ":Manufacturer_id"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -2014,24 +2252,24 @@
       "undefined" : "Manufacturer's unique id"
     },
     "attributes" : [ "datatype" ],
+    "id" : "126"
+  }, {
+    "range" : "20",
+    "domain" : "24",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "127"
   }, {
-    "range" : "1",
-    "domain" : "46",
+    "range" : "20",
+    "domain" : "23",
     "attributes" : [ "object", "anonymous" ],
     "id" : "128"
   }, {
-    "range" : "19",
-    "domain" : "23",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "129"
-  }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#risk_name",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "73",
+    "range" : "77",
     "label" : {
       "IRI-based" : "risk_name",
-      "undefined" : ":risk_name"
+      "undefined" : ":Risk_name"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -2039,36 +2277,36 @@
       "undefined" : "Descriptive name for the risk"
     },
     "attributes" : [ "datatype" ],
-    "id" : "130"
+    "id" : "129"
   }, {
     "range" : "1",
-    "domain" : "61",
+    "domain" : "46",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "131"
-  }, {
-    "range" : "19",
-    "domain" : "20",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "132"
+    "id" : "130"
   }, {
     "range" : "8",
     "domain" : "12",
     "attributes" : [ "object", "anonymous" ],
+    "id" : "131"
+  }, {
+    "range" : "8",
+    "domain" : "11",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "132"
+  }, {
+    "range" : "20",
+    "domain" : "22",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "133"
   }, {
-    "range" : "19",
-    "domain" : "22",
+    "range" : "20",
+    "domain" : "21",
     "attributes" : [ "object", "anonymous" ],
     "id" : "134"
   }, {
-    "range" : "19",
-    "domain" : "21",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "135"
-  }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Countries_affected",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "137",
+    "range" : "136",
     "label" : {
       "IRI-based" : "Countries_affected",
       "undefined" : ":Countries_affected"
@@ -2079,14 +2317,14 @@
       "undefined" : "List of countries affected by the incident"
     },
     "attributes" : [ "datatype" ],
-    "id" : "136"
+    "id" : "135"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#udi_di",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "75",
+    "range" : "60",
     "label" : {
       "IRI-based" : "udi_di",
-      "undefined" : ":udi_di"
+      "undefined" : ":Udi_di"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -2094,14 +2332,14 @@
       "undefined" : "Unique Device Id in EUDAMED"
     },
     "attributes" : [ "datatype" ],
-    "id" : "138"
+    "id" : "137"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#fsca_id",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "91",
+    "range" : "88",
     "label" : {
       "IRI-based" : "fsca_id",
-      "undefined" : ":fsca_id"
+      "undefined" : ":Fsca_id"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -2109,14 +2347,14 @@
       "undefined" : "Corrective action unique id"
     },
     "attributes" : [ "datatype" ],
-    "id" : "139"
+    "id" : "138"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Incident_type",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "49",
+    "range" : "52",
     "label" : {
       "IRI-based" : "Incident_type",
-      "undefined" : ":incident_type"
+      "undefined" : ":Incident_type"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -2124,14 +2362,14 @@
       "undefined" : "Type of incident"
     },
     "attributes" : [ "datatype" ],
-    "id" : "142"
+    "id" : "141"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#is_implantable",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
     "range" : "82",
     "label" : {
       "IRI-based" : "is_implantable",
-      "undefined" : ":is_implantable"
+      "undefined" : ":Is_implantable"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -2139,11 +2377,11 @@
       "undefined" : "Device type: is it an implantable device?"
     },
     "attributes" : [ "datatype" ],
-    "id" : "143"
+    "id" : "142"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Detection_date",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "58",
+    "range" : "59",
     "label" : {
       "IRI-based" : "Detection_date",
       "undefined" : ":Detection_date"
@@ -2154,11 +2392,11 @@
       "undefined" : "Incident's detection date"
     },
     "attributes" : [ "datatype" ],
-    "id" : "144"
+    "id" : "143"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Eudamed_srn",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "53",
+    "range" : "54",
     "label" : {
       "IRI-based" : "Eudamed_srn",
       "undefined" : ":Eudamed_srn"
@@ -2169,11 +2407,11 @@
       "undefined" : "Manufacturer's Single Registration Number in EUDAMED"
     },
     "attributes" : [ "datatype" ],
-    "id" : "145"
+    "id" : "144"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Patient_age",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "30",
+    "range" : "34",
     "label" : {
       "IRI-based" : "Patient_age",
       "undefined" : ":Patient_age"
@@ -2184,14 +2422,14 @@
       "undefined" : "Age of the patient involved in the incident"
     },
     "attributes" : [ "datatype" ],
-    "id" : "146"
+    "id" : "145"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#is_active",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "86",
+    "range" : "83",
     "label" : {
       "IRI-based" : "is_active",
-      "undefined" : ":is_active"
+      "undefined" : ":Is_active"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -2199,14 +2437,14 @@
       "undefined" : "Device type: is it an active device?"
     },
     "attributes" : [ "datatype" ],
-    "id" : "147"
+    "id" : "146"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "90",
+    "range" : "91",
     "label" : {
       "IRI-based" : "eudamed_fsca_ref",
-      "undefined" : ":eudamed_fsca_ref"
+      "undefined" : ":Eudamed_fsca_ref"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -2214,7 +2452,7 @@
       "undefined" : "Corrective action reference in EUDAMED"
     },
     "attributes" : [ "datatype" ],
-    "id" : "148"
+    "id" : "147"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Manufactures",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
@@ -2223,16 +2461,16 @@
       "IRI-based" : "Manufactures",
       "undefined" : "manufactures"
     },
-    "domain" : "113",
+    "domain" : "112",
     "comment" : {
       "undefined" : "Manufacturer X manufactures device Y"
     },
-    "attributes" : [ "someValues", "object" ],
-    "id" : "149"
+    "attributes" : [ "object", "someValues" ],
+    "id" : "148"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Authorization_number",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "140",
+    "range" : "139",
     "label" : {
       "IRI-based" : "Authorization_number",
       "undefined" : ":Authorization_number"
@@ -2243,7 +2481,7 @@
       "undefined" : "Manufacturer authorization number"
     },
     "attributes" : [ "datatype" ],
-    "id" : "150"
+    "id" : "149"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Regulatory_framework",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
@@ -2258,14 +2496,14 @@
       "undefined" : "Regulatory framework for the medical device"
     },
     "attributes" : [ "datatype" ],
-    "id" : "151"
+    "id" : "150"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#reporting_entity",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
     "range" : "79",
     "label" : {
       "IRI-based" : "reporting_entity",
-      "undefined" : ":reporting_entity"
+      "undefined" : ":Reporting_entity"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -2273,14 +2511,14 @@
       "undefined" : "Repoting entity: Manufacturer's id"
     },
     "attributes" : [ "datatype" ],
-    "id" : "152"
+    "id" : "151"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#incident_id",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
     "range" : "89",
     "label" : {
       "IRI-based" : "incident_id",
-      "undefined" : ":incident_id"
+      "undefined" : ":Incident_id"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -2288,11 +2526,11 @@
       "undefined" : "Incident's unique id"
     },
     "attributes" : [ "datatype" ],
-    "id" : "153"
+    "id" : "152"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Outcome",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "31",
+    "range" : "30",
     "label" : {
       "IRI-based" : "Outcome",
       "undefined" : ":Outcome"
@@ -2303,14 +2541,38 @@
       "undefined" : "Description for the incident's outcome"
     },
     "attributes" : [ "datatype" ],
+    "id" : "153"
+  }, {
+    "iri" : "http://www.owl-ontologies.com/chowlk#HasOpenFSCA",
+    "baseIri" : "http://www.owl-ontologies.com/chowlk",
+    "range" : "49",
+    "label" : {
+      "IRI-based" : "HasOpenFSCA",
+      "undefined" : ":HasOpenFSCA"
+    },
+    "domain" : "4",
+    "comment" : {
+      "undefined" : "Indicates that a device has open corrective actions associated to it"
+    },
+    "attributes" : [ "datatype" ],
     "id" : "154"
+  }, {
+    "range" : "9",
+    "domain" : "12",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "155"
+  }, {
+    "range" : "9",
+    "domain" : "68",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "156"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#imdrf_code",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "88",
+    "range" : "87",
     "label" : {
       "IRI-based" : "imdrf_code",
-      "undefined" : ":imdrf_code"
+      "undefined" : ":Imdrf_code"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -2318,11 +2580,11 @@
       "undefined" : "Risk code in IMDRF"
     },
     "attributes" : [ "datatype" ],
-    "id" : "155"
+    "id" : "157"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Country_reported",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "55",
+    "range" : "56",
     "label" : {
       "IRI-based" : "Country_reported",
       "undefined" : ":Country_reported"
@@ -2333,11 +2595,16 @@
       "undefined" : "The country where the incident was reported from"
     },
     "attributes" : [ "datatype" ],
-    "id" : "156"
+    "id" : "158"
+  }, {
+    "range" : "9",
+    "domain" : "28",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "159"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#Competent_authority",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
-    "range" : "141",
+    "range" : "140",
     "label" : {
       "IRI-based" : "Competent_authority",
       "undefined" : ":Competent_authority"
@@ -2348,14 +2615,14 @@
       "undefined" : "Legal authority responsible for overseeing a manufacturer"
     },
     "attributes" : [ "datatype" ],
-    "id" : "157"
+    "id" : "160"
   }, {
     "iri" : "http://www.owl-ontologies.com/chowlk#risk_category",
     "baseIri" : "http://www.owl-ontologies.com/chowlk",
     "range" : "74",
     "label" : {
       "IRI-based" : "risk_category",
-      "undefined" : ":risk_category"
+      "undefined" : ":Risk_category"
     },
     "cardinality" : "1",
     "domain" : "4",
@@ -2363,11 +2630,26 @@
       "undefined" : "Category of the risk"
     },
     "attributes" : [ "datatype" ],
-    "id" : "158"
+    "id" : "161"
   }, {
     "range" : "9",
-    "domain" : "67",
+    "domain" : "29",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "159"
+    "id" : "162"
+  }, {
+    "range" : "9",
+    "domain" : "11",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "163"
+  }, {
+    "range" : "9",
+    "domain" : "122",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "164"
+  }, {
+    "range" : "9",
+    "domain" : "73",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "165"
   } ]
 }

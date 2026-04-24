@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"http://www.owl-ontologies.com/chowlk#","image":"http://vowl.visualdataweb.org/webvowl/#iri=http://www.owl-ontologies.com/chowlk#","name":"http://www.owl-ontologies.com/chowlk#", "headline":"Document describing the ontology http://www.owl-ontologies.com/chowlk#", "dateReleased":"Thu Apr 23 09:33:59 CEST 2026"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"http://www.owl-ontologies.com/chowlk#","image":"http://vowl.visualdataweb.org/webvowl/#iri=http://www.owl-ontologies.com/chowlk#","name":"http://www.owl-ontologies.com/chowlk#", "headline":"This ontology is focused on cataloguing risks and incidents related to medical devices and in vitro devices within regulatory frameworks MDR (EU 2017/745) and IVDR (EU 2017/746), respectively.", "dateReleased":"Fri Apr 24 12:27:14 CEST 2026"}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -72,7 +72,7 @@ $(function(){
 <dd><a href="http://www.owl-ontologies.com/chowlk#">http://www.owl-ontologies.com/chowlk#</a></dd>
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="http://insertlicenseURIhere.example.org" target="_blank"><img src="https://img.shields.io/badge/License-license%20name%20goes%20here-blue.svg" alt="http://insertlicenseURIhere.example.org" /></a>
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
-<!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> --></dl>
+<dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd></dl>
 
 <hr/>
 </div>
@@ -81,36 +81,12 @@ $(function(){
 <span>Ontology Specification Draft</span>
 </div>
 </div>     <div id="abstract"><h2>Abstract</h2><span class="markdown">
-This is a placeholder text for the abstract. The abstract should contain a couple of sentences summarizing the ontology and its purpose.</span>
+This ontology is focused on cataloguing risks and incidents related to medical devices and in vitro devices within regulatory frameworks MDR (EU 2017/745) and IVDR (EU 2017/746), respectively.</span>
 </div>
-<div id="toc"></div> 
-
-<!--INTRODUCTION SECTION-->
-    <div id="introduction"><h2 id="intro" class="list">Introduction <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
-<span class="markdown">
-This is a place holder text for the introduction. The introduction should briefly describe the ontology, its motivation, state of the art and goals.</span>
-<div id="namespacedeclarations">
-<h3 id="ns" class="list">Namespace declarations</h3>
-<div id="ns" align="center">
-<table>
-<caption> <a href="#ns"> Table 1</a>: Namespaces used in the document </caption>
-<tbody>
-<tr><td><b>[Ontology NS Prefix]</b></td><td>&lt;http://www.owl-ontologies.com/chowlk#&gt;</td></tr>
-<tr><td><b>mod</b></td><td>&lt;https://w3id.org/mod#&gt;</td></tr>
-<tr><td><b>owl</b></td><td>&lt;http://www.w3.org/2002/07/owl#&gt;</td></tr>
-<tr><td><b>rdf</b></td><td>&lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt;</td></tr>
-<tr><td><b>rdfs</b></td><td>&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</td></tr>
-<tr><td><b>xml</b></td><td>&lt;http://www.w3.org/XML/1998/namespace&gt;</td></tr>
-<tr><td><b>xsd</b></td><td>&lt;http://www.w3.org/2001/XMLSchema#&gt;</td></tr>
-</tbody>
-</table>
-</div>
-</div>
-</div>
-  
+<div id="toc"></div>  
 
 <!--OVERVIEW SECTION-->
-    <div id="overview"><h2 id="overv" class="list">[Ontology Name]: Overview <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+    <div id="overview"><h2 id="overv" class="list">MeDeRIOn: Overview <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
 <span class="markdown">
 This ontology has the following classes and properties.</span>
 <h4>Classes</h4>
@@ -131,7 +107,7 @@ This ontology has the following classes and properties.</span>
    </li>
    <li>
       <a href="#Corrective_action"
-         title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective_action</a>
+         title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective Action</a>
    </li>
    <li>
       <a href="#CybersecurityRisk"
@@ -146,7 +122,7 @@ This ontology has the following classes and properties.</span>
    </li>
    <li>
       <a href="#implantable"
-         title="http://www.owl-ontologies.com/chowlk#implantable">implantable</a>
+         title="http://www.owl-ontologies.com/chowlk#implantable">Implantable</a>
    </li>
    <li>
       <a href="#ImplantableActiveDevice"
@@ -179,7 +155,7 @@ This ontology has the following classes and properties.</span>
          title="http://www.owl-ontologies.com/chowlk#InterferenceRisk">Interference Risk</a>
    </li>
    <li>
-      <a href="#ivd" title="http://www.owl-ontologies.com/chowlk#ivd">ivd</a>
+      <a href="#ivd" title="http://www.owl-ontologies.com/chowlk#ivd">Ivd</a>
    </li>
    <li>
       <a href="#MalfunctionRisk"
@@ -307,11 +283,11 @@ This ontology has the following classes and properties.</span>
    </li>
    <li>
       <a href="#eudamed_fsca_ref"
-         title="http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref">:eudamed_fsca_ref</a>
+         title="http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref">:Eudamed_fsca_ref</a>
    </li>
    <li>
       <a href="#eudamed_incident_ref"
-         title="http://www.owl-ontologies.com/chowlk#eudamed_incident_ref">:eudamed_incident_ref</a>
+         title="http://www.owl-ontologies.com/chowlk#eudamed_incident_ref">:Eudamed_incident_ref</a>
    </li>
    <li>
       <a href="#Eudamed_srn" title="http://www.owl-ontologies.com/chowlk#Eudamed_srn">:Eudamed_srn</a>
@@ -321,45 +297,48 @@ This ontology has the following classes and properties.</span>
    </li>
    <li>
       <a href="#fsca_Description"
-         title="http://www.owl-ontologies.com/chowlk#fsca_Description">:fsca_description</a>
+         title="http://www.owl-ontologies.com/chowlk#fsca_Description">:Fsca_description</a>
    </li>
    <li>
-      <a href="#fsca_id" title="http://www.owl-ontologies.com/chowlk#fsca_id">:fsca_id</a>
+      <a href="#fsca_id" title="http://www.owl-ontologies.com/chowlk#fsca_id">:Fsca_id</a>
    </li>
    <li>
-      <a href="#imdrf_code" title="http://www.owl-ontologies.com/chowlk#imdrf_code">:imdrf_code</a>
+      <a href="#HasOpenFSCA" title="http://www.owl-ontologies.com/chowlk#HasOpenFSCA">:HasOpenFSCA</a>
+   </li>
+   <li>
+      <a href="#imdrf_code" title="http://www.owl-ontologies.com/chowlk#imdrf_code">:Imdrf_code</a>
    </li>
    <li>
       <a href="#incident_Description"
-         title="http://www.owl-ontologies.com/chowlk#incident_Description">:incident_description</a>
+         title="http://www.owl-ontologies.com/chowlk#incident_Description">:Incident_description</a>
    </li>
    <li>
-      <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:incident_id</a>
+      <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:Incident_id</a>
    </li>
    <li>
       <a href="#Incident_type"
-         title="http://www.owl-ontologies.com/chowlk#Incident_type">:incident_type</a>
+         title="http://www.owl-ontologies.com/chowlk#Incident_type">:Incident_type</a>
    </li>
    <li>
       <a href="#intended_purpose"
-         title="http://www.owl-ontologies.com/chowlk#intended_purpose">:intended_purpose</a>
+         title="http://www.owl-ontologies.com/chowlk#intended_purpose">:Intended_purpose</a>
    </li>
    <li>
-      <a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:is_active</a>
+      <a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:Is_active</a>
    </li>
    <li>
       <a href="#is_implantable"
-         title="http://www.owl-ontologies.com/chowlk#is_implantable">:is_implantable</a>
+         title="http://www.owl-ontologies.com/chowlk#is_implantable">:Is_implantable</a>
    </li>
    <li>
-      <a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:is_ivd</a>
+      <a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:Is_ivd</a>
    </li>
    <li>
-      <a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:is_reusable</a>
+      <a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:Is_reusable</a>
    </li>
    <li>
       <a href="#manufacturer_id"
-         title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:manufacturer_id</a>
+         title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:Manufacturer_id</a>
    </li>
    <li>
       <a href="#Name" title="http://www.owl-ontologies.com/chowlk#Name">:Name</a>
@@ -385,27 +364,27 @@ This ontology has the following classes and properties.</span>
    </li>
    <li>
       <a href="#reporting_entity"
-         title="http://www.owl-ontologies.com/chowlk#reporting_entity">:reporting_entity</a>
+         title="http://www.owl-ontologies.com/chowlk#reporting_entity">:Reporting_entity</a>
    </li>
    <li>
       <a href="#risk_category"
-         title="http://www.owl-ontologies.com/chowlk#risk_category">:risk_category</a>
+         title="http://www.owl-ontologies.com/chowlk#risk_category">:Risk_category</a>
    </li>
    <li>
       <a href="#Risk_class" title="http://www.owl-ontologies.com/chowlk#Risk_class">:Risk_class</a>
    </li>
    <li>
       <a href="#risk_Description"
-         title="http://www.owl-ontologies.com/chowlk#risk_Description">:risk_description</a>
+         title="http://www.owl-ontologies.com/chowlk#risk_Description">:Risk_description</a>
    </li>
    <li>
       <a href="#Risk_id" title="http://www.owl-ontologies.com/chowlk#Risk_id">:Risk_id</a>
    </li>
    <li>
-      <a href="#risk_name" title="http://www.owl-ontologies.com/chowlk#risk_name">:risk_name</a>
+      <a href="#risk_name" title="http://www.owl-ontologies.com/chowlk#risk_name">:Risk_name</a>
    </li>
    <li>
-      <a href="#risk_type" title="http://www.owl-ontologies.com/chowlk#risk_type">:risk_type</a>
+      <a href="#risk_type" title="http://www.owl-ontologies.com/chowlk#risk_type">:Risk_type</a>
    </li>
    <li>
       <a href="#Scope" title="http://www.owl-ontologies.com/chowlk#Scope">:Scope</a>
@@ -417,7 +396,26 @@ This ontology has the following classes and properties.</span>
       <a href="#Status" title="http://www.owl-ontologies.com/chowlk#Status">:Status</a>
    </li>
    <li>
-      <a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:udi_di</a>
+      <a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:Udi_di</a>
+   </li>
+</ul><h4>Annotation Properties</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#https://w3id.org/mod#createdWith" title="https://w3id.org/mod#createdWith">
+         <span>created With</span>
+      </a>
+   </li>
+   <li>
+      <a href="#http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"
+         title="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled">
+         <span>is Rule Enabled</span>
+      </a>
+   </li>
+   <li>
+      <a href="#http://www.w3.org/2000/01/rdf-schema#sameAs" title="http://www.w3.org/2000/01/rdf-schema#sameAs">
+         <span>same As</span>
+      </a>
    </li>
 </ul><h4>Named Individuals</h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -469,6 +467,10 @@ This ontology has the following classes and properties.</span>
          title="http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360">:Infusion_Pump_Plum_360</a>
    </li>
    <li>
+      <a href="#Medtronic_plc"
+         title="http://www.owl-ontologies.com/chowlk#Medtronic_plc">:Medtronic_plc</a>
+   </li>
+   <li>
       <a href="#Portico_Transcatheter_Heart_Valve"
          title="http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve">:Portico_Transcatheter_Heart_Valve</a>
    </li>
@@ -484,38 +486,42 @@ This ontology has the following classes and properties.</span>
       <a href="#Thrombosis_-_device-related"
          title="http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related">:Thrombosis_-_device-related</a>
    </li>
+</ul><h4> SWRL Rules </h4><ul xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
    <li>
-      <a href="#Medtronic_plc"
-         title="http://www.owl-ontologies.com/chowlk#Medtronic_plc">
-         <span>Medtronic plc</span>
-      </a>
+      <a href="#d4e9258">S1</a>
+   </li>
+   <li>
+      <a href="#d4e9472">S2</a>
+   </li>
+   <li>
+      <a href="#d4e9343">S3</a>
    </li>
 </ul><iframe src="webvowl/index.html"></iframe> 
 </div>
   
 
 <!--DESCRIPTION SECTION-->
-    <div id="description"><h2 id="desc" class="list">[Ontology Name]: Description <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+    <div id="description"><h2 id="desc" class="list">MeDeRIOn: Description <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
 
-<span class="markdown">This is a placeholder text for the description of your ontology. The description should include an explanation and a diagram explaining how the classes are related, examples of usage, etc.
-
-</span></div>
+<span class="markdown">The purpose for this ontology is documenting and linking information related to patient risk concerning medical devices chosen for treatment, as well as incidents derived from their use. It will be mainly used by medical professionals planning the use of any of these devices for patient treatment.</span></div>
    
 
 <!--CROSSREF SECTION-->
-   <div id="crossref"><h2 id="crossreference" class="list">Cross-reference for [Ontology Name] classes, object properties and data properties <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
-This section provides details for each class and property defined by [Ontology Name].
+   <div id="crossref"><h2 id="crossreference" class="list">Cross-reference for MeDeRIOn classes, object properties and data properties <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+This section provides details for each class and property defined by MeDeRIOn.
 <div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
  <h3 id="classes-headline" class="list">Classes</h3>
  <ul class="hlist">
   <li><a href="#ActiveDevice" title="http://www.owl-ontologies.com/chowlk#ActiveDevice">Active Device</a></li>
   <li><a href="#ActiveImplant" title="http://www.owl-ontologies.com/chowlk#ActiveImplant">Active Implant</a></li>
   <li><a href="#ContaminationRisk" title="http://www.owl-ontologies.com/chowlk#ContaminationRisk">Contamination Risk</a></li>
-  <li><a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective_action</a></li>
+  <li><a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective Action</a></li>
   <li><a href="#CybersecurityRisk" title="http://www.owl-ontologies.com/chowlk#CybersecurityRisk">Cybersecurity Risk</a></li>
   <li><a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a></li>
   <li><a href="#DiagnosticRisk" title="http://www.owl-ontologies.com/chowlk#DiagnosticRisk">Diagnostic Risk</a></li>
-  <li><a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">implantable</a></li>
+  <li><a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">Implantable</a></li>
   <li><a href="#ImplantableActiveDevice" title="http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice">Implantable Active Device</a></li>
   <li><a href="#ImplantableDevice" title="http://www.owl-ontologies.com/chowlk#ImplantableDevice">Implantable Device</a></li>
   <li><a href="#InSituCorrection" title="http://www.owl-ontologies.com/chowlk#InSituCorrection">In Situ Correction</a></li>
@@ -524,7 +530,7 @@ This section provides details for each class and property defined by [Ontology N
   <li><a href="#InfectionRisk" title="http://www.owl-ontologies.com/chowlk#InfectionRisk">Infection Risk</a></li>
   <li><a href="#InjuryRisk" title="http://www.owl-ontologies.com/chowlk#InjuryRisk">Injury Risk</a></li>
   <li><a href="#InterferenceRisk" title="http://www.owl-ontologies.com/chowlk#InterferenceRisk">Interference Risk</a></li>
-  <li><a href="#ivd" title="http://www.owl-ontologies.com/chowlk#ivd">ivd</a></li>
+  <li><a href="#ivd" title="http://www.owl-ontologies.com/chowlk#ivd">Ivd</a></li>
   <li><a href="#MalfunctionRisk" title="http://www.owl-ontologies.com/chowlk#MalfunctionRisk">Malfunction Risk</a></li>
   <li><a href="#Manufacturer" title="http://www.owl-ontologies.com/chowlk#Manufacturer">Manufacturer</a></li>
   <li><a href="#MaterialRisk" title="http://www.owl-ontologies.com/chowlk#MaterialRisk">Material Risk</a></li>
@@ -571,7 +577,7 @@ This section provides details for each class and property defined by [Ontology N
     has super-classes
    </dt>
    <dd>
-    <a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">implantable</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a> <sup class="type-c" title="class">c</sup>, <a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">Implantable</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -591,7 +597,7 @@ This section provides details for each class and property defined by [Ontology N
   </dl>
  </div>
  <div class="entity" id="Corrective_action">
-  <h3>Corrective_action<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>Corrective Action<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#Corrective_action</p>
   <div class="comment">
    <span class="markdown">Corrective action taken</span>
@@ -608,10 +614,10 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#InSituCorrection" title="http://www.owl-ontologies.com/chowlk#InSituCorrection">In Situ Correction</a> <sup class="type-c" title="class">c</sup>, <a href="#Recall" title="http://www.owl-ontologies.com/chowlk#Recall">Recall</a> <sup class="type-c" title="class">c</sup>, <a href="#SafetyAlert" title="http://www.owl-ontologies.com/chowlk#SafetyAlert">Safety Alert</a> <sup class="type-c" title="class">c</sup>, <a href="#UserNotice" title="http://www.owl-ontologies.com/chowlk#UserNotice">User Notice</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
-    is in domain of
+    has members
    </dt>
    <dd>
-    <a href="#solves" title="http://www.owl-ontologies.com/chowlk#solves">solves</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#FSCA-001" title="http://www.owl-ontologies.com/chowlk#FSCA-001">:FSCA-001</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#FSCA-012" title="http://www.owl-ontologies.com/chowlk#FSCA-012">:FSCA-012</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
   </dl>
  </div>
@@ -645,13 +651,13 @@ This section provides details for each class and property defined by [Ontology N
     has sub-classes
    </dt>
    <dd>
-    <a href="#ActiveDevice" title="http://www.owl-ontologies.com/chowlk#ActiveDevice">Active Device</a> <sup class="type-c" title="class">c</sup>, <a href="#SingleUseDevice" title="http://www.owl-ontologies.com/chowlk#SingleUseDevice">Single Use Device</a> <sup class="type-c" title="class">c</sup>, <a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">implantable</a> <sup class="type-c" title="class">c</sup>, <a href="#ivd" title="http://www.owl-ontologies.com/chowlk#ivd">ivd</a> <sup class="type-c" title="class">c</sup>
+    <a href="#ActiveDevice" title="http://www.owl-ontologies.com/chowlk#ActiveDevice">Active Device</a> <sup class="type-c" title="class">c</sup>, <a href="#ActiveImplant" title="http://www.owl-ontologies.com/chowlk#ActiveImplant">Active Implant</a> <sup class="type-c" title="class">c</sup>, <a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">Implantable</a> <sup class="type-c" title="class">c</sup>, <a href="#ImplantableActiveDevice" title="http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice">Implantable Active Device</a> <sup class="type-c" title="class">c</sup>, <a href="#ImplantableDevice" title="http://www.owl-ontologies.com/chowlk#ImplantableDevice">Implantable Device</a> <sup class="type-c" title="class">c</sup>, <a href="#InVitroDiagnosticDevice" title="http://www.owl-ontologies.com/chowlk#InVitroDiagnosticDevice">In Vitro Diagnostic Device</a> <sup class="type-c" title="class">c</sup>, <a href="#ivd" title="http://www.owl-ontologies.com/chowlk#ivd">Ivd</a> <sup class="type-c" title="class">c</sup>, <a href="#SelfTestDevice" title="http://www.owl-ontologies.com/chowlk#SelfTestDevice">Self Test Device</a> <sup class="type-c" title="class">c</sup>, <a href="#SingleUseDevice" title="http://www.owl-ontologies.com/chowlk#SingleUseDevice">Single Use Device</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
-    is in range of
+    has members
    </dt>
    <dd>
-    <a href="#Manufactures" title="http://www.owl-ontologies.com/chowlk#Manufactures">manufactures</a> <sup class="type-op" title="object property">op</sup>, <a href="#relatedTo" title="http://www.owl-ontologies.com/chowlk#relatedTo">related to</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#Harmony_Prenatal_Test" title="http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test">:Harmony_Prenatal_Test</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#HeartMate_3_LVAD" title="http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD">:HeartMate_3_LVAD</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Infusion_Pump_Plum_360" title="http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360">:Infusion_Pump_Plum_360</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Portico_Transcatheter_Heart_Valve" title="http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve">:Portico_Transcatheter_Heart_Valve</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#SYNERGY_Stent_System" title="http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System">:SYNERGY_Stent_System</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
   </dl>
  </div>
@@ -671,7 +677,7 @@ This section provides details for each class and property defined by [Ontology N
   </dl>
  </div>
  <div class="entity" id="implantable">
-  <h3>implantable<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>Implantable<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#implantable</p>
   <div class="comment">
    <span class="markdown">Medical device: classified as Implantable</span>
@@ -689,6 +695,12 @@ This section provides details for each class and property defined by [Ontology N
    <dd>
     <a href="#ActiveImplant" title="http://www.owl-ontologies.com/chowlk#ActiveImplant">Active Implant</a> <sup class="type-c" title="class">c</sup>, <a href="#ImplantableActiveDevice" title="http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice">Implantable Active Device</a> <sup class="type-c" title="class">c</sup>, <a href="#ImplantableDevice" title="http://www.owl-ontologies.com/chowlk#ImplantableDevice">Implantable Device</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#HeartMate_3_LVAD" title="http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD">:HeartMate_3_LVAD</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Portico_Transcatheter_Heart_Valve" title="http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve">:Portico_Transcatheter_Heart_Valve</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#SYNERGY_Stent_System" title="http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System">:SYNERGY_Stent_System</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
   </dl>
  </div>
  <div class="entity" id="ImplantableActiveDevice">
@@ -702,7 +714,7 @@ This section provides details for each class and property defined by [Ontology N
     has super-classes
    </dt>
    <dd>
-    <a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">implantable</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a> <sup class="type-c" title="class">c</sup>, <a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">Implantable</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has members
@@ -723,7 +735,7 @@ This section provides details for each class and property defined by [Ontology N
     has super-classes
    </dt>
    <dd>
-    <a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">implantable</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a> <sup class="type-c" title="class">c</sup>, <a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">Implantable</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has members
@@ -744,7 +756,7 @@ This section provides details for each class and property defined by [Ontology N
     has super-classes
    </dt>
    <dd>
-    <a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective_action</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective Action</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -759,7 +771,7 @@ This section provides details for each class and property defined by [Ontology N
     has super-classes
    </dt>
    <dd>
-    <a href="#ivd" title="http://www.owl-ontologies.com/chowlk#ivd">ivd</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a> <sup class="type-c" title="class">c</sup>, <a href="#ivd" title="http://www.owl-ontologies.com/chowlk#ivd">Ivd</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has members
@@ -787,16 +799,10 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#NearMissIncident" title="http://www.owl-ontologies.com/chowlk#NearMissIncident">Near Miss Incident</a> <sup class="type-c" title="class">c</sup>, <a href="#SeriousIncident" title="http://www.owl-ontologies.com/chowlk#SeriousIncident">Serious Incident</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
-    is in domain of
+    has members
    </dt>
    <dd>
-    <a href="#hasRisk" title="http://www.owl-ontologies.com/chowlk#hasRisk">has risk</a> <sup class="type-op" title="object property">op</sup>, <a href="#relatedTo" title="http://www.owl-ontologies.com/chowlk#relatedTo">related to</a> <sup class="type-op" title="object property">op</sup>, <a href="#reportedBy" title="http://www.owl-ontologies.com/chowlk#reportedBy">reported by</a> <sup class="type-op" title="object property">op</sup>
-   </dd>
-   <dt>
-    is in range of
-   </dt>
-   <dd>
-    <a href="#solves" title="http://www.owl-ontologies.com/chowlk#solves">solves</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#INC-001" title="http://www.owl-ontologies.com/chowlk#INC-001">:INC-001</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#INC-003" title="http://www.owl-ontologies.com/chowlk#INC-003">:INC-003</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#INC-015" title="http://www.owl-ontologies.com/chowlk#INC-015">:INC-015</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#INC-016" title="http://www.owl-ontologies.com/chowlk#INC-016">:INC-016</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
   </dl>
  </div>
@@ -852,7 +858,7 @@ This section provides details for each class and property defined by [Ontology N
   </dl>
  </div>
  <div class="entity" id="ivd">
-  <h3>ivd<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <h3>Ivd<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#ivd</p>
   <div class="comment">
    <span class="markdown">In Vitro medical device</span>
@@ -869,6 +875,12 @@ This section provides details for each class and property defined by [Ontology N
    </dt>
    <dd>
     <a href="#InVitroDiagnosticDevice" title="http://www.owl-ontologies.com/chowlk#InVitroDiagnosticDevice">In Vitro Diagnostic Device</a> <sup class="type-c" title="class">c</sup>, <a href="#SelfTestDevice" title="http://www.owl-ontologies.com/chowlk#SelfTestDevice">Self Test Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has members
+   </dt>
+   <dd>
+    <a href="#Harmony_Prenatal_Test" title="http://www.owl-ontologies.com/chowlk#Harmony_Prenatal_Test">:Harmony_Prenatal_Test</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
   </dl>
  </div>
@@ -905,22 +917,10 @@ This section provides details for each class and property defined by [Ontology N
    </dt>
    <dd></dd>
    <dt>
-    is in domain of
-   </dt>
-   <dd>
-    <a href="#Manufactures" title="http://www.owl-ontologies.com/chowlk#Manufactures">manufactures</a> <sup class="type-op" title="object property">op</sup>
-   </dd>
-   <dt>
-    is in range of
-   </dt>
-   <dd>
-    <a href="#reportedBy" title="http://www.owl-ontologies.com/chowlk#reportedBy">reported by</a> <sup class="type-op" title="object property">op</sup>
-   </dd>
-   <dt>
     has members
    </dt>
    <dd>
-    <a href="#Abbot_Medical_Devices" title="http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices">:Abbot_Medical_Devices</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Boston_Scientific_Corporation" title="http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation">:Boston_Scientific_Corporation</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Medtronic_plc" title="http://www.owl-ontologies.com/chowlk#Medtronic_plc">Medtronic plc</a> <sup class="type-ni" title="named individual">ni</sup>
+    <a href="#Abbot_Medical_Devices" title="http://www.owl-ontologies.com/chowlk#Abbot_Medical_Devices">:Abbot_Medical_Devices</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Boston_Scientific_Corporation" title="http://www.owl-ontologies.com/chowlk#Boston_Scientific_Corporation">:Boston_Scientific_Corporation</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Medtronic_plc" title="http://www.owl-ontologies.com/chowlk#Medtronic_plc">:Medtronic_plc</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
   </dl>
  </div>
@@ -980,7 +980,7 @@ This section provides details for each class and property defined by [Ontology N
     has super-classes
    </dt>
    <dd>
-    <a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective_action</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective Action</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has members
@@ -1008,10 +1008,10 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#ContaminationRisk" title="http://www.owl-ontologies.com/chowlk#ContaminationRisk">Contamination Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#CybersecurityRisk" title="http://www.owl-ontologies.com/chowlk#CybersecurityRisk">Cybersecurity Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#DiagnosticRisk" title="http://www.owl-ontologies.com/chowlk#DiagnosticRisk">Diagnostic Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#InfectionRisk" title="http://www.owl-ontologies.com/chowlk#InfectionRisk">Infection Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#InjuryRisk" title="http://www.owl-ontologies.com/chowlk#InjuryRisk">Injury Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#InterferenceRisk" title="http://www.owl-ontologies.com/chowlk#InterferenceRisk">Interference Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#MalfunctionRisk" title="http://www.owl-ontologies.com/chowlk#MalfunctionRisk">Malfunction Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#MaterialRisk" title="http://www.owl-ontologies.com/chowlk#MaterialRisk">Material Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#RadiationRisk" title="http://www.owl-ontologies.com/chowlk#RadiationRisk">Radiation Risk</a> <sup class="type-c" title="class">c</sup>, <a href="#SoftwareRisk" title="http://www.owl-ontologies.com/chowlk#SoftwareRisk">Software Risk</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
-    is in range of
+    has members
    </dt>
    <dd>
-    <a href="#hasRisk" title="http://www.owl-ontologies.com/chowlk#hasRisk">has risk</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#Device_migration_-_implant" title="http://www.owl-ontologies.com/chowlk#Device_migration_-_implant">:Device_migration_-_implant</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Hemolysis_-_pump-induced" title="http://www.owl-ontologies.com/chowlk#Hemolysis_-_pump-induced">:Hemolysis_-_pump-induced</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Software_malfunction" title="http://www.owl-ontologies.com/chowlk#Software_malfunction">:Software_malfunction</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#Thrombosis_-_device-related" title="http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related">:Thrombosis_-_device-related</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
   </dl>
  </div>
@@ -1026,7 +1026,7 @@ This section provides details for each class and property defined by [Ontology N
     has super-classes
    </dt>
    <dd>
-    <a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective_action</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective Action</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has members
@@ -1047,7 +1047,7 @@ This section provides details for each class and property defined by [Ontology N
     has super-classes
    </dt>
    <dd>
-    <a href="#ivd" title="http://www.owl-ontologies.com/chowlk#ivd">ivd</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a> <sup class="type-c" title="class">c</sup>, <a href="#ivd" title="http://www.owl-ontologies.com/chowlk#ivd">Ivd</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -1119,7 +1119,7 @@ This section provides details for each class and property defined by [Ontology N
     has super-classes
    </dt>
    <dd>
-    <a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective_action</a> <sup class="type-c" title="class">c</sup>
+    <a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective Action</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -1138,44 +1138,12 @@ This section provides details for each class and property defined by [Ontology N
   <div class="comment">
    <span class="markdown">Incident X has associated risk Y</span>
   </div>
-  <div class="description">
-   <dl>
-    <dt>
-     has domain
-    </dt>
-    <dd>
-     <a href="#Incident" title="http://www.owl-ontologies.com/chowlk#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-    <dt>
-     has range
-    </dt>
-    <dd>
-     <a href="#Risk" title="http://www.owl-ontologies.com/chowlk#Risk">Risk</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-   </dl>
-  </div>
  </div>
  <div class="entity" id="Manufactures">
   <h3>manufactures<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#Manufactures</p>
   <div class="comment">
    <span class="markdown">Manufacturer X manufactures device Y</span>
-  </div>
-  <div class="description">
-   <dl>
-    <dt>
-     has domain
-    </dt>
-    <dd>
-     <a href="#Manufacturer" title="http://www.owl-ontologies.com/chowlk#Manufacturer">Manufacturer</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-    <dt>
-     has range
-    </dt>
-    <dd>
-     <a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-   </dl>
   </div>
  </div>
  <div class="entity" id="relatedTo">
@@ -1184,22 +1152,6 @@ This section provides details for each class and property defined by [Ontology N
   <div class="comment">
    <span class="markdown">Incident X is related to device Y</span>
   </div>
-  <div class="description">
-   <dl>
-    <dt>
-     has domain
-    </dt>
-    <dd>
-     <a href="#Incident" title="http://www.owl-ontologies.com/chowlk#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-    <dt>
-     has range
-    </dt>
-    <dd>
-     <a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-   </dl>
-  </div>
  </div>
  <div class="entity" id="reportedBy">
   <h3>reported by<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
@@ -1207,44 +1159,12 @@ This section provides details for each class and property defined by [Ontology N
   <div class="comment">
    <span class="markdown">Incident X reported by manufacturer Y</span>
   </div>
-  <div class="description">
-   <dl>
-    <dt>
-     has domain
-    </dt>
-    <dd>
-     <a href="#Incident" title="http://www.owl-ontologies.com/chowlk#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-    <dt>
-     has range
-    </dt>
-    <dd>
-     <a href="#Manufacturer" title="http://www.owl-ontologies.com/chowlk#Manufacturer">Manufacturer</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-   </dl>
-  </div>
  </div>
  <div class="entity" id="solves">
   <h3>solves<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#solves</p>
   <div class="comment">
    <span class="markdown">Corrective action X solves incident Y</span>
-  </div>
-  <div class="description">
-   <dl>
-    <dt>
-     has domain
-    </dt>
-    <dd>
-     <a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective_action</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-    <dt>
-     has range
-    </dt>
-    <dd>
-     <a href="#Incident" title="http://www.owl-ontologies.com/chowlk#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-   </dl>
   </div>
  </div>
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
@@ -1265,22 +1185,23 @@ This section provides details for each class and property defined by [Ontology N
   <li><a href="#Device_name" title="http://www.owl-ontologies.com/chowlk#Device_name">:Device_name</a></li>
   <li><a href="#Device_type" title="http://www.owl-ontologies.com/chowlk#Device_type">:Device_type</a></li>
   <li><a href="#Devices_affected" title="http://www.owl-ontologies.com/chowlk#Devices_affected">:Devices_affected</a></li>
-  <li><a href="#eudamed_fsca_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref">:eudamed_fsca_ref</a></li>
-  <li><a href="#eudamed_incident_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_incident_ref">:eudamed_incident_ref</a></li>
+  <li><a href="#eudamed_fsca_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref">:Eudamed_fsca_ref</a></li>
+  <li><a href="#eudamed_incident_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_incident_ref">:Eudamed_incident_ref</a></li>
   <li><a href="#Eudamed_srn" title="http://www.owl-ontologies.com/chowlk#Eudamed_srn">:Eudamed_srn</a></li>
   <li><a href="#Event_date" title="http://www.owl-ontologies.com/chowlk#Event_date">:Event_date</a></li>
-  <li><a href="#fsca_Description" title="http://www.owl-ontologies.com/chowlk#fsca_Description">:fsca_description</a></li>
-  <li><a href="#fsca_id" title="http://www.owl-ontologies.com/chowlk#fsca_id">:fsca_id</a></li>
-  <li><a href="#imdrf_code" title="http://www.owl-ontologies.com/chowlk#imdrf_code">:imdrf_code</a></li>
-  <li><a href="#incident_Description" title="http://www.owl-ontologies.com/chowlk#incident_Description">:incident_description</a></li>
-  <li><a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:incident_id</a></li>
-  <li><a href="#Incident_type" title="http://www.owl-ontologies.com/chowlk#Incident_type">:incident_type</a></li>
-  <li><a href="#intended_purpose" title="http://www.owl-ontologies.com/chowlk#intended_purpose">:intended_purpose</a></li>
-  <li><a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:is_active</a></li>
-  <li><a href="#is_implantable" title="http://www.owl-ontologies.com/chowlk#is_implantable">:is_implantable</a></li>
-  <li><a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:is_ivd</a></li>
-  <li><a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:is_reusable</a></li>
-  <li><a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:manufacturer_id</a></li>
+  <li><a href="#fsca_Description" title="http://www.owl-ontologies.com/chowlk#fsca_Description">:Fsca_description</a></li>
+  <li><a href="#fsca_id" title="http://www.owl-ontologies.com/chowlk#fsca_id">:Fsca_id</a></li>
+  <li><a href="#HasOpenFSCA" title="http://www.owl-ontologies.com/chowlk#HasOpenFSCA">:HasOpenFSCA</a></li>
+  <li><a href="#imdrf_code" title="http://www.owl-ontologies.com/chowlk#imdrf_code">:Imdrf_code</a></li>
+  <li><a href="#incident_Description" title="http://www.owl-ontologies.com/chowlk#incident_Description">:Incident_description</a></li>
+  <li><a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:Incident_id</a></li>
+  <li><a href="#Incident_type" title="http://www.owl-ontologies.com/chowlk#Incident_type">:Incident_type</a></li>
+  <li><a href="#intended_purpose" title="http://www.owl-ontologies.com/chowlk#intended_purpose">:Intended_purpose</a></li>
+  <li><a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:Is_active</a></li>
+  <li><a href="#is_implantable" title="http://www.owl-ontologies.com/chowlk#is_implantable">:Is_implantable</a></li>
+  <li><a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:Is_ivd</a></li>
+  <li><a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:Is_reusable</a></li>
+  <li><a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:Manufacturer_id</a></li>
   <li><a href="#Name" title="http://www.owl-ontologies.com/chowlk#Name">:Name</a></li>
   <li><a href="#Outcome" title="http://www.owl-ontologies.com/chowlk#Outcome">:Outcome</a></li>
   <li><a href="#Patient_age" title="http://www.owl-ontologies.com/chowlk#Patient_age">:Patient_age</a></li>
@@ -1288,17 +1209,17 @@ This section provides details for each class and property defined by [Ontology N
   <li><a href="#Probability" title="http://www.owl-ontologies.com/chowlk#Probability">:Probability</a></li>
   <li><a href="#Regulatory_framework" title="http://www.owl-ontologies.com/chowlk#Regulatory_framework">:Regulatory_framework</a></li>
   <li><a href="#Report_date" title="http://www.owl-ontologies.com/chowlk#Report_date">:Report_date</a></li>
-  <li><a href="#reporting_entity" title="http://www.owl-ontologies.com/chowlk#reporting_entity">:reporting_entity</a></li>
-  <li><a href="#risk_category" title="http://www.owl-ontologies.com/chowlk#risk_category">:risk_category</a></li>
+  <li><a href="#reporting_entity" title="http://www.owl-ontologies.com/chowlk#reporting_entity">:Reporting_entity</a></li>
+  <li><a href="#risk_category" title="http://www.owl-ontologies.com/chowlk#risk_category">:Risk_category</a></li>
   <li><a href="#Risk_class" title="http://www.owl-ontologies.com/chowlk#Risk_class">:Risk_class</a></li>
-  <li><a href="#risk_Description" title="http://www.owl-ontologies.com/chowlk#risk_Description">:risk_description</a></li>
+  <li><a href="#risk_Description" title="http://www.owl-ontologies.com/chowlk#risk_Description">:Risk_description</a></li>
   <li><a href="#Risk_id" title="http://www.owl-ontologies.com/chowlk#Risk_id">:Risk_id</a></li>
-  <li><a href="#risk_name" title="http://www.owl-ontologies.com/chowlk#risk_name">:risk_name</a></li>
-  <li><a href="#risk_type" title="http://www.owl-ontologies.com/chowlk#risk_type">:risk_type</a></li>
+  <li><a href="#risk_name" title="http://www.owl-ontologies.com/chowlk#risk_name">:Risk_name</a></li>
+  <li><a href="#risk_type" title="http://www.owl-ontologies.com/chowlk#risk_type">:Risk_type</a></li>
   <li><a href="#Scope" title="http://www.owl-ontologies.com/chowlk#Scope">:Scope</a></li>
   <li><a href="#Severity" title="http://www.owl-ontologies.com/chowlk#Severity">:Severity</a></li>
   <li><a href="#Status" title="http://www.owl-ontologies.com/chowlk#Status">:Status</a></li>
-  <li><a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:udi_di</a></li>
+  <li><a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:Udi_di</a></li>
  </ul>
  <div class="entity" id="Action_date">
   <h3>:Action_date<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
@@ -1556,7 +1477,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="eudamed_fsca_ref">
-  <h3>:eudamed_fsca_ref<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Eudamed_fsca_ref<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref</p>
   <div class="comment">
    <span class="markdown">Corrective action reference in EUDAMED</span>
@@ -1573,7 +1494,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="eudamed_incident_ref">
-  <h3>:eudamed_incident_ref<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Eudamed_incident_ref<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#eudamed_incident_ref</p>
   <div class="comment">
    <span class="markdown">Incident reference in EUDAMED</span>
@@ -1624,7 +1545,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="fsca_Description">
-  <h3>:fsca_description<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Fsca_description<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#fsca_Description</p>
   <div class="comment">
    <span class="markdown">Corrective action description</span>
@@ -1641,7 +1562,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="fsca_id">
-  <h3>:fsca_id<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Fsca_id<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#fsca_id</p>
   <div class="comment">
    <span class="markdown">Corrective action unique id</span>
@@ -1657,8 +1578,25 @@ This section provides details for each class and property defined by [Ontology N
    </dl>
   </div>
  </div>
+ <div class="entity" id="HasOpenFSCA">
+  <h3>:HasOpenFSCA<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#HasOpenFSCA</p>
+  <div class="comment">
+   <span class="markdown">Indicates that a device has open corrective actions associated to it</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
  <div class="entity" id="imdrf_code">
-  <h3>:imdrf_code<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Imdrf_code<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#imdrf_code</p>
   <div class="comment">
    <span class="markdown">Risk code in IMDRF</span>
@@ -1675,7 +1613,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="incident_Description">
-  <h3>:incident_description<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Incident_description<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#incident_Description</p>
   <div class="comment">
    <span class="markdown">Descriptive text for the incident</span>
@@ -1692,7 +1630,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="incident_id">
-  <h3>:incident_id<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Incident_id<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#incident_id</p>
   <div class="comment">
    <span class="markdown">Incident's unique id</span>
@@ -1709,7 +1647,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="Incident_type">
-  <h3>:incident_type<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Incident_type<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#Incident_type</p>
   <div class="comment">
    <span class="markdown">Type of incident</span>
@@ -1726,7 +1664,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="intended_purpose">
-  <h3>:intended_purpose<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Intended_purpose<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#intended_purpose</p>
   <div class="comment">
    <span class="markdown">Intended purpose for the medical device</span>
@@ -1743,7 +1681,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="is_active">
-  <h3>:is_active<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Is_active<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#is_active</p>
   <div class="comment">
    <span class="markdown">Device type: is it an active device?</span>
@@ -1760,7 +1698,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="is_implantable">
-  <h3>:is_implantable<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Is_implantable<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#is_implantable</p>
   <div class="comment">
    <span class="markdown">Device type: is it an implantable device?</span>
@@ -1777,7 +1715,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="is_ivd">
-  <h3>:is_ivd<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Is_ivd<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#is_ivd</p>
   <div class="comment">
    <span class="markdown">Device type: is it an In Vitro device?</span>
@@ -1794,7 +1732,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="is_reusable">
-  <h3>:is_reusable<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Is_reusable<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#is_reusable</p>
   <div class="comment">
    <span class="markdown">Device type: is it a reusable device?</span>
@@ -1811,7 +1749,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="manufacturer_id">
-  <h3>:manufacturer_id<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Manufacturer_id<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#manufacturer_id</p>
   <div class="comment">
    <span class="markdown">Manufacturer's unique id</span>
@@ -1947,7 +1885,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="reporting_entity">
-  <h3>:reporting_entity<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Reporting_entity<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#reporting_entity</p>
   <div class="comment">
    <span class="markdown">Repoting entity: Manufacturer's id</span>
@@ -1964,7 +1902,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="risk_category">
-  <h3>:risk_category<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Risk_category<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#risk_category</p>
   <div class="comment">
    <span class="markdown">Category of the risk</span>
@@ -1998,7 +1936,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="risk_Description">
-  <h3>:risk_description<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Risk_description<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#risk_Description</p>
   <div class="comment">
    <span class="markdown">Descriptive text for the risk</span>
@@ -2032,7 +1970,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="risk_name">
-  <h3>:risk_name<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Risk_name<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#risk_name</p>
   <div class="comment">
    <span class="markdown">Descriptive name for the risk</span>
@@ -2049,7 +1987,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="risk_type">
-  <h3>:risk_type<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Risk_type<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#risk_type</p>
   <div class="comment">
    <span class="markdown">Type of risk</span>
@@ -2117,7 +2055,7 @@ This section provides details for each class and property defined by [Ontology N
   </div>
  </div>
  <div class="entity" id="udi_di">
-  <h3>:udi_di<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <h3>:Udi_di<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#udi_di</p>
   <div class="comment">
    <span class="markdown">Unique Device Id in EUDAMED</span>
@@ -2132,6 +2070,25 @@ This section provides details for each class and property defined by [Ontology N
     </dd>
    </dl>
   </div>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="annotationproperties">
+ <h3 id="annotationproperties" class="list">Annotation Properties</h3>
+ <ul class="hlist">
+  <li><a href="#https://w3id.org/mod#createdWith" title="https://w3id.org/mod#createdWith"> <span>created With</span> </a></li>
+  <li><a href="#http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled" title="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"> <span>is Rule Enabled</span> </a></li>
+  <li><a href="#http://www.w3.org/2000/01/rdf-schema#sameAs" title="http://www.w3.org/2000/01/rdf-schema#sameAs"> <span>same As</span> </a></li>
+ </ul>
+ <div class="entity" id="https://w3id.org/mod#createdWith">
+  <h3>created With<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/mod#createdWith</p>
+ </div>
+ <div class="entity" id="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled">
+  <h3>is Rule Enabled<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled</p>
+ </div>
+ <div class="entity" id="http://www.w3.org/2000/01/rdf-schema#sameAs">
+  <h3>same As<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/2000/01/rdf-schema#sameAs</p>
  </div>
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="namedindividuals">
  <h3 id="namedindividuals" class="list">Named Individuals</h3>
@@ -2149,11 +2106,11 @@ This section provides details for each class and property defined by [Ontology N
   <li><a href="#INC-015" title="http://www.owl-ontologies.com/chowlk#INC-015">:INC-015</a></li>
   <li><a href="#INC-016" title="http://www.owl-ontologies.com/chowlk#INC-016">:INC-016</a></li>
   <li><a href="#Infusion_Pump_Plum_360" title="http://www.owl-ontologies.com/chowlk#Infusion_Pump_Plum_360">:Infusion_Pump_Plum_360</a></li>
+  <li><a href="#Medtronic_plc" title="http://www.owl-ontologies.com/chowlk#Medtronic_plc">:Medtronic_plc</a></li>
   <li><a href="#Portico_Transcatheter_Heart_Valve" title="http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve">:Portico_Transcatheter_Heart_Valve</a></li>
   <li><a href="#Software_malfunction" title="http://www.owl-ontologies.com/chowlk#Software_malfunction">:Software_malfunction</a></li>
   <li><a href="#SYNERGY_Stent_System" title="http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System">:SYNERGY_Stent_System</a></li>
   <li><a href="#Thrombosis_-_device-related" title="http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related">:Thrombosis_-_device-related</a></li>
-  <li><a href="#Medtronic_plc" title="http://www.owl-ontologies.com/chowlk#Medtronic_plc"> <span>Medtronic plc</span> </a></li>
  </ul>
  <div class="entity" id="Abbot_Medical_Devices">
   <h3>:Abbot_Medical_Devices<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
@@ -2168,6 +2125,14 @@ This section provides details for each class and property defined by [Ontology N
    <dd>
     <a href="#Manufacturer" title="http://www.owl-ontologies.com/chowlk#Manufacturer">Manufacturer</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2199,7 +2164,7 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Name" title="http://www.owl-ontologies.com/chowlk#Name">:Name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Abbott Medical Devices"</span>
    </dd>
    <dd>
-    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-002"</span>
+    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:Manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-002"</span>
    </dd>
   </dl>
  </div>
@@ -2216,6 +2181,14 @@ This section provides details for each class and property defined by [Ontology N
    <dd>
     <a href="#Manufacturer" title="http://www.owl-ontologies.com/chowlk#Manufacturer">Manufacturer</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2241,7 +2214,7 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Name" title="http://www.owl-ontologies.com/chowlk#Name">:Name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Boston Scientific Corporation"</span>
    </dd>
    <dd>
-    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-006"</span>
+    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:Manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-006"</span>
    </dd>
   </dl>
  </div>
@@ -2258,6 +2231,17 @@ This section provides details for each class and property defined by [Ontology N
    <dd>
     <a href="#MalfunctionRisk" title="http://www.owl-ontologies.com/chowlk#MalfunctionRisk">Malfunction Risk</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd>
+    <a href="#Risk" title="http://www.owl-ontologies.com/chowlk#Risk">Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2274,19 +2258,19 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Severity" title="http://www.owl-ontologies.com/chowlk#Severity">:Severity</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Serious"</span>
    </dd>
    <dd>
-    <a href="#imdrf_code" title="http://www.owl-ontologies.com/chowlk#imdrf_code">:imdrf_code</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"A0301"</span>
+    <a href="#imdrf_code" title="http://www.owl-ontologies.com/chowlk#imdrf_code">:Imdrf_code</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"A0301"</span>
    </dd>
    <dd>
-    <a href="#risk_Description" title="http://www.owl-ontologies.com/chowlk#risk_Description">:risk_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Unintended displacement of implant from intended anatomical position"</span>
+    <a href="#risk_Description" title="http://www.owl-ontologies.com/chowlk#risk_Description">:Risk_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Unintended displacement of implant from intended anatomical position"</span>
    </dd>
    <dd>
-    <a href="#risk_category" title="http://www.owl-ontologies.com/chowlk#risk_category">:risk_category</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Device Performance"</span>
+    <a href="#risk_category" title="http://www.owl-ontologies.com/chowlk#risk_category">:Risk_category</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Device Performance"</span>
    </dd>
    <dd>
-    <a href="#risk_name" title="http://www.owl-ontologies.com/chowlk#risk_name">:risk_name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Device migration - implant"</span>
+    <a href="#risk_name" title="http://www.owl-ontologies.com/chowlk#risk_name">:Risk_name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Device migration - implant"</span>
    </dd>
    <dd>
-    <a href="#risk_type" title="http://www.owl-ontologies.com/chowlk#risk_type">:risk_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MalfunctionRisk"</span>
+    <a href="#risk_type" title="http://www.owl-ontologies.com/chowlk#risk_type">:Risk_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MalfunctionRisk"</span>
    </dd>
   </dl>
  </div>
@@ -2301,8 +2285,23 @@ This section provides details for each class and property defined by [Ontology N
     belongs to
    </dt>
    <dd>
+    <a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective Action</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
     <a href="#SafetyAlert" title="http://www.owl-ontologies.com/chowlk#SafetyAlert">Safety Alert</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2328,16 +2327,16 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Status" title="http://www.owl-ontologies.com/chowlk#Status">:Status</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#eudamed_fsca_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref">:eudamed_fsca_ref</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"EU-FSCA-2024-000001"</span>
+    <a href="#eudamed_fsca_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref">:Eudamed_fsca_ref</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"EU-FSCA-2024-000001"</span>
    </dd>
    <dd>
-    <a href="#fsca_Description" title="http://www.owl-ontologies.com/chowlk#fsca_Description">:fsca_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0."</span>
+    <a href="#fsca_Description" title="http://www.owl-ontologies.com/chowlk#fsca_Description">:Fsca_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0."</span>
    </dd>
    <dd>
-    <a href="#fsca_id" title="http://www.owl-ontologies.com/chowlk#fsca_id">:fsca_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"FSCA-001"</span>
+    <a href="#fsca_id" title="http://www.owl-ontologies.com/chowlk#fsca_id">:Fsca_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"FSCA-001"</span>
    </dd>
    <dd>
-    <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:incident_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"INC-001"</span>
+    <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:Incident_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"INC-001"</span>
    </dd>
   </dl>
  </div>
@@ -2352,8 +2351,23 @@ This section provides details for each class and property defined by [Ontology N
     belongs to
    </dt>
    <dd>
+    <a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective Action</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
     <a href="#Recall" title="http://www.owl-ontologies.com/chowlk#Recall">Recall</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2382,16 +2396,16 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Status" title="http://www.owl-ontologies.com/chowlk#Status">:Status</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#eudamed_fsca_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref">:eudamed_fsca_ref</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"EU-FSCA-2024-000012"</span>
+    <a href="#eudamed_fsca_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_fsca_ref">:Eudamed_fsca_ref</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"EU-FSCA-2024-000012"</span>
    </dd>
    <dd>
-    <a href="#fsca_Description" title="http://www.owl-ontologies.com/chowlk#fsca_Description">:fsca_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Urgent recall and remote software update. Drug library version 4.3.0 deployed correcting decimal point error. All units verified by biomedical engineering before return to clinical use."</span>
+    <a href="#fsca_Description" title="http://www.owl-ontologies.com/chowlk#fsca_Description">:Fsca_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Urgent recall and remote software update. Drug library version 4.3.0 deployed correcting decimal point error. All units verified by biomedical engineering before return to clinical use."</span>
    </dd>
    <dd>
-    <a href="#fsca_id" title="http://www.owl-ontologies.com/chowlk#fsca_id">:fsca_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"FSCA-012"</span>
+    <a href="#fsca_id" title="http://www.owl-ontologies.com/chowlk#fsca_id">:Fsca_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"FSCA-012"</span>
    </dd>
    <dd>
-    <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:incident_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"INC-015"</span>
+    <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:Incident_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"INC-015"</span>
    </dd>
   </dl>
  </div>
@@ -2406,8 +2420,26 @@ This section provides details for each class and property defined by [Ontology N
     belongs to
    </dt>
    <dd>
+    <a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
     <a href="#InVitroDiagnosticDevice" title="http://www.owl-ontologies.com/chowlk#InVitroDiagnosticDevice">In Vitro Diagnostic Device</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd>
+    <a href="#ivd" title="http://www.owl-ontologies.com/chowlk#ivd">Ivd</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2427,25 +2459,25 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Risk_class" title="http://www.owl-ontologies.com/chowlk#Risk_class">:Risk_class</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ClassD"</span>
    </dd>
    <dd>
-    <a href="#intended_purpose" title="http://www.owl-ontologies.com/chowlk#intended_purpose">:intended_purpose</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Non-invasive prenatal testing (NIPT) for aneuploidies"</span>
+    <a href="#intended_purpose" title="http://www.owl-ontologies.com/chowlk#intended_purpose">:Intended_purpose</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Non-invasive prenatal testing (NIPT) for aneuploidies"</span>
    </dd>
    <dd>
-    <a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:is_active</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+    <a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:Is_active</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#is_implantable" title="http://www.owl-ontologies.com/chowlk#is_implantable">:is_implantable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+    <a href="#is_implantable" title="http://www.owl-ontologies.com/chowlk#is_implantable">:Is_implantable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:is_ivd</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+    <a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:Is_ivd</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:is_reusable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+    <a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:Is_reusable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-002"</span>
+    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:Manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-002"</span>
    </dd>
    <dd>
-    <a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:udi_di</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"(01)00800002001020"</span>
+    <a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:Udi_di</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"(01)00800002001020"</span>
    </dd>
   </dl>
  </div>
@@ -2460,8 +2492,26 @@ This section provides details for each class and property defined by [Ontology N
     belongs to
    </dt>
    <dd>
+    <a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
     <a href="#ImplantableActiveDevice" title="http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice">Implantable Active Device</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd>
+    <a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">Implantable</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2475,31 +2525,34 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Device_type" title="http://www.owl-ontologies.com/chowlk#Device_type">:Device_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ImplantableActiveDevice"</span>
    </dd>
    <dd>
+    <a href="#HasOpenFSCA" title="http://www.owl-ontologies.com/chowlk#HasOpenFSCA">:HasOpenFSCA</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+   </dd>
+   <dd>
     <a href="#Regulatory_framework" title="http://www.owl-ontologies.com/chowlk#Regulatory_framework">:Regulatory_framework</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MDR"</span>
    </dd>
    <dd>
     <a href="#Risk_class" title="http://www.owl-ontologies.com/chowlk#Risk_class">:Risk_class</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ClassIII"</span>
    </dd>
    <dd>
-    <a href="#intended_purpose" title="http://www.owl-ontologies.com/chowlk#intended_purpose">:intended_purpose</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Ventricular assist device for end-stage heart failure"</span>
+    <a href="#intended_purpose" title="http://www.owl-ontologies.com/chowlk#intended_purpose">:Intended_purpose</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Ventricular assist device for end-stage heart failure"</span>
    </dd>
    <dd>
-    <a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:is_active</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+    <a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:Is_active</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#is_implantable" title="http://www.owl-ontologies.com/chowlk#is_implantable">:is_implantable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+    <a href="#is_implantable" title="http://www.owl-ontologies.com/chowlk#is_implantable">:Is_implantable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:is_ivd</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+    <a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:Is_ivd</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:is_reusable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+    <a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:Is_reusable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-001"</span>
+    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:Manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-001"</span>
    </dd>
    <dd>
-    <a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:udi_di</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"(01)00380740009095"</span>
+    <a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:Udi_di</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"(01)00380740009095"</span>
    </dd>
   </dl>
  </div>
@@ -2516,6 +2569,17 @@ This section provides details for each class and property defined by [Ontology N
    <dd>
     <a href="#InjuryRisk" title="http://www.owl-ontologies.com/chowlk#InjuryRisk">Injury Risk</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd>
+    <a href="#Risk" title="http://www.owl-ontologies.com/chowlk#Risk">Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2532,19 +2596,19 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Severity" title="http://www.owl-ontologies.com/chowlk#Severity">:Severity</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Serious"</span>
    </dd>
    <dd>
-    <a href="#imdrf_code" title="http://www.owl-ontologies.com/chowlk#imdrf_code">:imdrf_code</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"A0202"</span>
+    <a href="#imdrf_code" title="http://www.owl-ontologies.com/chowlk#imdrf_code">:Imdrf_code</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"A0202"</span>
    </dd>
    <dd>
-    <a href="#risk_Description" title="http://www.owl-ontologies.com/chowlk#risk_Description">:risk_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Mechanical destruction of red blood cells by pump mechanism"</span>
+    <a href="#risk_Description" title="http://www.owl-ontologies.com/chowlk#risk_Description">:Risk_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Mechanical destruction of red blood cells by pump mechanism"</span>
    </dd>
    <dd>
-    <a href="#risk_category" title="http://www.owl-ontologies.com/chowlk#risk_category">:risk_category</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Patient Harm"</span>
+    <a href="#risk_category" title="http://www.owl-ontologies.com/chowlk#risk_category">:Risk_category</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Patient Harm"</span>
    </dd>
    <dd>
-    <a href="#risk_name" title="http://www.owl-ontologies.com/chowlk#risk_name">:risk_name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Hemolysis - pump-induced"</span>
+    <a href="#risk_name" title="http://www.owl-ontologies.com/chowlk#risk_name">:Risk_name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Hemolysis - pump-induced"</span>
    </dd>
    <dd>
-    <a href="#risk_type" title="http://www.owl-ontologies.com/chowlk#risk_type">:risk_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"InjuryRisk"</span>
+    <a href="#risk_type" title="http://www.owl-ontologies.com/chowlk#risk_type">:Risk_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"InjuryRisk"</span>
    </dd>
   </dl>
  </div>
@@ -2559,8 +2623,29 @@ This section provides details for each class and property defined by [Ontology N
     belongs to
    </dt>
    <dd>
+    <a href="#Incident" title="http://www.owl-ontologies.com/chowlk#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
     <a href="#SeriousIncident" title="http://www.owl-ontologies.com/chowlk#SeriousIncident">Serious Incident</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2571,7 +2656,7 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#relatedTo" title="http://www.owl-ontologies.com/chowlk#relatedTo">related to</a> <sup class="type-op" title="object property">op</sup> <a href="#HeartMate_3_LVAD" title="http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD">:HeartMate_3_LVAD</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
    <dd>
-    <a href="#reportedBy" title="http://www.owl-ontologies.com/chowlk#reportedBy">reported by</a> <sup class="type-op" title="object property">op</sup> <a href="#Medtronic_plc" title="http://www.owl-ontologies.com/chowlk#Medtronic_plc">Medtronic plc</a> <sup class="type-ni" title="named individual">ni</sup>
+    <a href="#reportedBy" title="http://www.owl-ontologies.com/chowlk#reportedBy">reported by</a> <sup class="type-op" title="object property">op</sup> <a href="#Medtronic_plc" title="http://www.owl-ontologies.com/chowlk#Medtronic_plc">:Medtronic_plc</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
    <dd>
     <a href="#Corrective_action_taken" title="http://www.owl-ontologies.com/chowlk#Corrective_action_taken">:Corrective_action_taken</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
@@ -2589,7 +2674,7 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Event_date" title="http://www.owl-ontologies.com/chowlk#Event_date">:Event_date</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"2024-01-08T00:00:00"^^<a href="http://www.w3.org/2001/XMLSchema#dateTime" target="_blank" title="http://www.w3.org/2001/XMLSchema#dateTime">date Time</a> </span>
    </dd>
    <dd>
-    <a href="#Incident_type" title="http://www.owl-ontologies.com/chowlk#Incident_type">:incident_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"SeriousIncident"</span>
+    <a href="#Incident_type" title="http://www.owl-ontologies.com/chowlk#Incident_type">:Incident_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"SeriousIncident"</span>
    </dd>
    <dd>
     <a href="#Outcome" title="http://www.owl-ontologies.com/chowlk#Outcome">:Outcome</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Serious patient injury - embolic stroke"</span>
@@ -2607,16 +2692,16 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Risk_id" title="http://www.owl-ontologies.com/chowlk#Risk_id">:Risk_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"RSK-003"</span>
    </dd>
    <dd>
-    <a href="#eudamed_incident_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_incident_ref">:eudamed_incident_ref</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"EU-INC-2024-000001"</span>
+    <a href="#eudamed_incident_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_incident_ref">:Eudamed_incident_ref</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"EU-INC-2024-000001"</span>
    </dd>
    <dd>
-    <a href="#incident_Description" title="http://www.owl-ontologies.com/chowlk#incident_Description">:incident_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography."</span>
+    <a href="#incident_Description" title="http://www.owl-ontologies.com/chowlk#incident_Description">:Incident_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography."</span>
    </dd>
    <dd>
-    <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:incident_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"INC-001"</span>
+    <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:Incident_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"INC-001"</span>
    </dd>
    <dd>
-    <a href="#reporting_entity" title="http://www.owl-ontologies.com/chowlk#reporting_entity">:reporting_entity</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-001"</span>
+    <a href="#reporting_entity" title="http://www.owl-ontologies.com/chowlk#reporting_entity">:Reporting_entity</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-001"</span>
    </dd>
   </dl>
  </div>
@@ -2631,8 +2716,29 @@ This section provides details for each class and property defined by [Ontology N
     belongs to
    </dt>
    <dd>
+    <a href="#Incident" title="http://www.owl-ontologies.com/chowlk#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
     <a href="#SeriousIncident" title="http://www.owl-ontologies.com/chowlk#SeriousIncident">Serious Incident</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2661,7 +2767,7 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Event_date" title="http://www.owl-ontologies.com/chowlk#Event_date">:Event_date</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"2024-02-15T00:00:00"^^<a href="http://www.w3.org/2001/XMLSchema#dateTime" target="_blank" title="http://www.w3.org/2001/XMLSchema#dateTime">date Time</a> </span>
    </dd>
    <dd>
-    <a href="#Incident_type" title="http://www.owl-ontologies.com/chowlk#Incident_type">:incident_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"SeriousIncident"</span>
+    <a href="#Incident_type" title="http://www.owl-ontologies.com/chowlk#Incident_type">:Incident_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"SeriousIncident"</span>
    </dd>
    <dd>
     <a href="#Outcome" title="http://www.owl-ontologies.com/chowlk#Outcome">:Outcome</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Surgical intervention required - valve re-anchoring"</span>
@@ -2679,16 +2785,16 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Risk_id" title="http://www.owl-ontologies.com/chowlk#Risk_id">:Risk_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"RSK-005"</span>
    </dd>
    <dd>
-    <a href="#eudamed_incident_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_incident_ref">:eudamed_incident_ref</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"EU-INC-2024-000003"</span>
+    <a href="#eudamed_incident_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_incident_ref">:Eudamed_incident_ref</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"EU-INC-2024-000003"</span>
    </dd>
    <dd>
-    <a href="#incident_Description" title="http://www.owl-ontologies.com/chowlk#incident_Description">:incident_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Portico valve showed paravalvular leak grade III due to partial migration 2 weeks post-TAVI procedure."</span>
+    <a href="#incident_Description" title="http://www.owl-ontologies.com/chowlk#incident_Description">:Incident_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Portico valve showed paravalvular leak grade III due to partial migration 2 weeks post-TAVI procedure."</span>
    </dd>
    <dd>
-    <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:incident_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"INC-003"</span>
+    <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:Incident_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"INC-003"</span>
    </dd>
    <dd>
-    <a href="#reporting_entity" title="http://www.owl-ontologies.com/chowlk#reporting_entity">:reporting_entity</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-002"</span>
+    <a href="#reporting_entity" title="http://www.owl-ontologies.com/chowlk#reporting_entity">:Reporting_entity</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-002"</span>
    </dd>
   </dl>
  </div>
@@ -2703,8 +2809,29 @@ This section provides details for each class and property defined by [Ontology N
     belongs to
    </dt>
    <dd>
+    <a href="#Incident" title="http://www.owl-ontologies.com/chowlk#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
     <a href="#SeriousIncident" title="http://www.owl-ontologies.com/chowlk#SeriousIncident">Serious Incident</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2733,7 +2860,7 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Event_date" title="http://www.owl-ontologies.com/chowlk#Event_date">:Event_date</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"2024-08-04T00:00:00"^^<a href="http://www.w3.org/2001/XMLSchema#dateTime" target="_blank" title="http://www.w3.org/2001/XMLSchema#dateTime">date Time</a> </span>
    </dd>
    <dd>
-    <a href="#Incident_type" title="http://www.owl-ontologies.com/chowlk#Incident_type">:incident_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"SeriousIncident"</span>
+    <a href="#Incident_type" title="http://www.owl-ontologies.com/chowlk#Incident_type">:Incident_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"SeriousIncident"</span>
    </dd>
    <dd>
     <a href="#Outcome" title="http://www.owl-ontologies.com/chowlk#Outcome">:Outcome</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Patient harm - drug overdose"</span>
@@ -2751,16 +2878,16 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Risk_id" title="http://www.owl-ontologies.com/chowlk#Risk_id">:Risk_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"RSK-010"</span>
    </dd>
    <dd>
-    <a href="#eudamed_incident_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_incident_ref">:eudamed_incident_ref</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"EU-INC-2024-000015"</span>
+    <a href="#eudamed_incident_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_incident_ref">:Eudamed_incident_ref</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"EU-INC-2024-000015"</span>
    </dd>
    <dd>
-    <a href="#incident_Description" title="http://www.owl-ontologies.com/chowlk#incident_Description">:incident_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Plum 360 infusion pump delivered 10x heparin dose due to software decimal point error in drug library version 4.2.1."</span>
+    <a href="#incident_Description" title="http://www.owl-ontologies.com/chowlk#incident_Description">:Incident_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Plum 360 infusion pump delivered 10x heparin dose due to software decimal point error in drug library version 4.2.1."</span>
    </dd>
    <dd>
-    <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:incident_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"INC-015"</span>
+    <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:Incident_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"INC-015"</span>
    </dd>
    <dd>
-    <a href="#reporting_entity" title="http://www.owl-ontologies.com/chowlk#reporting_entity">:reporting_entity</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-002"</span>
+    <a href="#reporting_entity" title="http://www.owl-ontologies.com/chowlk#reporting_entity">:Reporting_entity</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-002"</span>
    </dd>
   </dl>
  </div>
@@ -2775,8 +2902,29 @@ This section provides details for each class and property defined by [Ontology N
     belongs to
    </dt>
    <dd>
+    <a href="#Incident" title="http://www.owl-ontologies.com/chowlk#Incident">Incident</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
     <a href="#SeriousIncident" title="http://www.owl-ontologies.com/chowlk#SeriousIncident">Serious Incident</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2787,7 +2935,7 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#relatedTo" title="http://www.owl-ontologies.com/chowlk#relatedTo">related to</a> <sup class="type-op" title="object property">op</sup> <a href="#HeartMate_3_LVAD" title="http://www.owl-ontologies.com/chowlk#HeartMate_3_LVAD">:HeartMate_3_LVAD</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
    <dd>
-    <a href="#reportedBy" title="http://www.owl-ontologies.com/chowlk#reportedBy">reported by</a> <sup class="type-op" title="object property">op</sup> <a href="#Medtronic_plc" title="http://www.owl-ontologies.com/chowlk#Medtronic_plc">Medtronic plc</a> <sup class="type-ni" title="named individual">ni</sup>
+    <a href="#reportedBy" title="http://www.owl-ontologies.com/chowlk#reportedBy">reported by</a> <sup class="type-op" title="object property">op</sup> <a href="#Medtronic_plc" title="http://www.owl-ontologies.com/chowlk#Medtronic_plc">:Medtronic_plc</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
    <dd>
     <a href="#Corrective_action_taken" title="http://www.owl-ontologies.com/chowlk#Corrective_action_taken">:Corrective_action_taken</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
@@ -2805,7 +2953,7 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Event_date" title="http://www.owl-ontologies.com/chowlk#Event_date">:Event_date</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"2024-08-15T00:00:00"^^<a href="http://www.w3.org/2001/XMLSchema#dateTime" target="_blank" title="http://www.w3.org/2001/XMLSchema#dateTime">date Time</a> </span>
    </dd>
    <dd>
-    <a href="#Incident_type" title="http://www.owl-ontologies.com/chowlk#Incident_type">:incident_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"SeriousIncident"</span>
+    <a href="#Incident_type" title="http://www.owl-ontologies.com/chowlk#Incident_type">:Incident_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"SeriousIncident"</span>
    </dd>
    <dd>
     <a href="#Outcome" title="http://www.owl-ontologies.com/chowlk#Outcome">:Outcome</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Patient harm - haemolytic anaemia"</span>
@@ -2823,16 +2971,16 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Risk_id" title="http://www.owl-ontologies.com/chowlk#Risk_id">:Risk_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"RSK-004"</span>
    </dd>
    <dd>
-    <a href="#eudamed_incident_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_incident_ref">:eudamed_incident_ref</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"EU-INC-2024-000016"</span>
+    <a href="#eudamed_incident_ref" title="http://www.owl-ontologies.com/chowlk#eudamed_incident_ref">:Eudamed_incident_ref</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"EU-INC-2024-000016"</span>
    </dd>
    <dd>
-    <a href="#incident_Description" title="http://www.owl-ontologies.com/chowlk#incident_Description">:incident_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"HeartMate 3 patient developed severe haemolysis (LDH &gt;2000 U/L) associated with outflow graft kinking confirmed by CT."</span>
+    <a href="#incident_Description" title="http://www.owl-ontologies.com/chowlk#incident_Description">:Incident_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"HeartMate 3 patient developed severe haemolysis (LDH &gt;2000 U/L) associated with outflow graft kinking confirmed by CT."</span>
    </dd>
    <dd>
-    <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:incident_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"INC-016"</span>
+    <a href="#incident_id" title="http://www.owl-ontologies.com/chowlk#incident_id">:Incident_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"INC-016"</span>
    </dd>
    <dd>
-    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-001"</span>
+    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:Manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-001"</span>
    </dd>
   </dl>
  </div>
@@ -2849,6 +2997,21 @@ This section provides details for each class and property defined by [Ontology N
    <dd>
     <a href="#ActiveDevice" title="http://www.owl-ontologies.com/chowlk#ActiveDevice">Active Device</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd>
+    <a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -2868,229 +3031,34 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Risk_class" title="http://www.owl-ontologies.com/chowlk#Risk_class">:Risk_class</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ClassIIb"</span>
    </dd>
    <dd>
-    <a href="#intended_purpose" title="http://www.owl-ontologies.com/chowlk#intended_purpose">:intended_purpose</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Large volume infusion pump with drug library"</span>
+    <a href="#intended_purpose" title="http://www.owl-ontologies.com/chowlk#intended_purpose">:Intended_purpose</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Large volume infusion pump with drug library"</span>
    </dd>
    <dd>
-    <a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:is_active</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+    <a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:Is_active</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#is_implantable" title="http://www.owl-ontologies.com/chowlk#is_implantable">:is_implantable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+    <a href="#is_implantable" title="http://www.owl-ontologies.com/chowlk#is_implantable">:Is_implantable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:is_ivd</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+    <a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:Is_ivd</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:is_reusable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+    <a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:Is_reusable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
    </dd>
    <dd>
-    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-002"</span>
+    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:Manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-002"</span>
    </dd>
    <dd>
-    <a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:udi_di</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"(01)00800002001024"</span>
-   </dd>
-  </dl>
- </div>
- <div class="entity" id="Portico_Transcatheter_Heart_Valve">
-  <h3>:Portico_Transcatheter_Heart_Valve<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve</p>
-  <div class="comment">
-   <span class="markdown">Device: Portico Transcatheter Heart Valve</span>
-  </div>
-  <dl class="description">
-   <dt>
-    belongs to
-   </dt>
-   <dd>
-    <a href="#ImplantableDevice" title="http://www.owl-ontologies.com/chowlk#ImplantableDevice">Implantable Device</a> <sup class="type-c" title="class">c</sup>
-   </dd>
-   <dt>
-    has facts
-   </dt>
-   <dd>
-    <a href="#Device_id" title="http://www.owl-ontologies.com/chowlk#Device_id">:Device_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"DEV-003"</span>
-   </dd>
-   <dd>
-    <a href="#Device_name" title="http://www.owl-ontologies.com/chowlk#Device_name">:Device_name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Portico Transcatheter Heart Valve"</span>
-   </dd>
-   <dd>
-    <a href="#Device_type" title="http://www.owl-ontologies.com/chowlk#Device_type">:Device_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ImplantableDevice"</span>
-   </dd>
-   <dd>
-    <a href="#Regulatory_framework" title="http://www.owl-ontologies.com/chowlk#Regulatory_framework">:Regulatory_framework</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MDR"</span>
-   </dd>
-   <dd>
-    <a href="#Risk_class" title="http://www.owl-ontologies.com/chowlk#Risk_class">:Risk_class</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ClassIII"</span>
-   </dd>
-   <dd>
-    <a href="#intended_purpose" title="http://www.owl-ontologies.com/chowlk#intended_purpose">:intended_purpose</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Transcatheter aortic valve replacement (TAVI)"</span>
-   </dd>
-   <dd>
-    <a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:is_active</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
-   </dd>
-   <dd>
-    <a href="#is_implantable" title="http://www.owl-ontologies.com/chowlk#is_implantable">:is_implantable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
-   </dd>
-   <dd>
-    <a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:is_ivd</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
-   </dd>
-   <dd>
-    <a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:is_reusable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
-   </dd>
-   <dd>
-    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-002"</span>
-   </dd>
-   <dd>
-    <a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:udi_di</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"(01)00800002222291"</span>
-   </dd>
-  </dl>
- </div>
- <div class="entity" id="Software_malfunction">
-  <h3>:Software_malfunction<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#Software_malfunction</p>
-  <div class="comment">
-   <span class="markdown">Software malfunction</span>
-  </div>
-  <dl class="description">
-   <dt>
-    belongs to
-   </dt>
-   <dd>
-    <a href="#SoftwareRisk" title="http://www.owl-ontologies.com/chowlk#SoftwareRisk">Software Risk</a> <sup class="type-c" title="class">c</sup>
-   </dd>
-   <dt>
-    has facts
-   </dt>
-   <dd>
-    <a href="#Device_type" title="http://www.owl-ontologies.com/chowlk#Device_type">:Device_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ActiveDevice"</span>
-   </dd>
-   <dd>
-    <a href="#Probability" title="http://www.owl-ontologies.com/chowlk#Probability">:Probability</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Low"</span>
-   </dd>
-   <dd>
-    <a href="#Risk_id" title="http://www.owl-ontologies.com/chowlk#Risk_id">:Risk_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"RSK-010"</span>
-   </dd>
-   <dd>
-    <a href="#Severity" title="http://www.owl-ontologies.com/chowlk#Severity">:Severity</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Critical"</span>
-   </dd>
-   <dd>
-    <a href="#imdrf_code" title="http://www.owl-ontologies.com/chowlk#imdrf_code">:imdrf_code</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"A0502"</span>
-   </dd>
-   <dd>
-    <a href="#risk_Description" title="http://www.owl-ontologies.com/chowlk#risk_Description">:risk_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Software bug causing incorrect dosing, alarming, or therapy delivery"</span>
-   </dd>
-   <dd>
-    <a href="#risk_category" title="http://www.owl-ontologies.com/chowlk#risk_category">:risk_category</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Device Failure"</span>
-   </dd>
-   <dd>
-    <a href="#risk_name" title="http://www.owl-ontologies.com/chowlk#risk_name">:risk_name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Software malfunction"</span>
-   </dd>
-   <dd>
-    <a href="#risk_type" title="http://www.owl-ontologies.com/chowlk#risk_type">:risk_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"SoftwareRisk"</span>
-   </dd>
-  </dl>
- </div>
- <div class="entity" id="SYNERGY_Stent_System">
-  <h3>:SYNERGY_Stent_System<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System</p>
-  <div class="comment">
-   <span class="markdown">Device: SYNERGY Stent System</span>
-  </div>
-  <dl class="description">
-   <dt>
-    belongs to
-   </dt>
-   <dd>
-    <a href="#ImplantableActiveDevice" title="http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice">Implantable Active Device</a> <sup class="type-c" title="class">c</sup>
-   </dd>
-   <dt>
-    has facts
-   </dt>
-   <dd>
-    <a href="#Device_id" title="http://www.owl-ontologies.com/chowlk#Device_id">:Device_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"DEV-004"</span>
-   </dd>
-   <dd>
-    <a href="#Device_name" title="http://www.owl-ontologies.com/chowlk#Device_name">:Device_name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"SYNERGY Stent System"</span>
-   </dd>
-   <dd>
-    <a href="#Device_type" title="http://www.owl-ontologies.com/chowlk#Device_type">:Device_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ImplantableActiveDevice"</span>
-   </dd>
-   <dd>
-    <a href="#Regulatory_framework" title="http://www.owl-ontologies.com/chowlk#Regulatory_framework">:Regulatory_framework</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MDR"</span>
-   </dd>
-   <dd>
-    <a href="#Risk_class" title="http://www.owl-ontologies.com/chowlk#Risk_class">:Risk_class</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ClassIIb"</span>
-   </dd>
-   <dd>
-    <a href="#intended_purpose" title="http://www.owl-ontologies.com/chowlk#intended_purpose">:intended_purpose</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Drug-eluting coronary stent"</span>
-   </dd>
-   <dd>
-    <a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:is_active</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
-   </dd>
-   <dd>
-    <a href="#is_implantable" title="http://www.owl-ontologies.com/chowlk#is_implantable">:is_implantable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
-   </dd>
-   <dd>
-    <a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:is_ivd</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
-   </dd>
-   <dd>
-    <a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:is_reusable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
-   </dd>
-   <dd>
-    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-006"</span>
-   </dd>
-   <dd>
-    <a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:udi_di</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"(01)08714729002817"</span>
-   </dd>
-  </dl>
- </div>
- <div class="entity" id="Thrombosis_-_device-related">
-  <h3>:Thrombosis_-_device-related<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related</p>
-  <div class="comment">
-   <span class="markdown">Risk: Thrombosis - device-related</span>
-  </div>
-  <dl class="description">
-   <dt>
-    belongs to
-   </dt>
-   <dd>
-    <a href="#InjuryRisk" title="http://www.owl-ontologies.com/chowlk#InjuryRisk">Injury Risk</a> <sup class="type-c" title="class">c</sup>
-   </dd>
-   <dt>
-    has facts
-   </dt>
-   <dd>
-    <a href="#Device_type" title="http://www.owl-ontologies.com/chowlk#Device_type">:Device_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ImplantableActiveDevice"</span>
-   </dd>
-   <dd>
-    <a href="#Probability" title="http://www.owl-ontologies.com/chowlk#Probability">:Probability</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Low"</span>
-   </dd>
-   <dd>
-    <a href="#Risk_id" title="http://www.owl-ontologies.com/chowlk#Risk_id">:Risk_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"RSK-003"</span>
-   </dd>
-   <dd>
-    <a href="#Severity" title="http://www.owl-ontologies.com/chowlk#Severity">:Severity</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Critical"</span>
-   </dd>
-   <dd>
-    <a href="#imdrf_code" title="http://www.owl-ontologies.com/chowlk#imdrf_code">:imdrf_code</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"A0201"</span>
-   </dd>
-   <dd>
-    <a href="#risk_Description" title="http://www.owl-ontologies.com/chowlk#risk_Description">:risk_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Thrombus formation on device surface causing embolic events"</span>
-   </dd>
-   <dd>
-    <a href="#risk_category" title="http://www.owl-ontologies.com/chowlk#risk_category">:risk_category</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Patient Harm"</span>
-   </dd>
-   <dd>
-    <a href="#risk_name" title="http://www.owl-ontologies.com/chowlk#risk_name">:risk_name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Thrombosis - device-related"</span>
-   </dd>
-   <dd>
-    <a href="#risk_type" title="http://www.owl-ontologies.com/chowlk#risk_type">:risk_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"InjuryRisk"</span>
+    <a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:Udi_di</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"(01)00800002001024"</span>
    </dd>
   </dl>
  </div>
  <div class="entity" id="Medtronic_plc">
-  <h3>Medtronic plc<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <h3>:Medtronic_plc<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#Medtronic_plc</p>
+  <div class="comment">
+   <span class="markdown">Manufacturer: Medtronic plc</span>
+  </div>
   <dl class="description">
    <dt>
     belongs to
@@ -3098,6 +3066,14 @@ This section provides details for each class and property defined by [Ontology N
    <dd>
     <a href="#Manufacturer" title="http://www.owl-ontologies.com/chowlk#Manufacturer">Manufacturer</a> <sup class="type-c" title="class">c</sup>
    </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
    <dt>
     has facts
    </dt>
@@ -3123,9 +3099,284 @@ This section provides details for each class and property defined by [Ontology N
     <a href="#Name" title="http://www.owl-ontologies.com/chowlk#Name">:Name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Medtronic plc"</span>
    </dd>
    <dd>
-    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-001"</span>
+    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:Manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-001"</span>
    </dd>
   </dl>
+ </div>
+ <div class="entity" id="Portico_Transcatheter_Heart_Valve">
+  <h3>:Portico_Transcatheter_Heart_Valve<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#Portico_Transcatheter_Heart_Valve</p>
+  <div class="comment">
+   <span class="markdown">Device: Portico Transcatheter Heart Valve</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
+    <a href="#ImplantableDevice" title="http://www.owl-ontologies.com/chowlk#ImplantableDevice">Implantable Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
+    <a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">Implantable</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="#Device_id" title="http://www.owl-ontologies.com/chowlk#Device_id">:Device_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"DEV-003"</span>
+   </dd>
+   <dd>
+    <a href="#Device_name" title="http://www.owl-ontologies.com/chowlk#Device_name">:Device_name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Portico Transcatheter Heart Valve"</span>
+   </dd>
+   <dd>
+    <a href="#Device_type" title="http://www.owl-ontologies.com/chowlk#Device_type">:Device_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ImplantableDevice"</span>
+   </dd>
+   <dd>
+    <a href="#Regulatory_framework" title="http://www.owl-ontologies.com/chowlk#Regulatory_framework">:Regulatory_framework</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MDR"</span>
+   </dd>
+   <dd>
+    <a href="#Risk_class" title="http://www.owl-ontologies.com/chowlk#Risk_class">:Risk_class</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ClassIII"</span>
+   </dd>
+   <dd>
+    <a href="#intended_purpose" title="http://www.owl-ontologies.com/chowlk#intended_purpose">:Intended_purpose</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Transcatheter aortic valve replacement (TAVI)"</span>
+   </dd>
+   <dd>
+    <a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:Is_active</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+   </dd>
+   <dd>
+    <a href="#is_implantable" title="http://www.owl-ontologies.com/chowlk#is_implantable">:Is_implantable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+   </dd>
+   <dd>
+    <a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:Is_ivd</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+   </dd>
+   <dd>
+    <a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:Is_reusable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+   </dd>
+   <dd>
+    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:Manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-002"</span>
+   </dd>
+   <dd>
+    <a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:Udi_di</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"(01)00800002222291"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Software_malfunction">
+  <h3>:Software_malfunction<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#Software_malfunction</p>
+  <div class="comment">
+   <span class="markdown">Software malfunction</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Risk" title="http://www.owl-ontologies.com/chowlk#Risk">Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
+    <a href="#SoftwareRisk" title="http://www.owl-ontologies.com/chowlk#SoftwareRisk">Software Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="#Device_type" title="http://www.owl-ontologies.com/chowlk#Device_type">:Device_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ActiveDevice"</span>
+   </dd>
+   <dd>
+    <a href="#Probability" title="http://www.owl-ontologies.com/chowlk#Probability">:Probability</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Low"</span>
+   </dd>
+   <dd>
+    <a href="#Risk_id" title="http://www.owl-ontologies.com/chowlk#Risk_id">:Risk_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"RSK-010"</span>
+   </dd>
+   <dd>
+    <a href="#Severity" title="http://www.owl-ontologies.com/chowlk#Severity">:Severity</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Critical"</span>
+   </dd>
+   <dd>
+    <a href="#imdrf_code" title="http://www.owl-ontologies.com/chowlk#imdrf_code">:Imdrf_code</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"A0502"</span>
+   </dd>
+   <dd>
+    <a href="#risk_Description" title="http://www.owl-ontologies.com/chowlk#risk_Description">:Risk_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Software bug causing incorrect dosing, alarming, or therapy delivery"</span>
+   </dd>
+   <dd>
+    <a href="#risk_category" title="http://www.owl-ontologies.com/chowlk#risk_category">:Risk_category</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Device Failure"</span>
+   </dd>
+   <dd>
+    <a href="#risk_name" title="http://www.owl-ontologies.com/chowlk#risk_name">:Risk_name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Software malfunction"</span>
+   </dd>
+   <dd>
+    <a href="#risk_type" title="http://www.owl-ontologies.com/chowlk#risk_type">:Risk_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"SoftwareRisk"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="SYNERGY_Stent_System">
+  <h3>:SYNERGY_Stent_System<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#SYNERGY_Stent_System</p>
+  <div class="comment">
+   <span class="markdown">Device: SYNERGY Stent System</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#Device" title="http://www.owl-ontologies.com/chowlk#Device">Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
+    <a href="#ImplantableActiveDevice" title="http://www.owl-ontologies.com/chowlk#ImplantableActiveDevice">Implantable Active Device</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
+    <a href="#implantable" title="http://www.owl-ontologies.com/chowlk#implantable">Implantable</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="#Device_id" title="http://www.owl-ontologies.com/chowlk#Device_id">:Device_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"DEV-004"</span>
+   </dd>
+   <dd>
+    <a href="#Device_name" title="http://www.owl-ontologies.com/chowlk#Device_name">:Device_name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"SYNERGY Stent System"</span>
+   </dd>
+   <dd>
+    <a href="#Device_type" title="http://www.owl-ontologies.com/chowlk#Device_type">:Device_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ImplantableActiveDevice"</span>
+   </dd>
+   <dd>
+    <a href="#Regulatory_framework" title="http://www.owl-ontologies.com/chowlk#Regulatory_framework">:Regulatory_framework</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MDR"</span>
+   </dd>
+   <dd>
+    <a href="#Risk_class" title="http://www.owl-ontologies.com/chowlk#Risk_class">:Risk_class</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ClassIIb"</span>
+   </dd>
+   <dd>
+    <a href="#intended_purpose" title="http://www.owl-ontologies.com/chowlk#intended_purpose">:Intended_purpose</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Drug-eluting coronary stent"</span>
+   </dd>
+   <dd>
+    <a href="#is_active" title="http://www.owl-ontologies.com/chowlk#is_active">:Is_active</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+   </dd>
+   <dd>
+    <a href="#is_implantable" title="http://www.owl-ontologies.com/chowlk#is_implantable">:Is_implantable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+   </dd>
+   <dd>
+    <a href="#is_ivd" title="http://www.owl-ontologies.com/chowlk#is_ivd">:Is_ivd</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+   </dd>
+   <dd>
+    <a href="#is_reusable" title="http://www.owl-ontologies.com/chowlk#is_reusable">:Is_reusable</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"false"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a> </span>
+   </dd>
+   <dd>
+    <a href="#manufacturer_id" title="http://www.owl-ontologies.com/chowlk#manufacturer_id">:Manufacturer_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"MAN-006"</span>
+   </dd>
+   <dd>
+    <a href="#udi_di" title="http://www.owl-ontologies.com/chowlk#udi_di">:Udi_di</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"(01)08714729002817"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="Thrombosis_-_device-related">
+  <h3>:Thrombosis_-_device-related<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.owl-ontologies.com/chowlk#Thrombosis_-_device-related</p>
+  <div class="comment">
+   <span class="markdown">Risk: Thrombosis - device-related</span>
+  </div>
+  <dl class="description">
+   <dt>
+    belongs to
+   </dt>
+   <dd>
+    <a href="#InjuryRisk" title="http://www.owl-ontologies.com/chowlk#InjuryRisk">Injury Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd>
+    <a href="#Risk" title="http://www.owl-ontologies.com/chowlk#Risk">Risk</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dd></dd>
+   <dt>
+    has facts
+   </dt>
+   <dd>
+    <a href="#Device_type" title="http://www.owl-ontologies.com/chowlk#Device_type">:Device_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"ImplantableActiveDevice"</span>
+   </dd>
+   <dd>
+    <a href="#Probability" title="http://www.owl-ontologies.com/chowlk#Probability">:Probability</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Low"</span>
+   </dd>
+   <dd>
+    <a href="#Risk_id" title="http://www.owl-ontologies.com/chowlk#Risk_id">:Risk_id</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"RSK-003"</span>
+   </dd>
+   <dd>
+    <a href="#Severity" title="http://www.owl-ontologies.com/chowlk#Severity">:Severity</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Critical"</span>
+   </dd>
+   <dd>
+    <a href="#imdrf_code" title="http://www.owl-ontologies.com/chowlk#imdrf_code">:Imdrf_code</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"A0201"</span>
+   </dd>
+   <dd>
+    <a href="#risk_Description" title="http://www.owl-ontologies.com/chowlk#risk_Description">:Risk_description</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Thrombus formation on device surface causing embolic events"</span>
+   </dd>
+   <dd>
+    <a href="#risk_category" title="http://www.owl-ontologies.com/chowlk#risk_category">:Risk_category</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Patient Harm"</span>
+   </dd>
+   <dd>
+    <a href="#risk_name" title="http://www.owl-ontologies.com/chowlk#risk_name">:Risk_name</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"Thrombosis - device-related"</span>
+   </dd>
+   <dd>
+    <a href="#risk_type" title="http://www.owl-ontologies.com/chowlk#risk_type">:Risk_type</a> <sup class="type-dp" title="data property">dp</sup> <span class="literal">"InjuryRisk"</span>
+   </dd>
+  </dl>
+ </div>
+</div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="swrlrules">
+ <h3 id="swrlrules" class="list">SWRL rules</h3>
+ <ul class="hlist">
+  <li><a href="#d4e9258">S1</a></li>
+  <li><a href="#d4e9472">S2</a></li>
+  <li><a href="#d4e9343">S3</a></li>
+ </ul>
+ <div class="entity" id="d4e9258">
+  <h3>S1<span class="backlink">back to <a href="#toc">ToC</a> or <a href="#swrlrules">SWRL ToC</a> </span></h3>
+  <p>Amount of corrective actions still pending closure<br><br><a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective Action</a> <sup class="type-c" title="class">c</sup>(?ca) , <a href="#Status" title="http://www.owl-ontologies.com/chowlk#Status">:Status</a> <sup class="type-dp" title="data property">dp</sup>(?ca,"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a>) -&gt; <a href="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#count" title="count">count</a>(?ca)</p>
+ </div>
+ <div class="entity" id="d4e9472">
+  <h3>S2<span class="backlink">back to <a href="#toc">ToC</a> or <a href="#swrlrules">SWRL ToC</a> </span></h3>
+  <p>List of devices with registered incidents<br><br><a href="#Incident" title="http://www.owl-ontologies.com/chowlk#Incident">Incident</a> <sup class="type-c" title="class">c</sup>(?in) , <a href="#relatedTo" title="http://www.owl-ontologies.com/chowlk#relatedTo">related to</a> <sup class="type-op" title="object property">op</sup>(?in,?dev) -&gt; <a href="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select" title="select">select</a>(?dev)</p>
+ </div>
+ <div class="entity" id="d4e9343">
+  <h3>S3<span class="backlink">back to <a href="#toc">ToC</a> or <a href="#swrlrules">SWRL ToC</a> </span></h3>
+  <p>Checks open corrective actions and sets HasOpenFSCA to true on the related device<br><br><a href="#Corrective_action" title="http://www.owl-ontologies.com/chowlk#Corrective_action">Corrective Action</a> <sup class="type-c" title="class">c</sup>(?ca) , <a href="#Status" title="http://www.owl-ontologies.com/chowlk#Status">:Status</a> <sup class="type-dp" title="data property">dp</sup>(?ca,"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a>) , <a href="#solves" title="http://www.owl-ontologies.com/chowlk#solves">solves</a> <sup class="type-op" title="object property">op</sup>(?ca,?in) , <a href="#relatedTo" title="http://www.owl-ontologies.com/chowlk#relatedTo">related to</a> <sup class="type-op" title="object property">op</sup>(?in,?dev) -&gt; <a href="#HasOpenFSCA" title="http://www.owl-ontologies.com/chowlk#HasOpenFSCA">:HasOpenFSCA</a> <sup class="type-dp" title="data property">dp</sup>(?dev,"true"^^<a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a>)</p>
  </div>
 </div><div id="legend">
 <h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
